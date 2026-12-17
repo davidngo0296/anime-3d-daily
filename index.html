@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anime Image-to-3D: Daily Top 10 X Posts</title>
+  <meta name="description" content="The daily top 10 X posts on turning one anime image into a posable, cloth-layered, 3D-printable 3D model.">
+  <link rel="canonical" href="https://davidngo0296.github.io/anime-3d-daily/">
+  <link rel="alternate" type="application/json" href="data.json" title="JSON archive">
+  <link rel="alternate" type="text/markdown" href="feed.md" title="Markdown feed">
+  <style>
+
+:root {
+  color-scheme: light;
+  --bg: #f3efe6;
+  --surface: #fffdf8;
+  --ink: #1c1915;
+  --muted: #5e584e;
+  --line: #e0d6c6;
+  --accent: #b8431f;
+  --accent-ink: #fff8f4;
+  --chip: #efe4d4;
+  --glow: rgba(184, 67, 31, 0.14);
+  --shadow: 0 1px 0 rgba(28, 25, 21, 0.04), 0 16px 40px rgba(80, 52, 24, 0.06);
+  --serif: "Iowan Old Style", Palatino, "Palatino Linotype", "Liberation Serif", Georgia, serif;
+  --sans: "Avenir Next", "Segoe UI", "Liberation Sans", "Noto Sans", sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", ui-monospace, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #12110f;
+    --surface: #1c1a17;
+    --ink: #f4efe6;
+    --muted: #b7ae9f;
+    --line: #3a342c;
+    --accent: #e08a5c;
+    --accent-ink: #1a100c;
+    --chip: #2c261f;
+    --glow: rgba(224, 138, 92, 0.16);
+    --shadow: 0 1px 0 rgba(255, 247, 237, 0.04), 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(980px 420px at 0% -10%, var(--glow), transparent 55%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+}
+::selection { background: var(--accent); color: var(--accent-ink); }
+a { color: var(--accent); text-underline-offset: 0.16em; }
+a:visited { color: var(--accent); }
+.skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -3.5rem;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  z-index: 3;
+}
+.skip:focus { top: 0.75rem; }
+.wrap {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+.site-header { padding: 2.4rem 0 1.4rem; }
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.55rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.eyebrow a { color: inherit; text-decoration: none; }
+.eyebrow a:hover { text-decoration: underline; }
+.mark { flex: none; display: block; }
+h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+.lede {
+  max-width: 42rem;
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+.machine-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+}
+.machine-links a {
+  display: inline-flex;
+  align-items: center;
+  background: var(--ink);
+  color: var(--bg);
+  text-decoration: none;
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.48rem 0.85rem;
+  border-radius: 999px;
+}
+.machine-links a:hover { background: var(--accent); color: var(--accent-ink); }
+.machine-hint {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  padding-bottom: 2.5rem;
+}
+.aside {
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 0.9rem 0.9rem 1rem;
+  box-shadow: var(--shadow);
+}
+.panel h2 {
+  margin: 0 0 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.picker { display: none; margin-bottom: 0.85rem; }
+html.js .picker { display: block; }
+.picker label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+select {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+}
+.day-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 11rem;
+  overflow: auto;
+}
+.day-nav a {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 0.32rem 0.45rem;
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.day-nav a:hover { background: var(--chip); }
+.day-nav a[aria-current="date"] { background: var(--chip); font-weight: 700; }
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.swatch {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 4px;
+  background: var(--accent);
+  display: inline-block;
+}
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-top: 0.35rem;
+}
+.calendar + .calendar { margin-top: 1rem; }
+.calendar caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  padding-bottom: 0.35rem;
+}
+.calendar th {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.15rem 0 0.3rem;
+  text-align: center;
+}
+.calendar td { text-align: center; padding: 2px; height: 2.15rem; }
+.cal-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.95rem;
+  border-radius: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+a.cal-day.has-posts {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+a.cal-day.has-posts:hover { filter: brightness(1.08); }
+a.cal-day[aria-current="date"] {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.noscript-note {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--chip);
+  border-radius: 12px;
+}
+.day-panel { display: block; }
+html.js .day-panel { display: none; }
+html.js .day-panel.is-selected { display: block; }
+.day-panel { scroll-margin-top: 1rem; }
+.day-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 1rem;
+  margin-bottom: 0.9rem;
+}
+.day-header:has(.archive-name) {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem 1rem;
+}
+.day-header h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.day-count { margin: 0; color: var(--muted); }
+.day-files { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: 0; }
+.archive-name { margin: 0; font-size: 0.92rem; }
+.post-list { display: flex; flex-direction: column; gap: 0.9rem; }
+.post {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.05rem 1.15rem 1.15rem;
+  box-shadow: var(--shadow);
+}
+.post-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.35rem 0.9rem;
+  align-items: center;
+}
+.rank { margin: 0; min-width: 3.4rem; }
+.rank-label {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.rank-num {
+  font-family: var(--serif);
+  font-size: 1.95rem;
+  line-height: 1;
+  color: var(--accent);
+}
+.author { margin: 0; font-size: 1.08rem; font-weight: 700; }
+.author a { color: var(--ink); text-decoration: none; }
+.author a:hover, .author a:focus-visible { text-decoration: underline; }
+.posted { margin: 0.12rem 0 0; color: var(--muted); font-size: 0.9rem; }
+.x-link {
+  justify-self: end;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  white-space: nowrap;
+}
+.x-link:hover { background: var(--accent); color: var(--accent-ink); }
+.permalink {
+  margin: 0.75rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+}
+.permalink a { color: var(--muted); }
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.metrics strong { color: var(--ink); font-weight: 700; }
+.stage-label {
+  margin: 0.85rem 0 0;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.stages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+}
+.stages li {
+  background: var(--chip);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.16rem 0.6rem;
+  font-size: 0.8rem;
+}
+.post-text {
+  margin: 0.9rem 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  margin: 0 0 1rem;
+}
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.15rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.site-footer p { margin: 0.2rem 0; }
+.empty {
+  background: var(--surface);
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  padding: 1rem;
+}
+a:focus-visible, select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  .aside { position: static; max-height: none; overflow: visible; }
+}
+@media (max-width: 560px) {
+  .post-head { grid-template-columns: auto minmax(0, 1fr); }
+  .x-link { grid-column: 1 / -1; justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media print {
+  body { background: white; color: black; }
+  .aside, .skip, .machine-links { display: none !important; }
+  .day-panel { display: block !important; }
+  .post, .panel { box-shadow: none; }
+}
+
+    html.js[data-day="2026-12-17"] .day-panel { display: none; }
+    html.js[data-day="2026-12-17"] #day-2026-12-17 { display: block; }
+  </style>
+  <script>document.documentElement.classList.add("js");(function(){var m=/^#day-(\d{4}-\d{2}-\d{2})$/.exec(location.hash);if(m)document.documentElement.setAttribute("data-day",m[1]);})();</script>
+</head>
+<body>
+  <a class="skip" href="#days">Skip to posts</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+        <path d="M16 4 28 10 16 16 4 10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M4 16 16 22 28 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M4 22 16 28 28 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      </svg> Daily archive</p>
+      <h1>Anime Image-to-3D: Daily Top 10 X Posts</h1>
+      <p class="lede">The daily top 10 X posts on turning one anime image into a posable, cloth-layered, 3D-printable 3D model.</p>
+      <nav class="machine-links" aria-label="Machine-readable files">
+        <a href="data.json">data.json</a>
+        <a href="feed.md">feed.md</a>
+      </nav>
+      <p class="machine-hint">data.json and feed.md are plain files for programmatic readers. This page’s HTML already includes every post in full.</p>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside class="aside">
+      <section class="panel" aria-labelledby="days-heading">
+        <h2 id="days-heading">Days</h2>
+            <div class="picker">
+              <label for="day-picker">Select a day</label>
+              <select id="day-picker">
+              <option value="2026-12-17" selected>2026-12-17 · 10 posts</option>
+              </select>
+            </div>
+          <nav class="day-nav" aria-label="Archived days">
+            <ul>
+            <li><a href="#day-2026-12-17" data-day-link="2026-12-17" aria-current="date">2026-12-17 · 10 posts</a></li>
+            </ul>
+          </nav>
+        <p class="legend">1 day archived.</p>
+      </section>
+      <section class="panel" aria-labelledby="cal-heading">
+        <h2 id="cal-heading">Calendar</h2>
+          <table class="calendar">
+            <caption>December 2026</caption>
+            <thead>
+              <tr><th scope="col"><abbr title="Sunday">Su</abbr></th><th scope="col"><abbr title="Monday">Mo</abbr></th><th scope="col"><abbr title="Tuesday">Tu</abbr></th><th scope="col"><abbr title="Wednesday">We</abbr></th><th scope="col"><abbr title="Thursday">Th</abbr></th><th scope="col"><abbr title="Friday">Fr</abbr></th><th scope="col"><abbr title="Saturday">Sa</abbr></th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="is-out"></td><td class="is-out"></td><td><span class="cal-day">1</span></td><td><span class="cal-day">2</span></td><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td></tr>
+              <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
+              <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><a class="cal-day has-posts" href="#day-2026-12-17" data-day-link="2026-12-17" aria-current="date" aria-label="December 17, 2026, has a top 10 list">17</a></td><td><span class="cal-day">18</span></td><td><span class="cal-day">19</span></td></tr>
+              <tr><td><span class="cal-day">20</span></td><td><span class="cal-day">21</span></td><td><span class="cal-day">22</span></td><td><span class="cal-day">23</span></td><td><span class="cal-day">24</span></td><td><span class="cal-day">25</span></td><td><span class="cal-day">26</span></td></tr>
+              <tr><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
+            </tbody>
+          </table>
+        <p class="legend"><span class="swatch" aria-hidden="true"></span> Date with a list</p>
+      </section>
+    </aside>
+    <main id="days">
+      <noscript>
+        <style>
+          .day-panel { display: block !important; }
+        </style>
+        <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
+      </noscript>
+        <section class="day-panel is-selected" id="day-2026-12-17" data-date="2026-12-17">
+          <header class="day-header">
+            <h2><time datetime="2026-12-17">2026-12-17</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-17.html">Day page</a><a href="days/2026-12-17.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-17-rank-1" data-rank="1" data-author="@dextune" data-likes="372" data-reposts="23" data-bookmarks="542">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/dextune/status/2128731027623268860">@dextune</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-04T13:00:00+07:00">2026-12-04 13:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/dextune/status/2128731027623268860">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/dextune/status/2128731027623268860">https://x.com/dextune/status/2128731027623268860</a></p>
+          <ul class="metrics">
+            <li><strong>372</strong> likes</li>
+            <li><strong>23</strong> reposts</li>
+            <li><strong>542</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">StdGEN
+
+Generate a 3D character from a single image, with semantic parts kept separate
+
+StdGEN prepares the reference in an A-pose, generates multiple views, reconstructs the character, then refines it across multiple layers. Decomposed generation is the default.
+
+Model offloading can reduce VRAM use, but may slow inference. Training uses full body images, so half body photos may give poorer results.
+
+The tool is research oriented, and its released checkpoints are for research purposes only.
+
+https://t.co/Qb5OYVfSv3</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-2" data-rank="2" data-author="@zer0point_eth" data-likes="790" data-reposts="59" data-bookmarks="960">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/zer0point_eth/status/2132125211768053930">@zer0point_eth</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-13T21:47:00+07:00">2026-12-13 21:47 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/zer0point_eth/status/2132125211768053930">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/zer0point_eth/status/2132125211768053930">https://x.com/zer0point_eth/status/2132125211768053930</a></p>
+          <ul class="metrics">
+            <li><strong>790</strong> likes</li>
+            <li><strong>59</strong> reposts</li>
+            <li><strong>960</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">GPT-6.2 Astra is completely transforming 3D character workflows in Blender
+
+By combining generative 3D tools with autonomous coding agents, modeling and rigging anime characters in Blender just became effortless
+
+Here is the exact developer pipeline:
+
+→ generate modular low-poly parts (head, hair, body, and clothing) separately using Tripo P2 for clean mesh separation
+→ prompt GPT-6.2 Astra to merge, stitch, and clean up the meshes inside Blender automatically
+→ rig the character using VRM 1.0, letting the agent assist on bone placement and skeleton setup
+→ have Astra build a custom toon shader directly inside Blender using advanced node networks
+
+From a 2D concept to a fully rigged, expressive 3D anime model. Zero manual pipeline friction</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-3" data-rank="3" data-author="@0x_rody" data-likes="28" data-reposts="2" data-bookmarks="22">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/0x_rody/status/2126707460006392029">@0x_rody</a></h3>
+              <p class="posted">Posted <time datetime="2026-11-28T22:59:00+07:00">2026-11-28 22:59 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/0x_rody/status/2126707460006392029">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/0x_rody/status/2126707460006392029">https://x.com/0x_rody/status/2126707460006392029</a></p>
+          <ul class="metrics">
+            <li><strong>28</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>22</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">holy f*ck, 3d modeling just got this easy
+
+I dropped a toon girl in a tracksuit into my own 3d tool and every part has its own material: hair, jacket, stripes, sneakers
+
+my grok bot did the heavy lifting
+
+jev made every decision: which tool to use for each part, keep the render or redo it. I just directed.
+
+if you work in design, this is what 2027 looks like.
+learn these asap:
+
+→ stdgen: one image of a character in, a 3d model already split into body, clothes and hair
+https://t.co/eeLg7I6nO5
+
+→ hunyuan3d 2.1: tencent's open model that builds a production-ready 3d asset with pbr materials from one image
+https://t.co/lt0ZPzqxKT
+
+→ trellis.2: microsoft's 4b model that turns an image into a fully textured 3d asset in seconds
+https://t.co/ymWeBAH1GZ
+
+→ holopart: breaks any 3d shape into complete, separate parts you can edit one by one
+https://t.co/ruzE1ugbuJ
+
+→ unirig: one model that rigs any 3d character, skeleton and skinning included
+https://t.co/1kE1yeX5LN
+
+→ lhm: a single photo of a person becomes an animatable 3d human in seconds
+https://t.co/WQTgdcOv3D
+
+→ mcp for blender: lets your ai agent model, light and render in blender from a prompt
+https://t.co/WLd51EtG0n
+
+send this to a 3d artist who still models every character by hand and read the article below:</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-4" data-rank="4" data-author="@fe_yukichi" data-likes="56" data-reposts="5" data-bookmarks="38">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/fe_yukichi/status/2131355400444502497">@fe_yukichi</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-11T18:48:00+07:00">2026-12-11 18:48 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/fe_yukichi/status/2131355400444502497">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/fe_yukichi/status/2131355400444502497">https://x.com/fe_yukichi/status/2131355400444502497</a></p>
+          <ul class="metrics">
+            <li><strong>56</strong> likes</li>
+            <li><strong>5</strong> reposts</li>
+            <li><strong>38</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+            <li>print prep</li>
+          </ul>
+          <div class="post-text">NanoBanana 3 × Tripo H3.5
+1枚の絵をレイヤー分けでパーツに分けて、フィギュア風の3Dモデルを作ってみました【PR:Tripo様】
+
+H3.5は1回生成でもきれいだけど、パーツごとに作ったらめっちゃきれいに作れました！
+可愛すぎて、3Dプリントもやりたくなってきた😂
+
+作成方法はリプにまとめます https://t.co/PK21LUPALn</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-5" data-rank="5" data-author="@SteveBlackbeard" data-likes="20" data-reposts="3" data-bookmarks="11">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/SteveBlackbeard/status/2127160499553108420">@SteveBlackbeard</a></h3>
+              <p class="posted">Posted <time datetime="2026-11-30T04:59:00+07:00">2026-11-30 04:59 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/SteveBlackbeard/status/2127160499553108420">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/SteveBlackbeard/status/2127160499553108420">https://x.com/SteveBlackbeard/status/2127160499553108420</a></p>
+          <ul class="metrics">
+            <li><strong>20</strong> likes</li>
+            <li><strong>3</strong> reposts</li>
+            <li><strong>11</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>print prep</li>
+          </ul>
+          <div class="post-text">If you 3D print, you dont need any modeling skills.
+
+This workflow is fast and simple
+
+Generate a 360° / 8-view character or object image in ChatGPT → generate the model from those images with Hunyuan3D (free) / Tripo / Meshy (on the platform with MCP or API) → repair the mesh to manifold with Antigravity Gemini Neon/Kimi Code/Claude Code Fable/Codex ChatGPT Astra → use the same models (Gemini/Kimi/Claude/ChatGPT) to split it and add pins/sockets with the CatPin addon by @vtuberkaibou → export to CHITUBOX or your slicer → and if you want, the same Gemini/Kimi/Claude/ChatGPT can place the supports for you with supervision.
+
+Ready to print 
+
+No modeling knowledge required. The workflow is optimized to split the print into parts so you can create even larger pieces.
+
+https://t.co/7erPTjSwQN
+
+#3DPrinting #AI3D #ResinPrinting #Blender3D #3DPrint</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-6" data-rank="6" data-author="@Sumus_Os" data-likes="1491" data-reposts="30" data-bookmarks="383">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Sumus_Os/status/2131069454809448902">@Sumus_Os</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-10T23:52:00+07:00">2026-12-10 23:52 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Sumus_Os/status/2131069454809448902">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Sumus_Os/status/2131069454809448902">https://x.com/Sumus_Os/status/2131069454809448902</a></p>
+          <ul class="metrics">
+            <li><strong>1491</strong> likes</li>
+            <li><strong>30</strong> reposts</li>
+            <li><strong>383</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">OMG, we can finally make 3D animations of ANY character we love!
+
+This isn't just an AI-generated video. It's the ENTIRE 3D production pipeline, from modeling to rendering!➡️https://t.co/uU3ASsrhU0
+
+I gave Sumus just ONE image, and it built the 3D model in Blender on its cloud computer, rigged the skeleton, and keyframed the animation! 
+
+It can even change my catgirl's outfits! 
+
+From a single image to a fully animated 3D video, all done with Sumus.
+
+You HAVE to try this!</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-7" data-rank="7" data-author="@cutetoxicguy" data-likes="17" data-reposts="0" data-bookmarks="23">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/cutetoxicguy/status/2132860734430191982">@cutetoxicguy</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-15T22:30:00+07:00">2026-12-15 22:30 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/cutetoxicguy/status/2132860734430191982">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/cutetoxicguy/status/2132860734430191982">https://x.com/cutetoxicguy/status/2132860734430191982</a></p>
+          <ul class="metrics">
+            <li><strong>17</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>23</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>cloth layering</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">🧵 MeshTailor takes clothes cut from one 3D character and fits them to another
+
+Import a body and some separate clothing pieces. The browser tool can fit the existing pieces by hand or build a new garment from a cutout, using its fit and paint as references.
+
+It pairs with MeshShears, which separates clothes and props from a fused character mesh. Pieces marked as joined there, such as a bag and its strap, can arrive already connected.
+
+👕 You can rebuild the clothing from panels
+
+MeshTailor measures the source garment, grades the proportions to the new body and constructs flat panels that are sewn and draped in the simulation. Built-in patterns include a tunic, dress, robe and one-shoulder toga.
+
+Set a piece to Cloth and gravity can pull it down, sideways or toward the body while you fit it. Solid pieces such as buckles keep their shape. There are manual tools for closing holes and repairing rough edges left by a cut.
+
+🔎 Check the outfit in motion poses before export
+
+The pose check can show a crouch, a stride or raised arms and mark intersections in red. It recognizes several rigs by bone name, including Mixamo, Rigify, Unreal and VRM.
+
+You can pin notes to problem areas and export a ZIP with the notes, their coordinates and a marked screenshot. The tool also exports rigged GLB, and the browser version can run offline from a local copy.
+
+Try it with the bundled test character
+https://t.co/c06C60pEfA
+GitHub
+https://t.co/TWW7WIr5Tb
+
+#CharacterArt #GameDev</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-8" data-rank="8" data-author="@thegreatest_sv" data-likes="785" data-reposts="80" data-bookmarks="1267">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/thegreatest_sv/status/2125614738943934706">@thegreatest_sv</a></h3>
+              <p class="posted">Posted <time datetime="2026-11-25T22:37:00+07:00">2026-11-25 22:37 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/thegreatest_sv/status/2125614738943934706">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/thegreatest_sv/status/2125614738943934706">https://x.com/thegreatest_sv/status/2125614738943934706</a></p>
+          <ul class="metrics">
+            <li><strong>785</strong> likes</li>
+            <li><strong>80</strong> reposts</li>
+            <li><strong>1267</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">holy f*ck, 3D artists are not ready for this
+
+the whole 3D pipeline is getting automated, piece by piece.
+
+modeling. retopo. rigging. texturing. scanning.
+
+one person with the right open-source stack can now go from a single photo to a rigged, textured model in an afternoon.
+
+and every one of these tools is free on GitHub.
+
+7 repos every 3D artist NEEDS to know in 2027:
+
+1. SAM 3D Objects - META'S PHOTO-TO-3D MODEL
+
+point at any object in a photo and get its full 3D shape, texture and position in the scene.
+
+https://t.co/n8aLdOr6XU
+
+2. Stable Fast 3D - IMAGE TO TEXTURED MESH IN SECONDS
+
+one image in, a game-ready UV-unwrapped mesh out. built for speed.
+
+https://t.co/Gbli1zIai2
+
+3. MeshAnything V2 - AI RETOPOLOGY LIKE A REAL ARTIST
+
+turns messy scans and AI meshes into clean, low-poly topology that looks hand-made.
+
+https://t.co/w0kpQloQMU
+
+4. UniRig - AUTO-RIG ANY 3D MODEL
+
+generates skeletons and skin weights automatically. humans, animals, creatures, anything.
+
+https://t.co/5Z8uaZoETK
+
+5. Dream Textures - STABLE DIFFUSION INSIDE BLENDER
+
+generate textures, concept art and project AI images onto your models without leaving Blender.
+
+https://t.co/onLVpL0fgb
+
+6. ComfyUI-3D-Pack - THE FULL 3D PIPELINE IN NODES
+
+dozens of 3D models (Gaussian splats, NeRF, mesh generators) chained together in ComfyUI.
+
+https://t.co/eCJrze874m
+
+7. Gaussian Splatting - PHOTOREALISTIC 3D FROM YOUR PHONE
+
+capture a real place with photos and get a 3D scene that renders in real time.
+
+https://t.co/ONXMpZiyc2
+
+here's the thing:
+
+AI won't take your job as a 3D artist.
+
+the artist who chains these 7 tools together...maybe
+
+one of my latest experimental AI visuals:
+Head with liquid and toys inside it
+
+want the exact prompt?
+
+comment HEAD and I'll send it to you.</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-9" data-rank="9" data-author="@cutetoxicguy" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/cutetoxicguy/status/2133426970679468125">@cutetoxicguy</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-17T12:00:00+07:00">2026-12-17 12:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/cutetoxicguy/status/2133426970679468125">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/cutetoxicguy/status/2133426970679468125">https://x.com/cutetoxicguy/status/2133426970679468125</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">🧍 Homunculus turns a character image into a textured, rigged 3D model that can copy a dance from video.
+
+Shubhankar Abhay Kamthankar built it as a local web app. You can start with one picture, a four-view turnaround sheet, or an existing 3D model that needs a rig.
+
+For a single image, the pipeline can redraw the character in a clean T-pose. It then builds a rough 3D shape and uses a depth render from behind to guide a matching back view before handing the images to Pixal3D.
+
+🛠️ There’s a way to fix individual parts. If the fingers fuse together or the top of a helmet comes out wrong, you can mask the area, choose a corrected redraw, and rebuild that patch of geometry.
+
+Make-It-Animatable gives the mesh a 52-bone Mixamo-style skeleton and skin weights. UltraTex can paint six views of the character and bake them onto the rig’s texture layout.
+
+💃 For video motion, GVHMR estimates how the dancer moves, and the pipeline uses the background to compensate for camera movement. It can show the source clip and the retargeted character side by side.
+
+You can also generate a short animation with a text prompt using UniMate or reuse existing motion-capture clips. The export package can contain the rig, textures, and all the clips together, with GLB available during editing and FBX among the final export options.
+
+The documented setup uses Linux and a 24 GB RX 7900 XTX, with roughly 215 GB of disk for the full pipeline. Several included models have noncommercial terms.
+
+GitHub
+https://t.co/7l0XGwDzG6
+Video motion workflow
+https://t.co/KbscNRzCZQ
+
+#3DAnimation #Blender</div>
+        </article>
+        <article class="post" id="post-2026-12-17-rank-10" data-rank="10" data-author="@skecchyvrrrrrrr" data-likes="49" data-reposts="4" data-bookmarks="62">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/skecchyvrrrrrrr/status/1818808614976733435">@skecchyvrrrrrrr</a></h3>
+              <p class="posted">Posted <time datetime="2024-08-01T07:39:00+07:00">2024-08-01 07:39 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/skecchyvrrrrrrr/status/1818808614976733435">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/skecchyvrrrrrrr/status/1818808614976733435">https://x.com/skecchyvrrrrrrr/status/1818808614976733435</a></p>
+          <ul class="metrics">
+            <li><strong>49</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>62</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+          </ul>
+          <div class="post-text">[SIGGRAPH'24] CharacterGen: 2D →3D
+https://t.co/gBu1ZnQcZg
+https://t.co/Y6oSQMAGcT
+https://t.co/JUCMgXdGjz https://t.co/byCooj0rwP</div>
+        </article>
+          </div>
+        </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Post text is reproduced verbatim from <a href="data.json">data.json</a>. Dates are Indochina Time (ICT, UTC+7).</p>
+      <p><a href="feed.md">feed.md</a> is the Markdown archive of the same posts.</p>
+    </div>
+  </footer>
+  <script>
+
+(function () {
+  "use strict";
+
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".day-panel"));
+  var links = Array.prototype.slice.call(document.querySelectorAll("[data-day-link]"));
+  var picker = document.getElementById("day-picker");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function dateFromHash() {
+    var match = /^#day-(\d{4}-\d{2}-\d{2})$/.exec(window.location.hash);
+    return match ? match[1] : "";
+  }
+
+  function known(date) {
+    return panels.some(function (panel) {
+      return panel.getAttribute("data-date") === date;
+    });
+  }
+
+  function selectDay(date, options) {
+    if (!known(date)) return;
+    document.documentElement.setAttribute("data-day", date);
+    panels.forEach(function (panel) {
+      panel.classList.toggle("is-selected", panel.getAttribute("data-date") === date);
+    });
+    links.forEach(function (link) {
+      var on = link.getAttribute("data-day-link") === date;
+      if (on) link.setAttribute("aria-current", "date");
+      else link.removeAttribute("aria-current");
+    });
+    if (picker && picker.value !== date) picker.value = date;
+    var nextHash = "#day-" + date;
+    if (options.history === "push" && window.location.hash !== nextHash) {
+      history.pushState({ date: date }, "", nextHash);
+    }
+    if (options.scroll) {
+      var current = document.getElementById("day-" + date);
+      if (current) {
+        current.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "start"
+        });
+      }
+    }
+  }
+
+  var hashed = dateFromHash();
+  var latest = panels.length ? panels[0].getAttribute("data-date") : "";
+  var initial = known(hashed) ? hashed : latest;
+  if (initial) selectDay(initial, { scroll: Boolean(hashed) && known(hashed), history: "none" });
+
+  document.addEventListener("click", function (event) {
+    var target = event.target;
+    if (!target || !target.closest) return;
+    var link = target.closest("[data-day-link]");
+    if (!link) return;
+    event.preventDefault();
+    selectDay(link.getAttribute("data-day-link"), { scroll: true, history: "push" });
+  });
+
+  if (picker) {
+    picker.addEventListener("change", function () {
+      selectDay(picker.value, { scroll: true, history: "push" });
+    });
+  }
+
+  window.addEventListener("hashchange", function () {
+    var date = dateFromHash();
+    if (known(date)) selectDay(date, { scroll: true, history: "none" });
+    else if (latest) selectDay(latest, { scroll: false, history: "none" });
+  });
+})();
+
+  </script>
+</body>
+</html>
