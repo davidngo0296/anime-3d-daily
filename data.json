@@ -1,0 +1,152 @@
+{
+  "days": [
+    {
+      "date": "2026-12-17",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@dextune",
+          "url": "https://x.com/dextune/status/2128731027623268860",
+          "date": "2026-12-04 13:00 ICT",
+          "likes": 372,
+          "reposts": 23,
+          "bookmarks": 542,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "StdGEN\n\nGenerate a 3D character from a single image, with semantic parts kept separate\n\nStdGEN prepares the reference in an A-pose, generates multiple views, reconstructs the character, then refines it across multiple layers. Decomposed generation is the default.\n\nModel offloading can reduce VRAM use, but may slow inference. Training uses full body images, so half body photos may give poorer results.\n\nThe tool is research oriented, and its released checkpoints are for research purposes only.\n\nhttps://t.co/Qb5OYVfSv3"
+        },
+        {
+          "rank": 2,
+          "author": "@zer0point_eth",
+          "url": "https://x.com/zer0point_eth/status/2132125211768053930",
+          "date": "2026-12-13 21:47 ICT",
+          "likes": 790,
+          "reposts": 59,
+          "bookmarks": 960,
+          "stages": [
+            "generation",
+            "cloth layering",
+            "rigging & posing"
+          ],
+          "text": "GPT-6.2 Astra is completely transforming 3D character workflows in Blender\n\nBy combining generative 3D tools with autonomous coding agents, modeling and rigging anime characters in Blender just became effortless\n\nHere is the exact developer pipeline:\n\n→ generate modular low-poly parts (head, hair, body, and clothing) separately using Tripo P2 for clean mesh separation\n→ prompt GPT-6.2 Astra to merge, stitch, and clean up the meshes inside Blender automatically\n→ rig the character using VRM 1.0, letting the agent assist on bone placement and skeleton setup\n→ have Astra build a custom toon shader directly inside Blender using advanced node networks\n\nFrom a 2D concept to a fully rigged, expressive 3D anime model. Zero manual pipeline friction"
+        },
+        {
+          "rank": 3,
+          "author": "@0x_rody",
+          "url": "https://x.com/0x_rody/status/2126707460006392029",
+          "date": "2026-11-28 22:59 ICT",
+          "likes": 28,
+          "reposts": 2,
+          "bookmarks": 22,
+          "stages": [
+            "generation",
+            "cloth layering",
+            "rigging & posing"
+          ],
+          "text": "holy f*ck, 3d modeling just got this easy\n\nI dropped a toon girl in a tracksuit into my own 3d tool and every part has its own material: hair, jacket, stripes, sneakers\n\nmy grok bot did the heavy lifting\n\njev made every decision: which tool to use for each part, keep the render or redo it. I just directed.\n\nif you work in design, this is what 2027 looks like.\nlearn these asap:\n\n→ stdgen: one image of a character in, a 3d model already split into body, clothes and hair\nhttps://t.co/eeLg7I6nO5\n\n→ hunyuan3d 2.1: tencent's open model that builds a production-ready 3d asset with pbr materials from one image\nhttps://t.co/lt0ZPzqxKT\n\n→ trellis.2: microsoft's 4b model that turns an image into a fully textured 3d asset in seconds\nhttps://t.co/ymWeBAH1GZ\n\n→ holopart: breaks any 3d shape into complete, separate parts you can edit one by one\nhttps://t.co/ruzE1ugbuJ\n\n→ unirig: one model that rigs any 3d character, skeleton and skinning included\nhttps://t.co/1kE1yeX5LN\n\n→ lhm: a single photo of a person becomes an animatable 3d human in seconds\nhttps://t.co/WQTgdcOv3D\n\n→ mcp for blender: lets your ai agent model, light and render in blender from a prompt\nhttps://t.co/WLd51EtG0n\n\nsend this to a 3d artist who still models every character by hand and read the article below:"
+        },
+        {
+          "rank": 4,
+          "author": "@fe_yukichi",
+          "url": "https://x.com/fe_yukichi/status/2131355400444502497",
+          "date": "2026-12-11 18:48 ICT",
+          "likes": 56,
+          "reposts": 5,
+          "bookmarks": 38,
+          "stages": [
+            "generation",
+            "cloth layering",
+            "print prep"
+          ],
+          "text": "NanoBanana 3 × Tripo H3.5\n1枚の絵をレイヤー分けでパーツに分けて、フィギュア風の3Dモデルを作ってみました【PR:Tripo様】\n\nH3.5は1回生成でもきれいだけど、パーツごとに作ったらめっちゃきれいに作れました！\n可愛すぎて、3Dプリントもやりたくなってきた😂\n\n作成方法はリプにまとめます https://t.co/PK21LUPALn"
+        },
+        {
+          "rank": 5,
+          "author": "@SteveBlackbeard",
+          "url": "https://x.com/SteveBlackbeard/status/2127160499553108420",
+          "date": "2026-11-30 04:59 ICT",
+          "likes": 20,
+          "reposts": 3,
+          "bookmarks": 11,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "If you 3D print, you dont need any modeling skills.\n\nThis workflow is fast and simple\n\nGenerate a 360° / 8-view character or object image in ChatGPT → generate the model from those images with Hunyuan3D (free) / Tripo / Meshy (on the platform with MCP or API) → repair the mesh to manifold with Antigravity Gemini Neon/Kimi Code/Claude Code Fable/Codex ChatGPT Astra → use the same models (Gemini/Kimi/Claude/ChatGPT) to split it and add pins/sockets with the CatPin addon by @vtuberkaibou → export to CHITUBOX or your slicer → and if you want, the same Gemini/Kimi/Claude/ChatGPT can place the supports for you with supervision.\n\nReady to print \n\nNo modeling knowledge required. The workflow is optimized to split the print into parts so you can create even larger pieces.\n\nhttps://t.co/7erPTjSwQN\n\n#3DPrinting #AI3D #ResinPrinting #Blender3D #3DPrint"
+        },
+        {
+          "rank": 6,
+          "author": "@Sumus_Os",
+          "url": "https://x.com/Sumus_Os/status/2131069454809448902",
+          "date": "2026-12-10 23:52 ICT",
+          "likes": 1491,
+          "reposts": 30,
+          "bookmarks": 383,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "OMG, we can finally make 3D animations of ANY character we love!\n\nThis isn't just an AI-generated video. It's the ENTIRE 3D production pipeline, from modeling to rendering!➡️https://t.co/uU3ASsrhU0\n\nI gave Sumus just ONE image, and it built the 3D model in Blender on its cloud computer, rigged the skeleton, and keyframed the animation! \n\nIt can even change my catgirl's outfits! \n\nFrom a single image to a fully animated 3D video, all done with Sumus.\n\nYou HAVE to try this!"
+        },
+        {
+          "rank": 7,
+          "author": "@cutetoxicguy",
+          "url": "https://x.com/cutetoxicguy/status/2132860734430191982",
+          "date": "2026-12-15 22:30 ICT",
+          "likes": 17,
+          "reposts": 0,
+          "bookmarks": 23,
+          "stages": [
+            "cloth layering",
+            "rigging & posing"
+          ],
+          "text": "🧵 MeshTailor takes clothes cut from one 3D character and fits them to another\n\nImport a body and some separate clothing pieces. The browser tool can fit the existing pieces by hand or build a new garment from a cutout, using its fit and paint as references.\n\nIt pairs with MeshShears, which separates clothes and props from a fused character mesh. Pieces marked as joined there, such as a bag and its strap, can arrive already connected.\n\n👕 You can rebuild the clothing from panels\n\nMeshTailor measures the source garment, grades the proportions to the new body and constructs flat panels that are sewn and draped in the simulation. Built-in patterns include a tunic, dress, robe and one-shoulder toga.\n\nSet a piece to Cloth and gravity can pull it down, sideways or toward the body while you fit it. Solid pieces such as buckles keep their shape. There are manual tools for closing holes and repairing rough edges left by a cut.\n\n🔎 Check the outfit in motion poses before export\n\nThe pose check can show a crouch, a stride or raised arms and mark intersections in red. It recognizes several rigs by bone name, including Mixamo, Rigify, Unreal and VRM.\n\nYou can pin notes to problem areas and export a ZIP with the notes, their coordinates and a marked screenshot. The tool also exports rigged GLB, and the browser version can run offline from a local copy.\n\nTry it with the bundled test character\nhttps://t.co/c06C60pEfA\nGitHub\nhttps://t.co/TWW7WIr5Tb\n\n#CharacterArt #GameDev"
+        },
+        {
+          "rank": 8,
+          "author": "@thegreatest_sv",
+          "url": "https://x.com/thegreatest_sv/status/2125614738943934706",
+          "date": "2026-11-25 22:37 ICT",
+          "likes": 785,
+          "reposts": 80,
+          "bookmarks": 1267,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "holy f*ck, 3D artists are not ready for this\n\nthe whole 3D pipeline is getting automated, piece by piece.\n\nmodeling. retopo. rigging. texturing. scanning.\n\none person with the right open-source stack can now go from a single photo to a rigged, textured model in an afternoon.\n\nand every one of these tools is free on GitHub.\n\n7 repos every 3D artist NEEDS to know in 2027:\n\n1. SAM 3D Objects - META'S PHOTO-TO-3D MODEL\n\npoint at any object in a photo and get its full 3D shape, texture and position in the scene.\n\nhttps://t.co/n8aLdOr6XU\n\n2. Stable Fast 3D - IMAGE TO TEXTURED MESH IN SECONDS\n\none image in, a game-ready UV-unwrapped mesh out. built for speed.\n\nhttps://t.co/Gbli1zIai2\n\n3. MeshAnything V2 - AI RETOPOLOGY LIKE A REAL ARTIST\n\nturns messy scans and AI meshes into clean, low-poly topology that looks hand-made.\n\nhttps://t.co/w0kpQloQMU\n\n4. UniRig - AUTO-RIG ANY 3D MODEL\n\ngenerates skeletons and skin weights automatically. humans, animals, creatures, anything.\n\nhttps://t.co/5Z8uaZoETK\n\n5. Dream Textures - STABLE DIFFUSION INSIDE BLENDER\n\ngenerate textures, concept art and project AI images onto your models without leaving Blender.\n\nhttps://t.co/onLVpL0fgb\n\n6. ComfyUI-3D-Pack - THE FULL 3D PIPELINE IN NODES\n\ndozens of 3D models (Gaussian splats, NeRF, mesh generators) chained together in ComfyUI.\n\nhttps://t.co/eCJrze874m\n\n7. Gaussian Splatting - PHOTOREALISTIC 3D FROM YOUR PHONE\n\ncapture a real place with photos and get a 3D scene that renders in real time.\n\nhttps://t.co/ONXMpZiyc2\n\nhere's the thing:\n\nAI won't take your job as a 3D artist.\n\nthe artist who chains these 7 tools together...maybe\n\none of my latest experimental AI visuals:\nHead with liquid and toys inside it\n\nwant the exact prompt?\n\ncomment HEAD and I'll send it to you."
+        },
+        {
+          "rank": 9,
+          "author": "@cutetoxicguy",
+          "url": "https://x.com/cutetoxicguy/status/2133426970679468125",
+          "date": "2026-12-17 12:00 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "🧍 Homunculus turns a character image into a textured, rigged 3D model that can copy a dance from video.\n\nShubhankar Abhay Kamthankar built it as a local web app. You can start with one picture, a four-view turnaround sheet, or an existing 3D model that needs a rig.\n\nFor a single image, the pipeline can redraw the character in a clean T-pose. It then builds a rough 3D shape and uses a depth render from behind to guide a matching back view before handing the images to Pixal3D.\n\n🛠️ There’s a way to fix individual parts. If the fingers fuse together or the top of a helmet comes out wrong, you can mask the area, choose a corrected redraw, and rebuild that patch of geometry.\n\nMake-It-Animatable gives the mesh a 52-bone Mixamo-style skeleton and skin weights. UltraTex can paint six views of the character and bake them onto the rig’s texture layout.\n\n💃 For video motion, GVHMR estimates how the dancer moves, and the pipeline uses the background to compensate for camera movement. It can show the source clip and the retargeted character side by side.\n\nYou can also generate a short animation with a text prompt using UniMate or reuse existing motion-capture clips. The export package can contain the rig, textures, and all the clips together, with GLB available during editing and FBX among the final export options.\n\nThe documented setup uses Linux and a 24 GB RX 7900 XTX, with roughly 215 GB of disk for the full pipeline. Several included models have noncommercial terms.\n\nGitHub\nhttps://t.co/7l0XGwDzG6\nVideo motion workflow\nhttps://t.co/KbscNRzCZQ\n\n#3DAnimation #Blender"
+        },
+        {
+          "rank": 10,
+          "author": "@skecchyvrrrrrrr",
+          "url": "https://x.com/skecchyvrrrrrrr/status/1818808614976733435",
+          "date": "2024-08-01 07:39 ICT",
+          "likes": 49,
+          "reposts": 4,
+          "bookmarks": 62,
+          "stages": [
+            "generation"
+          ],
+          "text": "[SIGGRAPH'24] CharacterGen: 2D →3D\nhttps://t.co/gBu1ZnQcZg\nhttps://t.co/Y6oSQMAGcT\nhttps://t.co/JUCMgXdGjz https://t.co/byCooj0rwP"
+        }
+      ]
+    }
+  ]
+}
