@@ -1,6 +1,158 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@nukosama",
+          "url": "https://x.com/nukosama/status/2133572980089471079",
+          "date": "2026-12-17 21:40 ICT",
+          "likes": 40,
+          "reposts": 0,
+          "bookmarks": 56,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "作り方👇\nこれをChatGPTにコピペするとたぶん作れるはず。\n\n① 使用ツール\n・NB3（Gemini）→キャラデザイン\n・Tripo→3Dモデルの生成\n・GPT-6.3 Astra（Codex）→モデルの調整、リギング、物理演算、アニメーション\n\n② デザイン画と四面図の作成\nまず手描きもしくは画像生成でキャラクターのデザイン画を作ります。画像生成するならNB3おすすめ。\n・正面向きの全身\n・白背景\n・陰影は薄め\n・手足を胴体から離す\n・髪や衣装の細部まで描写\n完成したイラストをTripoのImage to Multiviewに通して、前後左右の四面図を生成します。\n\n③ 3D化するパーツを分ける\nここがかなり重要です。\nTripoのEdit Multiviewを使って、生成した画像を次の2種類に加工します。\n①髪・髪飾り・耳を含む頭部\n②衣装を着た首から下の身体\n頭部は表情をあとから作るため、目・眉・口・まつげを消して鼻だけ残します。\n④ 身体はTポーズにする\n身体は両腕を水平に伸ばしたTポーズにします。\n指は1本ずつ離し、振袖は腰に接触しないように垂らします。\n3D化したときに腕と胴体、衣装と身体がくっつくと動かすのが大変なので、画像の段階で調整しておきます。\n\n⑤ Tripoで3Dモデルを生成\n頭と身体をそれぞれTripoのImage to Modelで3D化。\n今回使用したAPI設定はこちら。\n・モデル：P2\n・Quad Mesh：ON\n・面数上限：25,000\n・Texture：ON\n・Texture Quality：Detailed\n・PBR：OFF\n生成したFBXをBlenderに読み込んで調整します。\n\n⑥ Astraにモデルを調整させる\nここからはCodexでAstraに作業してもらいます。\n以下のように指示します。\n「Blenderを使って頭と身体を合体してください。元絵と頭身、肩幅、手足の長さを比較し、首の接続部分の形状と肌色を自然に統一してください。正面・背面・左右・斜めの8方向から確認してください」\n\n⑦ 表情を作る\n表情はイラストのかわいさを維持するため、テクスチャを切り替える方式を採用しました。\n「目・眉・口を独立させ、顔の曲面に沿わせて配置してください。笑顔、閉じ目、ウインク、驚きなどの差分を作り、正面だけでなく横顔でも崩れないようにしてください」\n今回は以前作ったキャラの表情素材も再利用しています。\n\n⑧ リギング\n次にキャラクターを動かすための骨を入れます。\n「人体の形状に合わせて全身をリギングしてください。特に肩・股関節・膝・手首の回転中心を確認し、指も1本ずつ動かせるようにしてください。衣装は身体から分離し、専用のボーンとウェイトを設定してください」\n\n⑨ 物理演算\nキャラのかわいさに直結するのが揺れ物です。\n今回の振袖は片側15節のボーンを使用。\n「前髪、横髪、後ろ髪、アホ毛、振袖、帯、スカートに物理演算や衝突補正を設定してください。動き出しは遅れて追従し、停止後は自然に揺れ戻るようにしてください」\n\n⑩ 動作確認と修正\nいきなり踊らせる前に動作確認をします。\n・バンザイ\n・しゃがみ\n・歩行\n・握り拳\n・ピース\n・全身の回転\n「関節の潰れ、衣装の貫通、ポリゴンの伸び、足滑りを検査し、修正前後を同じアングルで比較してください」\nこの工程を繰り返して完成度を上げます。\n\n⑪ 費用と紹介リンク\n\nちなみに今回のキャラの採用分の生成費用は、\n頭部：125 APIクレジット\n身体：125 APIクレジット\n合計：250 APIクレジット\n※元絵・試作・仕上げは別途。StudioとAPIのクレジットは別です。\n\nTripoを試してみたい方はこちらからどうぞ👇\nhttps://t.co/7PxzwCruiZ\n#PR"
+        },
+        {
+          "rank": 2,
+          "author": "@luccacerf",
+          "url": "https://x.com/luccacerf/status/2133652952355123286",
+          "date": "2026-12-18 02:57 ICT",
+          "likes": 13,
+          "reposts": 0,
+          "bookmarks": 14,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "I wasn't prepared for how far this pipeline could go...\n\nOne reference image in, a fully rigged and animated game character out. And this is how I built my footman \n\nVisual reference\n       ↓\nNano Banana 3\n       ↓\nFull character concept art\n       ↓\nConcept art of the separate components\n       ↓\nTripo H3.5 (Image to 3D)\n       ↓\n6 textured base meshes generated\n ├── Mannequin\n ├── Head\n ├── Helmet\n ├── Chest plate\n ├── Pauldron\n └── Boot\n       ↓\nAutomatic simplification (Meshoptimizer)\n       ↓\nGeometry prep with Python\n       ↓\nMesh cutting, mirroring and fitting\n       ↓\nProcedural modeling of extra parts\n ├── Sword\n ├── Shield and strap\n ├── Gloves\n ├── Belt and buckle\n ├── Knee pads\n ├── Bracers\n ├── Tabard\n └── Other accessories\n       ↓\nAssembly of 29 modular components\n       ↓\nProportion and fit adjustments\n       ↓\nSkinning and weight calculation with Python\n       ↓\nBlender + custom rig (50 bones)\n       ↓\nBinding parts to the skeleton\n       ↓\nDeformation and clipping tests\n       ↓\nAnimations (14 clips)\n       ↓\nGame optimization\n       ↓\nGLB → Three.js"
+        },
+        {
+          "rank": 3,
+          "author": "@BytePlusGlobal",
+          "url": "https://x.com/BytePlusGlobal/status/2133212140517392795",
+          "date": "2026-12-16 21:46 ICT",
+          "likes": 87,
+          "reposts": 16,
+          "bookmarks": 40,
+          "stages": [
+            "generation",
+            "cloth layering",
+            "print prep"
+          ],
+          "text": "Finer geometry. More realistic materials. Precise part editing. 🚀\nMeet Dola Seed3D 3.0, a native 3D generation model built for professional workflows.\n• Geometry Generation — Five levels of geometric detail, up to 4096³ voxel resolution. Reconstruct complex structures from just 1–6 reference views.\n• Texture Generation — 4K/8K textures with consistent details across views, and PBR materials for natural relighting.\n• PartGen — Split assets into individual parts, complete missing surfaces, and refine selected components."
+        },
+        {
+          "rank": 4,
+          "author": "@Solenxp",
+          "url": "https://x.com/Solenxp/status/2133682696601674232",
+          "date": "2026-12-18 04:56 ICT",
+          "likes": 24,
+          "reposts": 1,
+          "bookmarks": 7,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "this is f*cking insane.\n\ntripo glued my frog's cape to his arms, and claude opus 5.5 just rebuilt it as one sheet of cloth and gave it real physics in under 5 minutes.\n\nhere are 12 github projects to put a cape on your own character:\n\nCLAUDE x BLENDER\n01 / MCP for Blender → claude controls blender directly\nhttps://t.co/MgnumRvDbe\n02 / Blender Skills → blender 5.3 workflows as skills for claude code\nhttps://t.co/xJH0i0xSRr\n\nIMAGE TO 3D\n03 / TRELLIS.2 → one image in, a textured 3d asset out, by microsoft\nhttps://t.co/CjTmCSap8q\n\nRIG IT\n04 / SkinTokens → skeleton and skin weights in one pass, from the authors of unirig\nhttps://t.co/YuYzDHWpYP\n\nCAPES THAT HANG RIGHT\n05 / AC9 Cloth Sim → a blender add-on that sews garment patterns and drapes them on a body\nhttps://t.co/iS3C3P8LNv\n06 / PPF Contact Solver → cloth, rods and solids that never pass through each other\nhttps://t.co/EYVzoRTwzh\n07 / libuipc → contact that keeps cloth from going through a body, in python and c++\nhttps://t.co/sRkuaam50F\n08 / Newton → gpu physics engine on nvidia warp, the cloth solver ac9 runs on\nhttps://t.co/Frrm2gVPkl\n09 / OpenCloth → cloth simulation algorithms in short readable code\nhttps://t.co/tXxoVOJqLs\n10 / PositionBasedDynamics → the method my cape bones run on\nhttps://t.co/9BA0JGHm97\n11 / Ten Minute Physics → short demos with code for cloth and ropes, by the author of position based dynamics\nhttps://t.co/hxmYNUruld\n\nPUT IT IN A GAME\n12 / Godot → a free engine, my frog plays in it from one .glb file\nhttps://t.co/BiR0qKnU7I\n\nchatgpt drew him twice: the frog with no cape, and the cape alone on an invisible body. tripo turned each one into a model and rigged the frog with 78 bones. my first try was one model, frog and cape together, and tripo skinned 82% of the cape to his upper arms, so it flew up every time he raised them.\n\nclaude's first script cut a simple cape pattern on his body, a 41 by 64 grid from the shoulders to the hem, took the red and the gold from tripo's cape and draped it on his back with blender cloth for 100 frames. the second gave it 48 bones, ran the cape physics over every clip and baked it into keys, so the game runs no physics at all. both scripts together took 254 seconds, and the same file plays in godot.\n\nthe full 12 step guide is in the article below, the cape prompt is in the reply."
+        },
+        {
+          "rank": 5,
+          "author": "@mugenrenpou",
+          "url": "https://x.com/mugenrenpou/status/2133263207926210975",
+          "date": "2026-12-17 01:09 ICT",
+          "likes": 17,
+          "reposts": 5,
+          "bookmarks": 8,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "Tripo（@TripoAI_Japan・@tripoai）に、正面のみのキャラクターイメージを読み込み、生成されたモデルを3Dプリントしました。\n\n有料プランと同等の機能（マルチビュー生成やエクスポートなど）を使用させていただいております。AIモデルはTripo H3.5 Previewを用いました。現在は、最新のTripo H3.5が利用可能です。\n\nTripoは、テキストやイメージから3Dモデルを、短時間で生成・編集が可能なAIプラットフォームです。\n\n先程、正面のみとしましたが、読み込んだ正面のイメージから背面・右面・左面のイメージ（マルチビュー）を生成し、モデルを生成する機能も実装されています。また、自分自身で用意した正面・背面・右面・左面のイメージからのモデル生成も可能です。\n\n今回は、マルチビュー生成のステップを挟まずに、正面のイメージよりモデル生成を実行しました。生成されたモデルをOBJでエクスポートし、モデリングソフト上で台座と分離して、本体のみを3Dプリントしております。台座につきましては、別途作業を進める予定です。\n\n感想ですが、再現力と表現力の高さはさることながら、情報が欠如する部分・部位の補完力についても、非常に高い精度を感じさせられます。背面の情報が無いことにより、デティール的な限界は感じますが、ボリューム感やフォルムの埋め合わせは秀逸と言わざるを得ません。マルチビューを工程に挟むことで、より思い通りの結果が得られるようになります。\n\n今回の生成で使用したキャラクターは、当方のプロジェクトのためにご依頼したキャラクターイラストが根底にあります。そのイラストより、実際にキャラクターのモデリングをおこないました。そこから、可動モデル化のためボリュームの変更等を進めました。そのイメージから、さらに生成AIでフィギュア風にアレンジしたイメージを用いてモデル生成をしております。\n\n今回のプロセスを経たことで、Tripoの有用性の高さを再認識させられました。\n\n・完成度を高めるための指標が得られる。\n・スマートメッシュにより見直しができる。\n・埋め合わせにより妥協を最小に抑えられる。\n\n結果的に、以下に繋がるのが最大の魅力です。\n\n・より思い通りの結果が得易くなる。\n\n生成AIを使用せず、そもそも存在していない状況下で、様々なプロジェクトに携わってきました。あの頃にTripoがあれば、さらに先に進めていたと実感させられます。\n\nだからこそがあれば、それによって培った経験を活かすためにも、Tripoは強力な支えになってくれると考えます。\n\nhttps://t.co/THWQuSiuQT\n\n#TripoAI #3Dprint #3Dprinting"
+        },
+        {
+          "rank": 6,
+          "author": "@ideogram_ai",
+          "url": "https://x.com/ideogram_ai/status/2133306901047787635",
+          "date": "2026-12-17 04:02 ICT",
+          "likes": 324,
+          "reposts": 51,
+          "bookmarks": 127,
+          "stages": [
+            "generation"
+          ],
+          "text": "Introducing 3D in Ideogram, built for creative control.\n\nState-of-the-art models including Tripo 3.1, Hunyuan 3D Pro, Meshy 7.5 and now Seed 3D 3.0. Start from an image or a prompt, then set the angles, polygon count and materials.\n\nLive now in the app and in the API. https://t.co/b914FArE9B"
+        },
+        {
+          "rank": 7,
+          "author": "@meng_shengyu",
+          "url": "https://x.com/meng_shengyu/status/2133361534147404197",
+          "date": "2026-12-17 07:40 ICT",
+          "likes": 16,
+          "reposts": 5,
+          "bookmarks": 44,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "A new image-to-3D model that keeps the face count down so agents have less mesh to work with.\n\nAlaya Lab's MeshAxiom takes an image and a target face count. It predicts vertices and topology in separate stages and outputs a low-poly mesh directly. On 500 held-out Unreal Engine assets, targets of 2K, 4K and 8K faces yielded averages of 1,978, 4,188 and 8,837, respectively. At 4K, median geometry generation time was 6.7 seconds on one H200. The authors' code is Apache-2.0, but they haven't issued a separate public license for their own weights, and some workflow tools aren't released. Check the terms before commercial use.\n\nThe authors call this AI operability. An asset can look good and still be expensive for an agent to handle. MeshAxiom sets the budget at generation time instead of decimating the finished mesh. In a small comparison against dense TRELLIS.2 assets across export, rigging, animation and scene assembly, the reported savings were about 2–32% in tokens and 7–76% in time. Those are results from these tasks, not a general guarantee.\n\nRepo: https://t.co/kPGoMZLejY\nWeights: https://t.co/CIrQTDc6Hd\nPaper: https://t.co/azHJYf9B8t"
+        },
+        {
+          "rank": 8,
+          "author": "@m4lkxx",
+          "url": "https://x.com/m4lkxx/status/2133447448286613669",
+          "date": "2026-12-17 13:21 ICT",
+          "likes": 1476,
+          "reposts": 137,
+          "bookmarks": 2866,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "print prep"
+          ],
+          "text": "stop generating ugly 3D slop with GPT-6.3 Astra until you send this list to Codex\n\na f*cking goldmine for turning GPT-6.3 Astra into a 3D studio...\n\n370K+ GitHub stars across 20 open-source Blender, CAD, Splatting and 3D repos\n\nno Blender MCP, no CAD engine, no 3D splatting = 15% of what Astra can actually build\n\n20 repos to feed Codex first:\n\n> 3D modeling, sculpting & CAD:\n\n1. Blender MCP → lets GPT-6.3 Astra model, light and render in Blender 3D (39.5K ★)\nhttps://t.co/eYk5Hiz1AC\n\n2. FreeCAD → parametric 3D CAD modeler scripted straight in Python (36.6K ★)\nhttps://t.co/5ROjP7DuiO\n\n3. OpenSCAD → code-first solid 3D CAD for parts and 3D printing (10.9K ★)\nhttps://t.co/x16dmGzVTa\n\n4. CadQuery → clean Python API for precision mechanical 3D CAD (6.3K ★)\nhttps://t.co/3gICb92huW\n\n5. Manifold → fast watertight 3D boolean mesh geometry engine (2.5K ★)\nhttps://t.co/mEzZz0TAOE\n\n> AI text/image-to-3D & Gaussian Splatting:\n\n6. 3D Gaussian Splatting → photoreal real-time 3D scene reconstruction (24.7K ★)\nhttps://t.co/f3fxGtqyse\n\n7. Hunyuan3D-2 → high-res open-source textured 3D asset generator (15.9K ★)\nhttps://t.co/BdImrlUZwF\n\n8. TRELLIS → Microsoft's structured 3D mesh and splat generator (14.6K ★)\nhttps://t.co/nasKrU00xM\n\n9. nerfstudio → modular studio for training neural 3D scenes (12.4K ★)\nhttps://t.co/DzHfFsCRiV\n\n10. TripoSR → sub-second single-image to 3D mesh reconstruction (7.7K ★)\nhttps://t.co/GehtFwMmLj\n\n> WebGL/WebGPU 3D worlds & shaders:\n\n11. Three.js → 4K 3D worlds, lighting and shaders in one HTML file (121.4K ★)\nhttps://t.co/V6zTkj4GeA\n\n12. SuperSplat → browser editor and viewer for 3D Gaussian Splats (10.8K ★)\nhttps://t.co/vRR6ElOy5T\n\n13. model-viewer → drop-in interactive 3D and AR web showcase component (8.4K ★)\nhttps://t.co/RaNBOhnx0m\n\n14. gsplat → CUDA-accelerated rasterizer for fast Gaussian Splatting (6.1K ★)\nhttps://t.co/ymSWvPNLLz\n\n15. Lygia → cross-platform GLSL and WGSL shader library for 3D materials (3.6K ★)\nhttps://t.co/NgOc5aYJp0\n\n> digital humans, meshes & 3D pipelines:\n\n16. LivePortrait → controllable facial expression and digital human animation (19.8K ★)\nhttps://t.co/CA7poyrm16\n\n17. Open3D → Python and C++ library for 3D point clouds and meshes (14.3K ★)\nhttps://t.co/zKsbi8Txvm\n\n18. MeshLab → automated 3D mesh cleanup, remeshing and repair (6.0K ★)\nhttps://t.co/J5rYqQpLlh\n\n19. InstantMesh → fast multi-view 3D mesh reconstruction from one image (4.7K ★)\nhttps://t.co/39N0HBbe4D\n\n20. trimesh → pure Python toolkit to inspect, slice and export STL/GLB (3.8K ★)\nhttps://t.co/CMNZGiCz2d\n\nstart with 3, not 20: Blender MCP, Three.js, TRELLIS\n\npaste this post into Codex and let it install what your 3D build actually needs\n\nthen read the full GPT-6.3 Astra guide below ↓"
+        },
+        {
+          "rank": 9,
+          "author": "@0xKense1",
+          "url": "https://x.com/0xKense1/status/2132495464809271786",
+          "date": "2026-12-14 22:18 ICT",
+          "likes": 75,
+          "reposts": 8,
+          "bookmarks": 102,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering",
+            "print prep"
+          ],
+          "text": "THIS IS F*CKING WILD...\n\n3 CLAUDE AGENTS CAN TURN ONE DRAWING INTO A GAME WARRIOR THAT WALKS WITH A SPEAR.\n\nTurning your sketch into a 3D model. Cutting him into 20 parts. Giving him a skeleton. Locking a spear in his fist. Teaching him to walk.\n\nHere are 13 GitHub projects to build your own:\n\nTRIPO x CLAUDE\n\n01 / Tripo Studio MCP → claude code generates, textures, edits parts and rigs models in tripo studio\nhttps://t.co/SCKEL4wBXa\n\n02 / Tripo Python SDK → send a drawing from a script, get a textured 3d model back\nhttps://t.co/DSOOEjeNVX\n\n03 / Tripo for Blender → tripo's official blender extension, make models without leaving blender\nhttps://t.co/nHk26A9rI9\n\n04 / UniRig → tripo's open source auto rigger for humans, animals and objects\nhttps://t.co/wuxMRZ7a6j\n\nCLAUDE x BLENDER\n\n05 / Blender MCP → blender's own mcp from blender lab: claude runs python, reads the scene, searches the api docs and takes screenshots\nhttps://t.co/xbXBntLoNZ\n\n06 / Blender Skills → ready claude skills for rigging, baking, animation, export and checks\nhttps://t.co/0oN0s6Z306\n\nARMOUR & SPEAR\n\n07 / PyMeshLab → cleans, repairs and measures a 3d model from python\nhttps://t.co/wIN6GUckPi\n\n08 / build123d → write a spear shaft, a shield or a helmet as python code\nhttps://t.co/Ee24Bil5OR\n\nRIG & WALK\n\n09 / Robust Weight Transfer → copies skin weights from a body in one click, armpits and between the legs included\nhttps://t.co/g49DTFK3yC\n\n10 / Dem Bones → EA's algorithm that pulls bones and skin weights out of example poses\nhttps://t.co/p3jln70jMJ\n\n11 / Animation Retargeting → copies a walk or any animation from one skeleton onto another\nhttps://t.co/22HaavBIyL\n\n12 / Mixamo Converter → turns mixamo animations into root motion that unreal plays right\nhttps://t.co/mQ1m3wazFB\n\nTEXTURES\n\n13 / Texel Density Checker → gives every armour plate the same texture sharpness\nhttps://t.co/6oSvHoonMm\n\nmy hoplite came out of tripo h3.5 as one solid model. my 3 opus 5.5 agents cut him into 20 parts, gave him 68 bones, built the 2.1 m spear shaft in code, locked it in his fist with 0 fingers through the shaft and taught him to walk with it. they wrote over 3,900 lines of code for that themselves\n\nthe full workflow is in the article below"
+        },
+        {
+          "rank": 10,
+          "author": "@0x_rody",
+          "url": "https://x.com/0x_rody/status/2133656508944797999",
+          "date": "2026-12-18 03:12 ICT",
+          "likes": 57,
+          "reposts": 0,
+          "bookmarks": 29,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "Grok Bot just modeled a rigged, animated wizard in Blender from scratch, off one prompt.\n\nIt drives Blender through an MCP server, so every move shows up in the console as real Python:\n\n→ generates T-pose, profile and back refs and opens each in its own window\n→ models the wizard in clay style from zero, matching all 3 views, and rigs him\n→ sets up the blue robe, felt hat and wooden staff in the node editor\n→ puts the staff in his left hand and lights a flame on top\n→ checks the silhouette against the refs, loops an idle cast and renders\n\nFree tools to build characters like this yourself:\n\n1. TRELLIS.2 - Microsoft's model that turns one image into a full 3D asset with materials\nhttps://t.co/KLlL0JTcRY\n\n2. Hunyuan3D-2 - generates high-res textured 3D models from a picture\nhttps://t.co/TsIhYpMasP\n\n3. UniRig - auto-rigs almost any 3D character with one model (SIGGRAPH 2025)\nhttps://t.co/pfhDjEcfEu"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "posts": [
         {
