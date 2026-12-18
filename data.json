@@ -1,6 +1,155 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@rotejin",
+          "url": "https://x.com/rotejin/status/2133590854665445515",
+          "date": "2026-12-17 22:51 ICT",
+          "likes": 879,
+          "reposts": 92,
+          "bookmarks": 1635,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "チワちゃん3Dモデルを作ったここまでの全記録になります。ここに全て置いておきますので…AIとセルルックな3Dモデルを作りたい方の参考資料になれば良いかなと。ちなみにKeshin2Dも魔改造して好きに使ってください👀\n\n------\n\n改めて初期の制作記録から実験1～43、その後のブラッシュアップ、軽量化、高速化、最新の表情システムまで追い直しました。\nチワちゃん3Dは、1枚のイラストから始まり、独自の描画方式、3Dモデル制作、物理演算、アニメーション、リアルタイム描画エンジンの最適化まで進めたプロジェクトになっています。\n時系列に沿って、技術的な取り組みも含めてまとめます。\n\n# チワちゃん3D 制作・進化の全工程\n\n## ① 元イラストから「Keshin2D」で2Dモデルを制作\n\n- 1,122×1,402pxのバストアップイラストから制作開始\n- キャラクターを構成する特徴や配色を分析\n- 傾いた首を起こし、正面の基準画を制作\n- 髪やアクセサリーを取り除いた顔の素体を制作\n- 元イラストとの位置合わせ\n- 顔、髪、体、アクセサリーのパーツ分解\n- 瞳、白目、まつげ、眉、鼻、口、頬などを個別に分離\n- パーツの境界や透過処理の修正\n- 瞳の移動、まばたき、口の開閉を実装\n- あいうえおの母音ごとの口形を制作\n- 表情変化とリップシンクの基礎を構築\n- 独自の2Dアニメーションエンジン「Keshin2D」で動作\n\n## ② 360度表示への挑戦\n\n- キャラクターの一周動画を用意\n- 髪と顔パーツを除いた素体の228コマを整理\n- 髪と顔のある250コマの回転資料を整理\n- 各角度における輪郭、目、鼻、口の位置を分析\n- 正面、斜め、横顔、後頭部の見え方を検証\n- 横顔でもアニメらしい目の大きさを維持する方法を研究\n- 2D表情と3D形状を組み合わせる方式を検討\n\n## ③ 当初の3D化方式を試作\n\n- 一体型VRMモデルによる3D化を試行\n- セルルックな描画処理を実装\n- 3Dモデル上に2Dの表情を表示する実験\n- 顔の向きの検出と表情位置の補正\n- 横顔の口、鼻、あごの立体形状を調整\n- 髪のツヤ、前髪の影、耳の輪郭を調整\n\nしかし、元イラストのアニメ塗りやチワちゃんらしい可愛さの再現に限界があり、初期方式は不採用になりました。\n\n## ④ 独自の顔描画方式「DFPM」を開発\n\nここがチワちゃん3Dの大きな転換点です。\n\n- 目・鼻・口の造形を持たない3D頭部を制作\n- 2Dエンジンで透明背景の顔を毎フレーム生成\n- 頭部の3D形状とカメラの位置関係を取得\n- 顔の向きに合わせて2D表情を動的に投影\n- 顔の輪郭に合わせて目・眉・鼻・口の位置を補正\n- 横顔での目の大きさや奥側の目の消え方を調整\n- 見上げ・見下ろし時の顔の配置補正\n- 3Dの奥行き情報を利用した前後関係の制御\n- 肌の領域を利用したマスク処理\n- 前髪、腕、袖などによる顔の遮蔽処理\n- アニメ特有の誇張された表情を実現\n\n3D空間を動きながら、顔は手描きアニメのように自由に変形できる構造が完成しました。\n\n## ⑤ 多面画から3Dパーツを個別に制作\n\n- 正面・左右・背面の4方向の設定画を制作\n- 頭部、髪、体などを分けて立体化\n- Tripoを利用した3Dモデル制作\n- 各パーツのスケールと位置を統一\n- 原画のアニメ塗りを残したテクスチャ制作\n- モデルの形状やUVの修正\n- 前後左右からのシルエット調整\n- 3Dパーツを組み合わせて上半身モデルを構築\n\n## ⑥ 髪の毛の3D化と揺れ物の実装\n\n- 髪だけの4方向の設定画を制作\n- 毛束の立体構造を生成\n- 前髪、横髪、後ろ髪、アホ毛の形状調整\n- 原画のハイライトと陰影を維持\n- 髪留めやヘアピンの位置調整\n- 毛束ごとに揺れ方を設定\n- 根元と毛先で異なる変形量を設定\n- 慣性、復元力、減衰による揺れを実装\n- 風による髪の動きを実装\n- 肩、腕、ヘッドホンとの衝突判定\n- 横髪が肩を避けながらカールを維持する処理\n- 顔の角度による毛束の折れや重なりを修正\n\n## ⑦ 全身モデルへの拡張\n\n- 上半身モデルから全身モデルへ移行\n- 脚、ショートパンツ、スニーカーを制作\n- Aポーズの全身モデルを試作\n- 腕を上げた際の脇や袖の変形を検証\n- Tポーズ用の多面画を再制作\n- Tポーズから全身モデルを再構築\n- 頭身、肩幅、首の長さ、脚の比率を調整\n- 首の形状と頭部との接続を作り直し\n- 衣装のテクスチャを段階的に修正\n- 背面や靴の内側など、元絵にない部分も補完\n\n## ⑧ リギングとスキニング\n\n- 78本の骨を持つ全身リグを構築\n- 骨と各メッシュの対応付け\n- スキンウェイトの調整\n- 肩、脇、肘、膝、腰の変形を改善\n- 既存モーションをチワちゃんの骨格へリターゲット\n- 首、胸、腰の連動処理\n- 体を動かしながら表情を独立して更新する仕組み\n- 3Dモーションと2D表情の同時再生を実現\n\n## ⑨ 手・指・爪の作り直し\n\n- AI生成時に発生した6本指の問題を修正\n- 1枚の画像から5本指の手を立体化する試作\n- 板状に見える問題から試作を不採用\n- 指の関節を骨で動かす仕組みを実装\n- 手首と袖口の接続を調整\n- 手のひらと指の厚みを改善\n- 指先、爪、指の間の輪郭線を調整\n- 握り拳と力を抜いた手の形を調整\n- モーション中に指先が瞬間的に跳ぶ問題を改善\n\n## ⑩ 衣服の物理演算と変形補正\n\n- 上着を部位ごとに異なる揺れ方に設定\n- 袖や上着の慣性表現を実装\n- 裾を毎フレーム計算する布として処理\n- 太ももとの衝突・押し返し処理\n- 膝を上げたときの裾の変形補正\n- しゃがんだ際の衣服の貫通を修正\n- ズボンが上着を突き抜ける問題を改善\n- 上腕と袖が張り付く問題を修正\n- 腕を上げた際の脇の伸びや破綻を改善\n- 袖の赤・水色のストライプを修正\n- 背中の帯や肩周辺の形状を維持\n- 衣服のしわ線を動的に描く実験を実施\n- 不自然に見えた追加のしわ線は不採用\n\n## ⑪ アクセサリーの独立物理演算\n\n### 肉球ピアス\n\n- 原画から独立した立体パーツを制作\n- 耳元に回転支点を設定\n- 重力方向を考慮した振り子運動\n- 頭の動きに遅れて揺れる慣性表現\n- 肩や髪との接触処理\n- 肉球の形状を保ったまま向きを制御\n\n### ヘッドホン\n\n- 首元の独立した3Dパーツとして制作\n- 肩や胸の動きへの追従\n- 袖や腕との衝突判定\n- 体をひねった際のめり込み補正\n- 硬い部品が変形しないように制御\n\n### ファスナー・ストラップ\n\n- ファスナーの歯を独立した構造に変更\n- スライダーと引き手を別パーツ化\n- 引き手の穴を実際の立体形状で制作\n- 引き手に揺れ物処理を実装\n- 胸のストラップを再制作\n- 革、尾錠、びょう、Dカンを個別に構築\n- 金属の光沢と陰影を調整\n- Dカンの蝶番運動を実装\n- 金具の動きに追従する影を実装\n\n## ⑫ モーションシステムの構築\n\n- 自然な待機モーション\n- 呼吸や重心移動\n- ダンスモーション4種類\n- 手動のしぐさ\n- おまかせ演技\n- 視線追従\n- 首と体の連動\n- 風による揺れ物への干渉\n- モーションの再生速度調整\n- モーション間の滑らかな切り替え\n- 切り替え直前の姿勢と速度を引き継ぐ処理\n- モーション読み込み待ちによる引っ掛かりの改善\n\n追加モーション12本も試しましたが、最終的には不採用としています。\n\n## ⑬ 足の接地とダンスのブラッシュアップ\n\n- スニーカーの形状を修正\n- 靴ひも、履き口、靴底のディテール改善\n- 靴の肉球模様の立体形状を修正\n- 足裏の最下点を検出\n- 支持脚と遊脚を判別\n- 地面を踏んでいる足の滑りを軽減\n- つま先立ちや回転動作を維持\n- 足同士の交差や不自然な移動を補正\n- モーション切り替え時の足の運びを改善\n- ダンスごとの接地、足幅、手首の調整\n\n## ⑭ 顔・輪郭・描画の徹底的なブラッシュアップ\n\n- 正面のV字型のあごを調整\n- 見下ろした際の顔の四角さを改善\n- 見上げた際の二重あごを修正\n- 首とあごの段差を改善\n- 横顔の口の開きと瞳の位置を修正\n- 鼻が二重になる、消える問題を改善\n- 表情による顔の影と鼻周辺の明るさを統一\n- 前髪と目・眉の描画順序を調整\n- 後ろ向きでまつげが不自然に出る問題を修正\n- まばたき中のまつげの重なりを改善\n- 大きく開いた口が欠ける問題を修正\n- 腕や指が顔の前を通る際の遮蔽処理\n- 肌の柔らかさを保つため、あごの線や硬い影は不採用\n\n## ⑮ カメラ・操作・検証機能の開発\n\n- 360度のカメラ操作\n- 全身、胸上、顔と髪、顔アップの画角切り替え\n- カメラの上下角度制限と解除\n- 姿勢固定機能\n- 顔とカメラの角度表示\n- 現在の表情・動作・再生位置のコピー\n- 背景色変更\n- 操作画面を含まないPNG撮影\n- 自動撮影・録画ツール\n- 同一条件での連番画像比較\n- 動きの飛びや貫通を検出する検査ツール\n- 画素単位の差分検証\n- 実時間のフレームレート計測\n- 独立して起動できる配布用パッケージの制作\n\n---\n\n# ⑯ カートゥーン表情・特殊演技の開発\n\nDFPMの特性を生かして、3Dモデルの通常の表情変形を超えるアニメ的な誇張表現にも挑戦しました。\n\n- 顔にアニメーション動画を投影する仕組み\n- 目、眉、頬、口を一体として動かす表現\n- 瞳や口が波打つアニメーション\n- あごの輪郭を越える大きな口\n- 涙や特殊な表情素材の合成\n- 演技中も鼻の描画を維持\n- 首の反動とカメラの動きを同期\n- 演技中の呼吸や細かな余韻を維持\n- 演技終了後の自然な復帰処理\n\n### 採用した6種類の特殊演技\n\n- 仰天\n- 仰天・強\n- 大泣き\n- 激怒\n- ドヤ（半目）\n- ドヤ（にしし）\n\n### 振り向きシステム\n\n- 横向きや背面からの表情発火に対応\n- 首、胸、腰、カメラを連動\n- 予備動作から正面への振り向き\n- ダンスや足の動きを維持したまま演技\n- 演技後に元の向きへ復帰\n\n---\n\n# ⑰ 通常表情の有機的なアニメーション化\n\n- 無言の待機中にも視線が動く仕組み\n- 相手を見つめ、少し視線を外し、再び見返す動作\n- 左右のまぶたの微妙な時間差\n- 眉と目の連動\n- 浅いまばたきと深いまばたき\n- 二度続くまばたき\n- ウインクと通常のまばたきの自然な接続\n- 表情の強さの調整\n- 表情変更時に直前の動きを引き継ぐ処理\n- 同じ感情を維持している間の継続的な微動\n\n### 新たに採用した8種類の表情\n\n- きょとん？\n- いたずら\n- ほんと!?\n- ちょっと！\n- そっか…\n- こっち！\n- バレた\n- しらんぷり\n\n## ⑱ リップシンクシステムの改良\n\n- 日本語5母音の口形制御\n- かな文字による無音の発話シミュレーション\n- 発音に応じた口の開きと幅の制御\n- 感情を維持したまま母音を発音する処理\n- 「ま・ば・ぱ」の直前に唇を閉じる処理\n- 横顔ですぼめた口が消えないように補正\n- 発話中のまばたきや視線変化との共存\n- 発話終了後に元の表情へ自然に復帰\n\n---\n\n# ⑲ 超高密度3Dモデルの軽量化・トポロジー最適化\n\nここからが大規模なパフォーマンス改善です。\n\n- 全身モデルのメッシュ構造を解析\n- 頂点数、三角形数、UV境界、法線を調査\n- 重複面、裏返り、非多様体形状などを検査\n- 部位ごとに必要なポリゴン密度を分析\n- 髪、体、衣装、小物ごとの削減方法を検討\n- メッシュ圧縮とポリゴン削減の比較\n- meshoptimizerなどを利用した削減実験\n- 独自のエッジ縮約処理と面の再配置\n- UV、法線、頂点カラーの維持\n- ボーンとスキンウェイトの維持\n- 髪の揺れに必要な頂点情報の維持\n- 衝突判定用の参照点を再対応付け\n- 毛先、前髪、輪郭、ヘアピンを重点的に保護\n- 複数の削減候補を動画と静止画で比較\n- 最終的に軽量版Fを採用\n\n### 軽量化の成果\n\n| 項目 | 軽量化前 | 軽量化後 |\n|---|---:|---:|\n| 全身三角形数 | 5,667,012 | 96,629 |\n| 髪の三角形数 | 4,798,576 | 32,000 |\n| ヘッドホン三角形数 | 193,816 | 6,200 |\n| 全身の削減率 | ― | 98.29% |\n| ボーン数 | 78本 | 78本 |\n\nさらに限界を探るために、\n\n- 29,990三角形の3万版\n- 9,997三角形の1万版\n\nも制作しました。\n\n技術的には、全身を四角形メッシュで張り直すフルリトポロジーとは異なり、既存の形状と動作情報を保護しながらメッシュを再構成したものです。\n\n---\n\n# ⑳ 描画エンジンの高速化\n\nポリゴン削減後もFPSが思ったほど向上しなかったため、処理負荷の原因を調査しました。\n\n- CPU・GPUの処理時間を計測\n- 2D顔生成、投影、布、3D描画の負荷を切り分け\n- フレーム間引きによる高速化を検証\n- 顔の更新を間引くと瞬きや口のタイミングが変わることを確認\n- フレーム間引き方式を不採用\n- 使用していない2Dの髪や衣服の変形計算を除外\n- 描画に必要な部品を動的に判定\n- 透明度に応じた不要な頂点変形の省略\n- 表情によって再表示される部品の即時更新\n- マスクや特殊な目・口の処理を維持\n- 顔と体の毎フレーム更新を維持\n\n### 高速化の成果\n\n| 項目 | 従来F | 高速化F |\n|---|---:|---:|\n| 平均FPS | 48.9 | 59.0 |\n| 25msを超えるコマ | 22.6% | 1.6% |\n| 通常時の一般部品の変形計算 | 107個 | 13～14個 |\n\n遅いフレームの発生割合を約93％削減しました。\n\n---\n\n# ㉑ 操作画面の全面リニューアル\n\n- 従来の長い設定パネルを整理\n- キャラクター専用の操作画面を開発\n- 表情のサムネイル表示\n- 表情・演技・カメラ・調整の4タブ化\n- モーションと口パク操作を常時表示\n- 画角変更時にカメラの向きを維持\n- ワンクリックで初期位置に復帰\n- キーボードショートカット\n- 小さい画面や縦長画面への対応\n- キャラクターだけを表示するモード\n- 改善前後を見比べる左右比較機能\n\n## ㉒ ポリゴン数を増やさずに描画品質を向上\n\n### ヘッドホンの高精細化\n\n- 高密度な原版から色情報を抽出\n- 768×768の色情報を制作\n- 384×384の高さマップを制作\n- 視点に応じた視差補正\n- 水色のリングや肉球の角張りを改善\n\n### 動的接地影\n\n- 靴底49点の位置をリアルタイム追跡\n- かかと・中央・つま先の領域を個別に判定\n- 地面との距離に応じて影の濃さと広がりを制御\n- 両足が重なったときの影の黒ずみを防止\n- 足を浮かせたときの自然な影の消失\n\n### 袖のライン補正\n\n- スクリーン空間で袖の位置と部品情報を取得\n- 袖の輪郭とストライプの位置を補正\n- 肘の変形時に発生する波打ちを軽減\n- 元の色と線の間隔を維持\n- 手や反対側の袖との誤干渉を防止\n\nこの3項目はすべて採用。96,629三角形のまま、当時の比較測定で約59.8fpsを維持しました。\n\n---\n\n# ㉓ 現在の完成状態\n\n| 項目 | 現在の仕様 |\n|---|---|\n| 描画方式 | 独自方式DFPM |\n| 全身三角形数 | 96,629 |\n| 軽量化率 | 98.29% |\n| ボーン | 78本 |\n| 表情 | 34種類 |\n| 基本表情の動作バリエーション | 25種類×4通り |\n| 特殊演技 | 6種類 |\n| モーション | 待機＋ダンス4種類 |\n| 物理演算 | 髪・布・ピアス・金具など |\n| 顔の更新 | 毎フレーム |\n| 描画速度 | このPCの最終待機測定で約60fps |\n| リップシンク | 発音優先処理を実装済み |\n\n---\n\n## 全工程を技術分野でまとめると\n\n今回のプロジェクトで取り組んだ技術は、これだけあります。\n\n- AI画像生成・画像加工\n- 2Dキャラクターモデリング\n- 多視点画像による3Dモデル生成\n- 独自の2D・3Dハイブリッド描画\n- リアルタイムプロジェクションマッピング\n- ノンフォトリアリスティックレンダリング（NPR）\n- セルルックシェーディング\n- UV・テクスチャ補正\n- リギング・スキニング\n- モーションリターゲティング\n- プロシージャルアニメーション\n- 二次動作・物理演算\n- クロスシミュレーション\n- 衝突判定・貫通補正\n- モーションブレンディング\n- フットスライド補正\n- 動的接地影\n- 視差補正\n- メッシュ簡略化・トポロジー最適化\n- 頂点計算の最適化\n- リアルタイムリップシンク制御\n- 確率的な表情アニメーション\n- 描画パフォーマンスの計測と最適化\n- 自動撮影・画像差分・回帰テスト\n- 専用操作UIの開発\n\n1枚のイラストから、約566万三角形の3Dモデルを経て、約9.6万三角形・約60fps・34表情を備えた独自のリアルタイムキャラクターシステムまで開発したというのが、ここまでのチワちゃん3Dの全体像です。"
+        },
+        {
+          "rank": 2,
+          "author": "@ClaudeCode_love",
+          "url": "https://x.com/ClaudeCode_love/status/2133882215885058538",
+          "date": "2026-12-18 18:09 ICT",
+          "likes": 246,
+          "reposts": 18,
+          "bookmarks": 299,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "えええええ！！！\nキャラの全身イラスト1枚から、骨も表情も入った3Dキャラを作れる無料キットが公開されてる😳\n名前は「きゃらくる」。日本の開発者Nanoさんが作って、12月6日の更新でClaude Codeに対応しました。\nhttps://t.co/zBVNZ4UG91\n\nイラストを渡した後の流れはこう👇\n・Claude CodeがTripoというAIを動かして、頭と体を4方向ずつ、計8枚の絵にする\n・その絵から3Dモデルを作り、骨、髪や服の揺れ、表情まで入れる\n・Blenderの操作も全部Claude Codeがやるので、自分でBlenderを開かなくていい\n・工程ごとに止まるので、気に入らない絵には印を付けて描き直しを頼める\n・完成したら、配信ソフトなどで使えるVRMファイルで書き出せる\n\nつまり3Dキャラ作りが、\n「Blenderの操作を覚える」作業から\n「できた物を見て、直す所を伝える」作業に変わる。\n作者の計測だと、1体およそ1時間半。前の版は体感5時間だったそう。\n\n始め方は、Claude Codeに次のプロンプトを貼るだけ。\n「https://t.co/yQtmGq9eBn のキットを準備して、アプリを起動してください」\n\n用意するのは、元のイラストとTripoのアカウント。Tripoはこのキットのスポンサーで、3D化にはTripoのクレジットを使います。\nキット本体は個人でも仕事でも無料。年商か調達額が1億円以上の会社だけ、仕事で使う前に契約が必要です。\n\nClaude Codeをまだ触ったことがない人は、最初の設定と頼み方から始めるのが近道。\nセットアップ動画や全6章の教科書など、有料級の6点を無料で配っています。受け取り方は、引用した投稿に書いてあります👇"
+        },
+        {
+          "rank": 3,
+          "author": "@ai_shacho_ceo",
+          "url": "https://x.com/ai_shacho_ceo/status/2133597146318565659",
+          "date": "2026-12-17 23:16 ICT",
+          "likes": 131,
+          "reposts": 10,
+          "bookmarks": 202,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "作り方を順番に紹介します👇\n\n① 立ち絵から3Dモデルを作る\n「頭と髪」「体と衣装」に分けて、画像生成AIでそれぞれ前後左右の絵を用意。こうすると長い髪に隠れる背中の衣装まで確認できます。\nこの8枚をもとに、きゃらくるとTripoで頭と体を別々に3D化。Blenderで頭身を合わせて合体。\n\n② なぎに動きと表情をつける\n体に骨を入れ、腕や脚を動かせるようにして、3Dアバター用のVRM形式で保存。\nウインクのときは、片目を閉じるのと一緒に口角も少し上げる。くるっと回ったときは、髪やリボンが少し遅れてふわっと揺れるように調整。\n\n③ アイドルのダンスを研究する\n実際のアイドルを参考に、Codexと振り付けを作り直したり、膝の向きや足幅を女性らしさが出るように見直して、片手で星を指す瞬間に反対のかかとをぴょんと上げる。サビではこの動きを4拍ごとに左右入れ替えています。\n\n④ 月夜のステージで撮影する\nThree.jsで、足元に広がる波紋や、ターンに合わせて舞う花びらを追加。\nジャンプは全身、ウインクは顔のアップ。カメラの動きもコードでつけました。\n\n最後のハートは、最初から気に入っていたのでそのまま残しました"
+        },
+        {
+          "rank": 4,
+          "author": "@FranciAnjinho",
+          "url": "https://x.com/FranciAnjinho/status/2133646239270879291",
+          "date": "2026-12-18 02:31 ICT",
+          "likes": 281,
+          "reposts": 18,
+          "bookmarks": 433,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "AI-generated 3D characters have a major problem: their hair is usually baked into the mesh\n\nMesh2Hair is a new open-source tool that turns those solid hair shells into actual 3D strands\n\nit works with characters generated by Tripo, Meshy and other 3D tools\n\nthe pipeline can:\n\n• Detect hair, beards, mustaches and eyebrows\n• Reconstruct the scalp underneath the original hair\n• Generate individual strands that follow the hairstyle\n• Let you comb, cut and reshape hair directly in the browser\n• Simulate hair physics with WebGPU\n• Export Alembic hair grooms for Unreal Engine, MetaHuman and Blender\n\none limitation: skin and clothing must be chroma-key green for the extraction process, and braids aren't supported yet\n\na pretty interesting step toward making AI-generated 3D characters more useful in actual game development"
+        },
+        {
+          "rank": 5,
+          "author": "@dextune",
+          "url": "https://x.com/dextune/status/2133389217396892148",
+          "date": "2026-12-17 09:30 ICT",
+          "likes": 117,
+          "reposts": 15,
+          "bookmarks": 141,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "local-3d-character-pipeline\n\nFrom a prompt to a rigged, walking 3D character, all locally on Windows\n\nFlux generates an image in ComfyUI, Hunyuan3D builds the model, and Blender handles rigging and walking animation before GLB export.\n\nEach of the five stages needs manual https://t.co/VB5PIjio3X"
+        },
+        {
+          "rank": 6,
+          "author": "@cutetoxicguy",
+          "url": "https://x.com/cutetoxicguy/status/2133728957258404211",
+          "date": "2026-12-18 08:00 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 1,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering",
+            "print prep"
+          ],
+          "text": "🦴 BYORig starts with the front, side, and back views of a character and takes it through 3D generation, quad retopology, texture baking, and rig export.\n\nThe pipeline from AIGen Game supports bipeds, quadrupeds, garments, and props. It splits a turnaround sheet into consistent views and can check whether a character’s arms have enough clearance for the first 3D pass.\n\nThe default generation stack uses Pixal3D, TRELLIS.2, and BiRefNet through ComfyUI. You can feed in a GLB from another generator or a hand-made sculpt and use the later Blender stages on that mesh.\n\n🛠️ BYORig fits quad cages, builds UVs, and bakes PBR textures. Its audits check for problems like non-manifold geometry, unwanted open edges, and topology around joints that need to bend.\n\nFor rig export, it separates Blender’s control bones from the deform skeleton. The glTF checks enforce a maximum of four bone weights per vertex and verify that control bones stay out of the game asset.\n\n🐅 The repo shows a quadruped example with 52 joints, an articulated jaw, a segmented tail, and seven animation clips. The pipeline also writes a rig_profile.json for its companion project, BYOMocap.\n\nThe local audit, baking, and rigging stages use Blender 5.2. The AI model weights come from their upstream projects.\n\nGitHub\nhttps://t.co/kvEpyvQiBK\nMotion pipeline\nhttps://t.co/Z1qrOZRV0h\n\n#GameDev #3DRigging"
+        },
+        {
+          "rank": 7,
+          "author": "@half_of_snow",
+          "url": "https://x.com/half_of_snow/status/2133617470401573217",
+          "date": "2026-12-18 00:37 ICT",
+          "likes": 38,
+          "reposts": 3,
+          "bookmarks": 43,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "卧槽，现在让 Muse 自己建 3D 模型，居然一分钱不用花了🤯\n\n建模、渲染、3D 打印零件、图生 3D，Muse 和 Claude / Cursor / Codex 都能直接上手，我把能接 MCP 的免费工具全扒出来了，按需抄👇\n\n1️⃣ mcp-for-blender\nBlender 圈最火的那个（原 blender-mcp），Agent 直接写 Python 控制 Blender，还会截图回看自己挑毛病，顺手调 Poly Haven 免费材质\nhttps://t.co/5sqR1cMTI0\n\n2️⃣ MifBlender\n759 个带类型校验的 Blender 工具，不让 AI 盲写脚本，能一键撤回，还能拿渲染图和参考图打分对比\nhttps://t.co/8bGCGBzQCr\n\n3️⃣ sandraschi/blender-mcp\n专跑没显示器的云服务器，后台无头建模，批量导出 glb / stl\nhttps://t.co/EMILlYfsQM\n\n4️⃣ Blender Lab MCP Server\nBlender 官方实验室出品，5.1 以上能用，读场景读文档，路子更保守更安全\nhttps://t.co/eWAToF8QO6\n\n5️⃣ agentcad\n专门给 Coding Agent 做的 CAD，结果全是结构化 JSON，外壳支架齿轮直接导出 STEP / STL\nhttps://t.co/GjvKiw9MPC\n\n6️⃣ build123d-mcp\n一步步搭零件，不怕 AI 一口气写崩，还能量体积、查孔位、看能不能打印\nhttps://t.co/fP9Hgi0ccd\n\n7️⃣ openscad-mcp\n写 .scad 代码建模，自带剖面图、零件干涉检测、悬垂壁厚检查，3D 打印党狂喜\nhttps://t.co/cyAXg29EKr\n\n8️⃣ mcp-cadquery\nHTTP 和 Stdio 双模式，带网页预览，适合要远程调用的 Agent 框架\nhttps://t.co/YKqFsUQk4Y\n\n9️⃣ hf-assets-mcp\n没显卡也能玩，白嫖 Hugging Face 免费 GPU 跑 TRELLIS 和混元3D，丢一张图直接吐带贴图的 glb\nhttps://t.co/m25fAhYQSY\n\n🔟 TRELLIS.2 / Hunyuan3D-2 官方 Space\n不想装 MCP 就用 gradio_client 几行代码直连，喂正面完整的全身照效果最好\nhttps://t.co/P8c50tBZBO\nhttps://t.co/vqTIazFtZh\n\n1️⃣1️⃣ Meshy Hosted MCP\n官方远程 MCP，免费账号 OAuth 一登就能连，文生 3D、绑骨骼、做动画全包，花的是免费积分\nhttps://t.co/PU56OydUfN\n\n1️⃣2️⃣ Tripo Studio MCP\n同样免安装免 Key，新号送积分，文生、图生、拆件、低模化一条龙，还带配套 Skill\nhttps://t.co/IF2GTfJGQE\n\n以前做个 3D 模型得先啃半年 Blender，现在一句话甩给 Agent，它自己建、自己渲、自己挑毛病。\n\n整篇丢给 Muse，让它挑一个帮你装好，今晚就能看它自己捏模型👇"
+        },
+        {
+          "rank": 8,
+          "author": "@photonstorm",
+          "url": "https://x.com/photonstorm/status/2133504369261699145",
+          "date": "2026-12-17 17:07 ICT",
+          "likes": 24,
+          "reposts": 0,
+          "bookmarks": 19,
+          "stages": [
+            "generation"
+          ],
+          "text": "I compared the results of 5 brand-new 3D Model Generators to see how good they were for games.\n\n- Meshy v7.5\n- Tripo H3.5\n- Seed3D 3.0\n- Hunyuan 3.6\n- Hyper3D Low Poly\n\nAcross loads of different game assets. View them all side-by-side with triangle counts, file size, etc. Link👇 https://t.co/Btlaicnzes"
+        },
+        {
+          "rank": 9,
+          "author": "@8x8x8_x",
+          "url": "https://x.com/8x8x8_x/status/2133352223753039895",
+          "date": "2026-12-17 07:03 ICT",
+          "likes": 6,
+          "reposts": 0,
+          "bookmarks": 7,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "这套全自动 3D 工作流用到的三个核心开源工具，直接自取：\n\n1️⃣ InstantMesh：单张图片约 10 秒生成 3D 网格\nhttps://t.co/qGGN2txVja\n\n2️⃣ Make-It-Animatable：给人形角色全自动绑骨，官方实测不到一秒\nhttps://t.co/qgJ8kd3MYk\n\n3️⃣ Blender MCP：让 AI 直接接管并控制 Blender 建模调动作\nhttps://t.co/FKQUiOeFhj"
+        },
+        {
+          "rank": 10,
+          "author": "@nayuneko",
+          "url": "https://x.com/nayuneko/status/2133586573342195966",
+          "date": "2026-12-17 22:34 ICT",
+          "likes": 6,
+          "reposts": 1,
+          "bookmarks": 0,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "なんかフィギュア的なの印刷してみたくね？ってなって、じぇみたんに金髪ツインテ碧眼っ娘の四面図を出力して→Pixal3Dで3D化→Blenderで厚みを付ける→印刷、とやってみた…\n3Dデータが出来るとこまでは感動したんだけど、途中でツインテはもげるわサポート剥がすの大変だわで印刷するのはムズイ！！ https://t.co/7UThf5HOwE"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "posts": [
         {
