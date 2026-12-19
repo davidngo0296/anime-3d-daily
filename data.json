@@ -1,6 +1,151 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@AiQLee",
+          "url": "https://x.com/AiQLee/status/2133872104152154203",
+          "date": "2026-12-18 17:28 ICT",
+          "likes": 62,
+          "reposts": 0,
+          "bookmarks": 74,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "最近一直在 https://t.co/szCNoeYZJs 试着用 AI 做二次元游戏，第一关就是角色建模。\n\n拿了两个原创角色和《绝区零》挽昼的非官方重绘图，测了下 Tripo H3.5 和 Meshy 7.5 这两款 3D 建模 API。我觉得两家都在第一梯队，这次 Meshy 略占优势。\n\n也试了下最近挺流行的分体建模。头和身体分开做，细节确实更丰富，但整体一致性会差一些，有时脸还会变形。可以让 Agent 用 Blender 再精修一下。\n\n#indiedev #indiedevs #gamedev #AI游戏 #AIゲーム #個人開発 #MakePlayAI #Meshy #Tripo"
+        },
+        {
+          "rank": 2,
+          "author": "@dextune",
+          "url": "https://x.com/dextune/status/2133781806143230349",
+          "date": "2026-12-18 11:30 ICT",
+          "likes": 17,
+          "reposts": 0,
+          "bookmarks": 16,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "ComfyUI-3DPrintNodes\n\nTake AI generated meshes from ComfyUI to a 3D print slicer\n\nThese custom nodes repair meshes to make them watertight and export them as OBJ or STL for slicing.\n\nOBJ export converts texture colours into flat colours per face. STL export saves geometry without colours, with rotation and scaling for printing.\n\nThe bundled workflow takes an image through cropping, mesh generation, repair and texturing to produce a textured, watertight mesh.\n\nhttps://t.co/OI3adosvEi"
+        },
+        {
+          "rank": 3,
+          "author": "@Machinedelusion",
+          "url": "https://x.com/Machinedelusion/status/2134049315702071622",
+          "date": "2026-12-19 05:13 ICT",
+          "likes": 51,
+          "reposts": 0,
+          "bookmarks": 39,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "Humanoit is an open-source 3D character editor that runs in a browser tab.\n\nIt does body and face sculpting, strand-based hair, sewn clothing with cloth sim, and animation, then exports GLB or OBJ. MIT licensed.\n\nhttps://t.co/qCMkMYinaR https://t.co/AsjwWCyjWL"
+        },
+        {
+          "rank": 4,
+          "author": "@cagyjan1",
+          "url": "https://x.com/cagyjan1/status/2134223136057155790",
+          "date": "2026-12-19 16:43 ICT",
+          "likes": 23,
+          "reposts": 0,
+          "bookmarks": 18,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "Turn Any Image Into a 3D Model for your AI game! \n\nFull Tutorial for Beginners: Image to 3D, Rigging, Animation and Export. \n\n0:00 Intro\n0:18 Pricing\n1:01 Image to 3D\n2:30 Text to 3D\n2:55 Multi-view\n3:42 Segmentation\n5:18 Rigging\n6:14 Animation\n7:05 Into the game\n7:38 Agentic Canvas\n8:57 Final look\n\n🎁 Get 50,000 bonus credits + 60% OFF your first month! \n\n🔗 https://t.co/xRqdLrj3fN"
+        },
+        {
+          "rank": 5,
+          "author": "@dextune",
+          "url": "https://x.com/dextune/status/2133993196665405846",
+          "date": "2026-12-19 01:30 ICT",
+          "likes": 37,
+          "reposts": 0,
+          "bookmarks": 30,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "trellis2cpp\n\nRun the sparse structure stage of TRELLIS.2 in C++ with ggml\n\nA C++/ggml implementation of the TRELLIS.2 image to 3D pipeline, currently focused on stage 1.\n\nIt converts the sparse structure checkpoint to GGUF and loads it through ggml. GPU support includes CUDA, Metal and Vulkan, with CPU fallback.\n\nThe sampler produces a sparse structure latent. A decoder turns it into an occupancy grid and exports a watertight OBJ mesh.\n\nhttps://t.co/819BkMyrVz"
+        },
+        {
+          "rank": 6,
+          "author": "@AKhomssi",
+          "url": "https://x.com/AKhomssi/status/2133713100834578846",
+          "date": "2026-12-18 06:57 ICT",
+          "likes": 263,
+          "reposts": 0,
+          "bookmarks": 364,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "Stop generating ugly 3D slop. Give Codex these 20 open-source 3D power tools. 🔥\n\n370K+ GitHub stars across Blender, CAD, AI 3D generation and 3D rendering.\n\n🧊 3D Modeling, Sculpting & CAD\n\nBlender MCP\n    https://t.co/iBTpvLMAj1\nFreeCAD\n    https://t.co/mAuaH5klqp\nOpenSCAD\n    https://t.co/tnubR4mghu\nCadQuery\n    https://t.co/Ou596f4A84\nManifold\n    https://t.co/225lWfpSRq\n\n🤖 AI Text/Image-to-3D & Gaussian Splatting\n\n3D Gaussian Splatting\n    https://t.co/bTgjupqCF2\nHunyuan3D-2\n    https://t.co/m3cmXw4WmW\nTRELLIS\n    https://t.co/moLl95g6Yk\nnerfstudio\n    https://t.co/8OcKqpS6vi\nTripoSR\n    https://t.co/oZUsF9tUpz\n\n🌐 WebGL/WebGPU 3D Worlds & Shaders\n\nThree.js\n    https://t.co/xO7KRorlLC\nSuperSplat\n    https://t.co/ul3qLspc4R\nmodel-viewer\n    https://t.co/AMWAKkZ833\ngsplat\n    https://t.co/uk4DmpUwZH\nLygia\n    https://t.co/E2A3PdUcKE\n\n👤 Digital Humans, Meshes & 3D Pipelines\n\nLivePortrait\n    https://t.co/VuB2P86aZ3\nOpen3D\n    https://t.co/bOQMW1Aqwl\nMeshLab\n    https://t.co/ybstksSGzU\nInstantMesh\n    https://t.co/KqOQJ9UVRN\ntrimesh\n    https://t.co/hlazsDsR5x\n\nStart with 3:\n→ Blender MCP\n→ Three.js\n→ TRELLIS\n\nGive Codex the right tools. Build beyond the chat window.\n\n#AI #3D #Blender #Codex #OpenSource41"
+        },
+        {
+          "rank": 7,
+          "author": "@wildmindai",
+          "url": "https://x.com/wildmindai/status/2133932828362698844",
+          "date": "2026-12-18 21:30 ICT",
+          "likes": 41,
+          "reposts": 0,
+          "bookmarks": 45,
+          "stages": [
+            "generation"
+          ],
+          "text": "ComfyUI FLiTo\nApple’s one-step image-to-3D\n\n- generate a Gaussian splat from one image\n- 3D viewer\n- export a mesh\n~6s and 6GB VRAM\nFast, lightweight way to make 3D assets on local GPUs.\n\nhttps://t.co/6FhM8TiLYd https://t.co/ve9u3mRzSI"
+        },
+        {
+          "rank": 8,
+          "author": "@pika_labs",
+          "url": "https://x.com/pika_labs/status/2133714247112949844",
+          "date": "2026-12-18 07:01 ICT",
+          "likes": 88,
+          "reposts": 0,
+          "bookmarks": 15,
+          "stages": [
+            "generation"
+          ],
+          "text": "3D models are now on Pika.\nTurn any text or image into a 3D object, ready to drop into a scene.\n\n→ 3 of the best 3D models: Seed 3D 3.0, Tripo H3.5, Meshy 7.5\n→ Text, image or multiview, up to 6 photos\n→ Fully textured, ready to export\n\nCreate in the app, build with the API, or use it with your agent 👇"
+        },
+        {
+          "rank": 9,
+          "author": "@MrTacticalX",
+          "url": "https://x.com/MrTacticalX/status/2134373989376008496",
+          "date": "2026-12-20 02:43 ICT",
+          "likes": 4,
+          "reposts": 0,
+          "bookmarks": 7,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "> Nano Banana 3 (Google): front reference pictures of the soldier\n> Nano Banana 3 Edit (Google): back view + clean-up of the reference\n> Meshy 7.5 Multi-Image-to-3D: textured 3D model, with skeleton and walk/run clips\n> Meshy Rigging + Multi-Animation: re-rig with fingers and extra animation clips"
+        },
+        {
+          "rank": 10,
+          "author": "@Ed_13057",
+          "url": "https://x.com/Ed_13057/status/2133829239543574591",
+          "date": "2026-12-18 14:38 ICT",
+          "likes": 2,
+          "reposts": 0,
+          "bookmarks": 1,
+          "stages": [
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "Introducing Landmark Auto-Rig for Blender 🦴\n\nClick the joints, draw a few face lines, get a real rig:\n• IK/FK body, fingers, full face + tongue\n• One-click skinning for clothes & hair\n• Dogs, horses, birds & fish\n• Export to Unreal & Godot or whichever game engine\n\nhttps://t.co/g0djMBozuU\n\n#b3d #blender #rigging #3Danimation"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "posts": [
         {
