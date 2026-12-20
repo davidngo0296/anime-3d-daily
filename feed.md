@@ -10,10 +10,427 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-21](#2026-12-21)
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-21
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-21.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-21.md
+- Posts: 10
+
+### Rank 1 · @Jackmudr
+
+- Author: @Jackmudr
+- Link: https://x.com/Jackmudr/status/2134324902534447263
+- Date (ICT): 2026-12-19 23:28 ICT
+- Likes: 680
+- Reposts: 68
+- Bookmarks: 820
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+以前做一个能眨眼、能动头发、能做表情的3D二次元角色，光是建模和绑骨就能劝退一大批人。现在居然可以直接把整套工作交给Codex了。
+
+GitHub上有个已经斩获3,450颗Star的开源项目Charakuru，把3D角色制作的完整流程封装成了7步AI Skills。
+
+它不是那种输入一句提示词，然后等着AI随机给你生成一个3D模型的网站。
+
+而是在自己的电脑上搭建一个可视化制作台，让Claude Code或者Codex接管整个制作流程。
+
+从一张角色全身图开始：
+
+▪️ 调用Tripo生成3D模型。
+
+▪️ 完成角色模型组装。
+
+▪️ 自动绑定骨骼。
+
+▪️ 添加头发、服饰等可飘动部件。
+
+▪️ 配置瞳孔骨骼，让角色能够直视镜头。
+
+▪️ 制作角色表情。
+
+▪️ 最终导出VRM 1.0格式的3D角色。
+
+每完成一个环节，都可以直接在浏览器里查看效果。
+
+哪里不满意就让AI单独修改哪里，确认没问题之后再进入下一步，不用因为一个细节不满意就把整个模型重新生成一遍。
+
+按照原帖分享的经验，整套流程大概一个半小时就能跑完。
+
+想做自己的VTuber皮套、AI虚拟伴侣、桌面宠物或者独立游戏角色的人，完全可以研究一下这套方案。
+
+项目本身开源，但Claude Code、Codex和Tripo的使用额度需要自己准备。
+
+GitHub地址：
+https://t.co/hAroe34Kl1
+不会部署也没关系，直接打开Codex或者Claude Code，把下面这段提示词丢进去：
+
+「请帮我从零部署并运行开源项目Charakuru，制作一个VRM 1.0格式的二次元3D角色。
+
+项目地址：https://t.co/hAroe34Kl1
+
+我的角色设定：[填写角色外貌、发型、服装、风格，或者提供一张角色全身图]
+
+自动检测我的操作系统和硬件环境，阅读项目README及全部Skills说明。
+
+安装所需依赖，检查Tripo账号、API凭据及可用额度，涉及付费操作必须先征得我的同意。
+
+启动本地浏览器制作台，确认页面可以正常访问。
+
+按项目预设的7步Skills流程制作角色，每完成一个阶段就暂停，让我在浏览器中验收，不满意则继续修改。
+
+最终导出VRM 1.0文件，检查骨骼、表情、瞳孔及物理飘动部件的配置是否完整，并告诉我文件保存路径及使用方法。
+
+遇到缺少的依赖自行解决，遇到需要授权或付费的操作再询问我。」
+
+以前个人开发者想做一款带3D角色的游戏，光是美术资产就能卡死一大批人。
+
+现在连3D建模、绑骨、表情制作都开始被封装成AI Skills了。
+
+独立游戏开发的门槛还在往下掉。
+```
+
+### Rank 2 · @karasukami_ai
+
+- Author: @karasukami_ai
+- Link: https://x.com/karasukami_ai/status/2134606778491130059
+- Date (ICT): 2026-12-20 18:08 ICT
+- Likes: 8
+- Reposts: 0
+- Bookmarks: 8
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+AIで作った3Dキャラは全身が1塊になりがちで、後から衣装だけ変えたいときに詰みやすかった。
+Tripo Agentic Canvasでパーツ単位に分けて生成し、Blender上で組み上げる手順なら衣装差し替えと造形の底上げを両立できる。配布データとYouTube本編解説への導線もまとめた。
+https://t.co/lFrV4MHPOE https://t.co/K9aM1zD2vk
+```
+
+### Rank 3 · @samsom32450
+
+- Author: @samsom32450
+- Link: https://x.com/samsom32450/status/2134404636505518343
+- Date (ICT): 2026-12-20 04:44 ICT
+- Likes: 8
+- Reposts: 2
+- Bookmarks: 7
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+MEET HUMANOIT
+
+This open-source project brings several professional 3D character creation workflows into one browser-based editor.
+
+WHAT IT CAN DO:
+
+→ Sculpt and customize 3D character bodies.
+→ Adjust facial features, expressions and proportions.
+→ Groom individual hair strands and edit hairstyles.
+→ Change hair colors and create custom hair designs.
+→ Design clothing using editable 2D garment patterns.
+→ Sew clothing panels together and simulate fabric draping.
+→ Adjust garment fit, materials, colors and layers.
+→ Create and customize complete character outfits.
+→ Pose characters and preview built-in animations.
+→ Work with both realistic and anime-style character workflows.
+→ Save editable character projects and continue working later.
+→ Export rigged GLB models, OBJ geometry, animation rigs, measurements and viewport images.
+
+AI ASSISTANT INTEGRATION:
+
+→ Connect a local AI assistant through MCP.
+→ Let an assistant inspect the active character project.
+→ Ask it to adjust character proportions and facial features.
+→ Create or modify hairstyles through structured tools.
+→ Design and adjust garments inside the editor.
+→ Capture previews so the assistant can inspect its changes.
+→ Review edits and use Undo before accepting the result.
+
+WHY THIS WORKFLOW MATTERS:
+
+Character creation normally involves moving between several different applications.
+
+One tool handles the body.
+Another handles hair.
+Another handles clothing patterns.
+Another handles animation.
+
+Humanoit brings these workflows together around one editable character and project.
+
+You can change the character's proportions, adjust the hairstyle, redesign clothing and check how the outfit fits without constantly moving assets between separate applications.
+
+COST AND LOCAL SETUP:
+
+→ Open-source MIT-licensed editor code.
+→ No AI account required for the core editor.
+→ Character files and projects are handled locally.
+→ Initial editor setup downloads up to approximately 186 MB of editor files, plus required tools.
+→ Optional online generation through Google or Tripo uses external services and may incur charges.
+→ AI-assisted workflows require a compatible local MCP client.
+
+COMPATIBILITY:
+
+→ Desktop Chrome and Edge.
+→ Windows 10 or newer, macOS 14 or newer, and supported Linux systems for local companion tools.
+→ Node.js 22.12 or newer for running the editor from source.
+→ Local Humanoit Companion for character files and native tools.
+→ Local MCP-capable AI assistants for agent-controlled editing.
+
+LICENSE:
+
+MIT for Humanoit's original code and specified assets.
+
+IMPORTANT:
+
+Humanoit is a 3D character editor, not a standalone AI text-to-3D generator.
+
+The browser editor still requires its local Companion application. Some third-party character assets and optional tools have separate licensing restrictions, so check the asset terms before commercial use or redistribution.
+
+The AI assistant integration is optional. You can use the editor without connecting an AI agent.
+```
+
+### Rank 4 · @ggboy16888
+
+- Author: @ggboy16888
+- Link: https://x.com/ggboy16888/status/2134670157553238266
+- Date (ICT): 2026-12-20 22:20 ICT
+- Likes: 2
+- Reposts: 1
+- Bookmarks: 2
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+嘿哟，AI鼓捣出来的3D角色，可算是不再当那个只能搁那儿瞅着的手办摆设了。
+
+在游戏圈里摸爬滚打过的都门儿清，模型生成那一步充其量就是个开场白。
+
+真正让人脑壳疼的是后头那一连串苦差事：给骨架绑上关节、把蒙皮权重一点点刷出来、将动作搬到新捏的角色身上、再对付那些变形修补的烂摊子。
+
+角色皮相做得再精致，但凡胳膊一抬肩膀就跟着塌下去，腿一迈膝盖就戳进裤子里头，那照样进不了游戏的门。
+
+前阵子刷到俩开源项目，琢磨着还挺有看头。
+
+❶ AniGen
+
+这是SIGGRAPH 2026上亮相的研究项目。
+
+你丢给它一张图，它就想办法把三维网格、骨架结构外加蒙皮权重一股脑儿同时给你倒出来。
+
+它不光给角色捏个外壳，还顺手把一套能真正动起来的身体骨架也一并生成出来。
+
+https://t.co/03yezI1gPj
+
+❷ OctoRig Studio
+
+昨儿个刚被BlenderNation写过的开源工具。
+
+它把UniRig和Blender拧到一块儿，能提供骨骼预测、蒙皮、身体动画、面部控制，还有动作重定向这一堆功能。
+
+https://t.co/uKa3PUYmbK
+
+这俩项目实际上走了两条挺有意思的技术路线：
+
+一条是在生成3D资产那会儿，就把“这东西往后该怎么动”提前盘算进去。
+
+另一条是琢磨着让那些已经躺在那儿不动的静态模型也能活泛起来。
+
+要是再把Blender和Godot接进来，就能趟出一条新的游戏资产生产链路：
+
+角色原画
+↓
+三维资产生成
+↓
+骨骼与蒙皮
+↓
+动作重定向
+↓
+游戏引擎验收
+
+可话又说回来，自动绑骨不等于自动就能摸到商用水准。
+
+肩膀那块变形顺不顺、关节权重分配合不合理、脚底板会不会在地上打滑、还有那些奇形怪状生物的骨架该咋搭，这些都得人盯着逐项查。
+
+我的看法是，AI 3D下一阶段最该盯的指标，早就不只是“模型生成得多像”了。
+
+而是它生成出来的东西，到底能不能直接塞进生产流程里干活。
+
+一张画得再漂亮的角色原画，跟一个真能在游戏里跑起来的角色，搁商业价值上完全是两码事。
+```
+
+### Rank 5 · @mugenrenpou
+
+- Author: @mugenrenpou
+- Link: https://x.com/mugenrenpou/status/2134375139861311796
+- Date (ICT): 2026-12-20 02:47 ICT
+- Likes: 10
+- Reposts: 3
+- Bookmarks: 3
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+Tripo（@TripoAI_Japan・@tripoai）に、正面のみのキャラクターイメージを読み込み、生成されたモデルを3Dプリントしました。
+
+前回と同様、AIモデルはTripo H3.5 Previewを用いております。現在は、最新のTripo H3.5が利用可能です。
+
+前回は、マルチビュー生成のステップを挟まずに、正面のイメージだけでモデル生成を実行しました。
+
+今回は、マルチビューの生成をして、モデルを確認いたしました。ただ、全体の再現性は向上するも、尻尾の影響によりスカートが横にめくれてしまいました。そのため、正面のイメージのみによるモデルで3Dプリントを進めました。
+
+※構成を調整しての生成により回避が出来ますので、当キャラクターにおける次の段階で、取り組みをと考えます。
+
+正面の一枚のみによる、一定の影響を感じさせられますが、フォルムとボリューム感は秀逸であれば、全体としての整合性が適確であることに安堵します。
+
+全体としての整合性としましたが、同一のイメージを使用しているのに、使用する生成AIによって、ワークエリアに対して全体が斜めに生成されれば、意図した結果と全体像に距離が発生する場合がありました。
+
+使用した中では、Tripoは十二分に意図を汲んでくれていると伺えます。
+
+https://t.co/FYgiJbud6u
+
+#TripoAI #3Dprint #3Dprinting
+```
+
+### Rank 6 · @korodesign
+
+- Author: @korodesign
+- Link: https://x.com/korodesign/status/2134700660574875776
+- Date (ICT): 2026-12-21 00:21 ICT
+- Likes: 41
+- Reposts: 6
+- Bookmarks: 53
+- Pipeline stages: rigging & posing
+
+#### Full post text
+
+```text
+3Dキャラの自動リギングも、100種類のモーションも、全部無料でつけられるサイト公開しました！
+RIGMO is live! Free auto-rigging + 100 animations!
+ブラウザにGLBをドロップ → 好きな動きを選ぶ → 書き出す。これだけ。
+Drop a GLB → Pick a move → Export. That’s it.
+
+https://t.co/TNE6M64M9m
+
+#blender #3Danimation #gamedev
+```
+
+### Rank 7 · @BeyondTheBoxCN
+
+- Author: @BeyondTheBoxCN
+- Link: https://x.com/BeyondTheBoxCN/status/2134559440149868887
+- Date (ICT): 2026-12-20 15:00 ICT
+- Likes: 63
+- Reposts: 7
+- Bookmarks: 81
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+作者做游戏原型时发现让 Codex 从头搓二次元角色太烧 Token 额度，干脆自己写了一套免费开源工具 Mazat 并彻底公开：浏览器和本地都能免费跑，支持自己拉滑杆捏人，或者直接给 AI Agent 下自然语言指令（比如视频第 4 帧演示的“给她配一支小队：火法师、大剑骑士和屋顶跑酷者”），一键生成带完整绑骨、支持 Anime（二次元）、Chibi（Q 版）与 PS2 复古三种风格切换的 VRM 1.0 游戏角色。
+
+已核验官方开源仓库直达：https://t.co/ETVAbWM331
+
+这个项目背后藏着一个特别实在的工程抉择：做独立游戏原型期，究竟该去商店买现成通用资产包凑合，还是用 Mazat 这类自带绑骨的轻量开源工具批量出角色？
+
+其实把两者的隐形成本摆上桌面，高下立判。通用资产包看似省事，但你买一套现代都市包配一套奇幻武器包，角色骨骼命名（Mixamo vs Humanoid vs 自定义）、朝向和头身比往往各玩各的，换一套动作库要重配半天重定向，而且一眼“商店熟脸”做宣发极吃亏。
+
+像 Mazat 这样主打统一 VRM 1.0 标准骨骼 + 三种风格一键切 + Agent 批量指令生成，最大红利在于架构一致性：从第 1 天原型期开始，你的主角、队友、反派和路人全部跑在完全相同的 VRM 人形骨架下，动作状态机、换装接口和表情系统一次写完终身复用；哪怕后期大卖决定请外包重雕高精度主角皮囊，只要外包按同一套标准骨骼交货，底层游戏代码一行都不用推翻。 https://t.co/zCh8gJiOWd
+```
+
+### Rank 8 · @nagi_aiwatch
+
+- Author: @nagi_aiwatch
+- Link: https://x.com/nagi_aiwatch/status/2134192697896501656
+- Date (ICT): 2026-12-19 14:42 ICT
+- Likes: 53
+- Reposts: 4
+- Bookmarks: 91
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+AIで3Dキャラ出すと髪だけ毎回とけた餅になるの、ガチでしんどいやつ。
+
+同じ素体に、ツインテール・ウルフカット・姫カット・もふ毛きつね耳の髪型4種。アバターの髪型差分を外注してた人にも関係ある話で、作ったのはゆきちさん。しかもAIにメッシュを「生成」させてない。
+
+流れはこう。
+・Nano Banana 3で髪だけ描き替えて、正面・横・背面の参考画像をそろえる
+・Astra 6.3（Codex）に、毛束の中心線を根元から毛先まで引かせる
+・その線をBlender Pythonで四角ポリゴンの毛束に起こす
+・地色・影・ツヤを重ねて、Blenderのシェーダーでアニメ調に
+
+つまりAIは彫刻家じゃなくて、設計図を書く人ってコト。線から組むから毛流れがきれいで、ポリゴン数も後から調整しやすい。髪型ごとに三角形2万くらい。
+
+え、髪ってこう攻めるん！？ってなった。生成メッシュのリトポで消耗してたの、なんやったん。
+
+AIに彫らせるより線を引かせる。髪以外にも効きそうで、ちょっと震えてる。
+```
+
+### Rank 9 · @ruutaq
+
+- Author: @ruutaq
+- Link: https://x.com/ruutaq/status/2134360994327773591
+- Date (ICT): 2026-12-20 01:51 ICT
+- Likes: 53
+- Reposts: 1
+- Bookmarks: 34
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+せっかくなので人柱で、tripoで画像の物解像度違いで出力した場合の比較の差も載せておきます。できれば解像度が高い方がいいというのがここからわかりますね。ポン出しで使うのは困難なのが分かると思います。フィギュアを作るような工程が必要という感じですね。Astra6.3を使う場合もここから、近づける必要があるので、tripo＋Astra6.3なら100％完成できるとは思わない方がよさそうです。
+```
+
+### Rank 10 · @RoundtableSpace
+
+- Author: @RoundtableSpace
+- Link: https://x.com/RoundtableSpace/status/2134365950917177804
+- Date (ICT): 2026-12-20 02:11 ICT
+- Likes: 59
+- Reposts: 4
+- Bookmarks: 72
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+5 3D GitHub repos gaining the most stars this week:
+
+1. TRELLIS.2
+    https://t.co/dOPgt24LGM
+    +4.1K stars this week
+2. Hunyuan3D-2
+    https://t.co/5KKkkonaTo
+    +3.6K stars this week
+3. Stable Fast 3D
+    https://t.co/KSTohOknHf
+    +2.4K stars this week
+4. InstantMesh
+    https://t.co/hdDpACeNga
+    +1.9K stars this week
+5. TripoSR
+    https://t.co/plFbqX3I47
+    +1.5K stars this week
+
+3D generation is getting very close to “upload an image, get a usable asset.”
+```
 
 ## 2026-12-20
 
