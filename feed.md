@@ -10,11 +10,459 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-22](#2026-12-22)
 - [2026-12-21](#2026-12-21)
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-22
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-22.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-22.md
+- Posts: 10
+
+### Rank 1 · @momomarui0505
+
+- Author: @momomarui0505
+- Link: https://x.com/momomarui0505/status/2134921827700953464
+- Date (ICT): 2026-12-21 15:00 ICT
+- Likes: 138
+- Reposts: 11
+- Bookmarks: 103
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+これ、めちゃくちゃ自分が求めてたサービスかもしれない。
+
+Bambu LabのオールインワンAIスタジオ「Aimia」。
+
+Hi3D、Tripo、Meshy、Rodin、Hunyuanの5つの3D生成AIを一つのプラットフォームで使える。
+
+しかも個人的に注目しているのは生成後の編集機能。
+
+・フルカラーのモデルを指定した色数に減色
+・形状を自動認識して色分け
+・曲面に沿ったパーツ分割
+・組み立て用コネクタの自動追加
+・色情報を維持したブーリアン演算
+
+これらのモデル編集機能は無料で使えるらしい。
+
+以前からAIで生成したモデルを手持ちのフィラメント色に合わせて多色印刷するか、色ごとにパーツ分割して印刷後に組み立てるか考えていた。
+
+A1を使っている身としては、パージを減らしたいので後者が理想。
+
+あとは実際の造形誤差まで考慮して、嵌合のクリアランスまで自動調整してくれたら最高なんだけど。
+
+まさかBambu Lab自身がここまでやってくるとは。
+
+https://t.co/Kr6XbODBTA
+```
+
+### Rank 2 · @gamemangaanime
+
+- Author: @gamemangaanime
+- Link: https://x.com/gamemangaanime/status/2134770008698044802
+- Date (ICT): 2026-12-21 04:56 ICT
+- Likes: 112
+- Reposts: 11
+- Bookmarks: 124
+- Pipeline stages: generation, cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+別の画像から3Dモデル作成もやってみたけど…
+まずはローポリでキャラを作ってから改善したほうが安定するようでしたよ〜
+
+ローポリ風加工した3面図、素体の3面図を先にimagegenして
+「三面図から計算してローポリキャラ作りたい。素体から作って、少しずつ服着せてください」みたいな感じで。
+ローポリキャラを完成させてそこから改善する
+
+素体のクオリティあげてから服を着せたら、Astraが服を上手く着せられなくて、目分量で修正し始めてカオスになってました
+
+GPT-6.3 Astra + scultaで全部実装
+動画1個目で20分
+動画2個目で3時間くらい
+リギングも早めにやっといたほうがよさそうです
+```
+
+### Rank 3 · @dextune
+
+- Author: @dextune
+- Link: https://x.com/dextune/status/2134801270938714516
+- Date (ICT): 2026-12-21 07:01 ICT
+- Likes: 119
+- Reposts: 12
+- Bookmarks: 148
+- Pipeline stages: cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+FashionCraft
+
+Draw garment patterns, sew the pieces, and watch them drape in 3D
+
+FashionCraft is an open source garment design tool with a 2D pattern board beside a 3D view. GPU cloth simulation lets you see how garments drape on an avatar.
+
+It supports DXF-AAMA and DXF-ASTM import and export, pattern grading, pleats, and seam length checks. You can record cloth following a walking body and export to OBJ, glTF/GLB, FBX, and other formats.
+
+https://t.co/U2ObclvlUV
+```
+
+### Rank 4 · @dextune
+
+- Author: @dextune
+- Link: https://x.com/dextune/status/2134529236614484425
+- Date (ICT): 2026-12-20 13:00 ICT
+- Likes: 160
+- Reposts: 15
+- Bookmarks: 189
+- Pipeline stages: rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+Blender-Kimodo-NeDO
+
+Turn text prompts into character motion and baked cloth in Blender
+
+This Blender extension connects Kimodo motion generation with NeDO cloth baking. Generate or tween skeletal motion, use the animated mesh to drive cloth, and save the result as a local MDD cache.
+
+Cloth can come from a mesh or be imported from Marvelous Designer, PAC, or OBJ.
+
+Export solver input as NPZ for parameter adjustment in the NeDO web interface, without uploading the entire Blender project.
+
+https://t.co/iV3NYG5MQb
+```
+
+### Rank 5 · @philippsieben
+
+- Author: @philippsieben
+- Link: https://x.com/philippsieben/status/2134953727585116337
+- Date (ICT): 2026-12-21 17:06 ICT
+- Likes: 110
+- Reposts: 15
+- Bookmarks: 142
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+New low-poly image-to-3D model with controllable polycount now available in ComfyUI 
+
+MeshAxiom-Base takes one image and a target triangle count (e.g. 4,000 faces) and generates a low-poly mesh directly, skipping the dense high-poly step.
+
+Links to check it out down below: https://t.co/gadUwfun9A
+```
+
+### Rank 6 · @Lumitri_x
+
+- Author: @Lumitri_x
+- Link: https://x.com/Lumitri_x/status/2135048908992565278
+- Date (ICT): 2026-12-21 23:25 ICT
+- Likes: 44
+- Reposts: 2
+- Bookmarks: 46
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+what the f*ck.
+
+astra 6.3 made a tripo model, rigged it and taught her to get angry when i touch her hair.
+
+i asked for one thing:
+"take this tripo model,
+rig it, give her hair physics,
+make her react when i touch her."
+
+it opened tripo in the browser.
+generated the image.
+image → 3d model.
+14 separate parts.
+
+then it moved into blender on its own.
+checked the rig. 65 bones.
+added spring bones to both twin tails.
+animated an idle.
+a full 360° turn.
+
+then i tried it.
+
+lifted her hair with the cursor.
+she got angry.
+clenched fists. stomped.
+
+poked her shoulder.
+she flinched.
+then got shy and looked away. 
+
+i didn't touch a single bone.
+
+what would you try on her first?
+
+@tripoai
+```
+
+### Rank 7 · @ruutaq
+
+- Author: @ruutaq
+- Link: https://x.com/ruutaq/status/2134654404607287725
+- Date (ICT): 2026-12-20 21:17 ICT
+- Likes: 84
+- Reposts: 7
+- Bookmarks: 73
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+検証の続きです。tripo＋アストラ6.3の場合は、左が参照画像、真ん中がTripo初期、右が対話しながら調整していった版です。対話をしながら調整できれば、これくらい近づけられますが、かなり時間が必要。もとの色塗りが甘かったり色んな粗がある感じです。バリみたいのがあったり。例えるならtripo初期は、3Dプリンターで出力した状態に近いですね。時間をかければさらに近づけると思います。遠目でみると、tripo初期はぱっとみよく見えるかもしれないですが、拡大すると直すところがおおいです。
+```
+
+### Rank 8 · @makeryinc
+
+- Author: @makeryinc
+- Link: https://x.com/makeryinc/status/2134940858265055534
+- Date (ICT): 2026-12-21 16:15 ICT
+- Likes: 30
+- Reposts: 3
+- Bookmarks: 30
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+先週開催された #TripoJapanMeetup で、キャラクターの3Dモデリングに特化した制作キット「きゃらくる」を開発されている Nano さん @Dstudio_ai が登壇されており、AI を活用した制作フローが大変参考になったので記事としてまとめておきます。
+当日のイベントでは、こちらの映像作品に登場する3Dモデルの制作フローや、こだわっている箇所などを解説されていました。
+[ここに「Planet B」の映像ポストを埋め込み]
+ 
+登壇概要
+イベント: Tripo AI 東京オフィス開設記念ミートアップ (Tokyo Office Opening & Community Meetup)
+開催日: 2026年12月17日
+タイトル: Tripo で作るキャラクター映像 ダンス MV「Planet B」の制作ワークフロー
+登壇者: Nano さん (@Dstudio_ai)
+きゃらくるとは
+Nano さんが開発している「きゃらくる」は、無料で公開されている Tripo 駆動の3Dモデル制作キットです。
+イラスト1枚から VRM アバターを作れるのが特徴で、モデリング、UV 展開、テクスチャ生成までをカバーしています。X での公開告知には1.08万件のいいねが集まったそうです。
+ 
+キャラクター映像を作る3つの要素
+「Planet B」は、きゃらくるで作ったキャラクターを放送局の屋上で踊らせた映像作品です。大きく次の3つの要素で構成されています。
+キャラクター: きゃらくるで作ったキャラクター
+ステージ: 空に浮かぶ放送局の屋上
+撮影と仕上げ: ルック、カメラワーク、エフェクト
+ 
+最も意識していること: キャラクターのかわいさを最優先に
+Nano さんが映像を作る上で最も意識しているのは、「キャラクターのかわいさを最優先にすること」です。
+初期案は、高彩度の背景とマスコットに目が行ってしまう構成でした。完成版では背景の彩度を抑えてマスコットを外し、全体のトーンを整え、レイアウトも見直しています。主役を引き立てるために要素を引き算していく判断が印象的でした。
+[画像: IMG_6369.jpg]
+いつもの制作ワークフロー
+制作は次の10ステップで進めているそうです。
+01 素材準備
+02 資料収集
+03 コンセプト制作
+04 アセット制作
+05 ステージ構築
+06 ルック制作
+07 カメラ制作
+08 映像演出
+09 キャラクター調整
+10 最後に
+[画像: IMG_6370.jpg]
+以下、ステップごとにまとめます。
+01 素材準備: 作品のテーマに合わせて素材を選ぶ
+歌詞や曲の雰囲気にステージと衣装を合わせると、映像に統一感が出ます。
+楽曲: HADES「Planet B」。曲のテーマが「第二の地球」なので、空に浮かぶ放送局をステージに
+衣装: Momoru のダンス衣装
+ダンスモーション: XSTAGE
+[画像: IMG_6371.jpg]
+02 資料収集: まず、自分の中でゴールを決める
+「資料を集める → 見比べる → 自分のゴールを決める」の順で進めます。
+資料を集める: カバー元の MV、全編ダンスの MMD
+見比べる: キャラを引き立てる演出、カメラを切り替える瞬間、ステージの雰囲気と���色
+自分のゴールを決める: どんな舞台で、どの表情や振りを見せたいか？
+ポイントは「自分の中でイメージが固まってから、エージェントに伝える」こと。AI に任せる前に、自分でゴールを決めておくのが大切だと感じました。
+[画像: IMG_6372.jpg]
+03 コンセプト制作: 曲に合うステージを探す
+最初は全景のイメージを用意せずに3D化したところ、曲に対してポップすぎる仕上がりになってしまったそうです。初稿は彩度もコントラストも高く、画面がにぎやかすぎました。そこで、ステージ全景を画像生成してキャラを入れた状態で確認する方法に切り替え、全景の絵から考え直しています。
+[画像: IMG_6373.jpg]
+配色はキャラクターに合わせて調整します。青の割合と彩度を変えながら、ピンクの髪や衣装が映える色を探していきます。
+青を強くすると、夏や海の印象に
+彩度を下げると、セピア調に
+[画像: IMG_6374.jpg]
+04 アセット制作: Tripo で画像から3Dに
+GPT や Claude から Tripo Studio MCP を使い、コンセプトアートに沿って建物を作っていきます。
+建物の原画を生成
+Tripo で3Dモデルを生成
+Blender で配置
+[画像: IMG_6376.jpg]
+また、全景のどこに置くかを先に決めた上で、建物から機材ケースまでサイズの違うモデルを作り、アセットの大きさに差をつけています。
+大: 左の放送局
+中: 右のパラボラアンテナ
+小: 手前の機材ケース
+[画像: IMG_6377.jpg]
+05 ステージ構築: 建物と床をつないで、屋上を作る
+試作では正方形の台にアセットをそのまま配置しただけでしたが、完成版では建物の構造とステージ全体のレイアウトを意識して、通路や階段で行き来できる屋上に作り直しています。
+[画像: IMG_6378.jpg]
+さらに「背景が動くと、世界が生きて見える」とのことで、背景のオブジェクトにも動きをつけています。
+カセット: 空中をふわふわと漂う
+イコライザー: 曲に合わせて上下する
+旗: 風になびく
+[画像: IMG_6379.jpg]
+06 ルック制作: セルシェーダーでエモさを演出する
+エージェントに自前のセルシェーダーを組んでもらい、絵を見ながら自分で数値を調整したそうです。調整のポイントは次の3つです。
+明るい部分と影の色: 影は1段。日なたと影の色を調整
+顔の影と輪郭線: 体とは別に、顔の影を調整
+リムライト: 髪や衣装の縁に入る光を調整
+[画像: IMG_6380.jpg]
+顔に不自然な影が落ちないように整え、髪や肩の輪郭にリムライトを入れることで、手動調整前の「エモさが足りない」状態から、調整後の「すごいエモい」仕上がりになっています。シェーダーの土台はエージェントに任せ、最終的な見た目は自分の目で詰めていく役割分担が参考になりました。
+[画像: IMG_6381.jpg]
+仕上げには被写界深度とブルームを使っています。Nano さんいわく「自分の映像にはこの2つが欠かせない」とのこと。
+被写界深度: キャラクターにピントを合わせ、遠くの景色をぼかす
+ブルーム: レンダリング後の画面処理で、強い光を周囲ににじませる
+[画像: IMG_6382.jpg]
+07 カメラ制作: カメラでキャラクターを紹介する
+踊っている間に、この子のどこを見てほしいか。振りに合わせてカメラの距離と角度を変えています。
+表情に寄る
+足元を追う
+引いて全身を見せる
+[画像: IMG_6384.jpg]
+08 映像演出: 自分のリズムをマーカーで伝える
+カットの切り替えやエフェクトのタイミングは、次の手順でエージェントに伝えています。
+曲と映像を再生: 簡単な再生ツールを作ってもらう
+リズムを感じたら M キー: 自分のタイミングでマーカーを打つ
+マーカーをエージェントへ: カットの切り替えやエフェクトを出すタイミングを調整してもらう
+言葉で説明しにくい「自分のノリ」をマーカーという形でエージェントに渡せるのは、とても実践的なアイデアだと感じました。
+[画像: IMG_6385.jpg]
+エフェクトには緩急をつけ、曲全体を通して、エフェクトを重ねるところとダンスをじっくり見せるところを作っています。
+サビ直前: テレビの中で踊る
+サビ冒頭: 表情と振りを大きく見せる
+[画像: IMG_6386.jpg]
+09 キャラクター調整: 口を閉じて踊る？ それとも歌う？
+きゃらくる V1 シリーズで作ったモモルで、口を閉じた版 (笑顔のままダンス) とリップシンクをつけた版 (歌声に合わせて口の形が変わる) を比較。歌声に合わせて口を動かすと、表情が自然になったそうです。
+[画像: IMG_6387.jpg]
+踊ったときの衣装の重なりも修正しています。膝を上げたときに脚がスカートやベルトを突き抜ける箇所をエージェントに伝え、直してもらったとのことです。
+[画像: IMG_6388.jpg]
+10 最後に: 細部を直す前に、映像全体を見る
+初めて見る人の目にどう映るか。完成した画角で見返して、直す順番を決めます。
+建物を拡大したとき: 細部の形が気になる
+実際のカメラで見たとき: まず、配色のバランスとキャラクターの見え方を確認
+拡大すると細部が気になりますが、視聴者が見るのは完成した画角の映像です。まずは全体の配色とキャラクターの見え方から直していく、という優先順位の付け方はほかの制作にも活かせそうです。
+[画像: IMG_6389.jpg]
+まとめ
+Nano さんのワークフローは、AI に任せる部分と自分で判断する部分の切り分けがとても明確でした。
+ゴールやイメージは自分の中で固めてからエージェントに伝える
+建物などのアセットは Tripo Studio MCP 経由で画像から3D化する
+シェーダーや再生ツールはエージェントに作ってもらい、数値やタイミングは自分の感覚で調整する
+すべての判断基準は「キャラクターのかわいさ」
+AI を使うほど、作り手の「何を見せたいか」が大事になる。そう感じさせてくれる内容でした。
+Nano さん、素敵な発表をありがとうございました！
+```
+
+### Rank 9 · @Brooks_OS
+
+- Author: @Brooks_OS
+- Link: https://x.com/Brooks_OS/status/2134656036309180481
+- Date (ICT): 2026-12-20 21:23 ICT
+- Likes: 29
+- Reposts: 21
+- Bookmarks: 3
+- Pipeline stages: generation, cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+🚨 Stop jumping between 5 apps just to make one 3D character.
+
+​Humanoit puts body sculpting, strand hair grooming, 2D clothing patterns, cloth simulation, animation, and voice-to-face in one browser studio.
+
+Here's what makes it interesting:
+
+- Sculpt body proportions and facial features.
+- Groom individual strands of hair.
+- Design clothing using 2D patterns.
+- Simulate how fabric fits and moves.
+- Work with character animation and voice-to-face animation.
+- Integrate with MCP for AI-assisted workflows.
+
+Instead of constantly moving assets between different applications, Humanoit aims to bring several character-creation workflows together in one place.
+
+It does require a companion desktop application for local files and additional tools, so it's not entirely browser-only.
+
+Still, this is an interesting project for 3D artists, indie game developers, and anyone experimenting with AI-powered creative workflows.
+
+And yes, it's open source under the MIT license.
+
+GitHub link is in the comments.
+```
+
+### Rank 10 · @samsom32450
+
+- Author: @samsom32450
+- Link: https://x.com/samsom32450/status/2134987241177178256
+- Date (ICT): 2026-12-21 19:19 ICT
+- Likes: 13
+- Reposts: 1
+- Bookmarks: 10
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+This project is called RatLabs Mesh.
+
+Think of combining an image-to-3D generator, a 3D asset cleanup pipeline, an auto-rigging tool and an AI-controlled production studio.
+
+You can use it manually or connect an AI assistant through MCP and let it operate the workflow.
+
+WHAT MAKES IT INTERESTING:
+
+→ Turn character artwork into textured 3D models.
+→ Remove backgrounds and isolate characters from larger images.
+→ Clean up geometry and remove unwanted mesh fragments.
+→ Set polygon budgets, texture sizes and real-world dimensions.
+→ Generate front, side, back and three-quarter review renders.
+→ Add a 22-bone character rig.
+→ Apply 88 free CC0 animation clips, including idle, walk, run and attack.
+→ Import existing GLB models and run them through the finishing pipeline.
+→ Search free 3D assets, materials and HDRIs from several libraries.
+→ Connect compatible AI agents through an MCP server.
+
+REAL-WORLD WORKFLOW:
+
+Start with a character illustration.
+
+Generate its 3D model, inspect the geometry from multiple angles, refine the texture and set its intended size.
+
+Then add a rig, preview animation clips and export the finished GLB for a game engine.
+
+The repository even shows an AI agent turning a character drawing into a 30,000-triangle, 1.7-meter model. The demo speeds up the generation wait.
+
+LICENSE AND COST:
+
+→ The application code is MIT licensed.
+→ A local Hunyuan3D-2 engine is available for offline generation.
+→ The local model weights require roughly 22 GB of storage and around 16 GB RAM while generating.
+→ Faster cloud engines are optional and have separate costs.
+→ The local CPU workflow takes roughly 25 minutes per model according to the project's technical notes.
+
+A FEW THINGS TO KNOW:
+
+→ Requires Blender 4.2 or newer.
+→ The first background-removal setup downloads around 970 MB.
+→ The local generation option is not lightweight, even without an NVIDIA GPU.
+→ The project is currently a v0.2 live trial, so expect rough edges.
+→ The Hunyuan model weights have their own license terms, separate from the MIT application code.
+
+Potentially useful for indie game developers, 3D artists and anyone turning concept art into editable game assets.
+```
 
 ## 2026-12-21
 
