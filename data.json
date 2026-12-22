@@ -1,6 +1,149 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@ArachniJinVT",
+          "url": "https://x.com/ArachniJinVT/status/2135338459850265010",
+          "date": "2026-12-22 18:35 ICT",
+          "likes": 5,
+          "reposts": 0,
+          "bookmarks": 2,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "【PR / Tripo AI】\n\nイラスト1枚から、着せ替え可能な3Dアバターを制作！？\n\n今回は「Nano Banana 3」と「Tripo MCP」「Codex」を組み合わせて、髪型や衣装を自由に切り替えられるVRMアバターを制作してみました！\n\n制作の流れは、\n🎨 Nano Banana 3で素体・髪型・衣装の画像を分離\n🧊 Codex × Tripo MCPで各パーツを個別に3Dモデル化\n🛠️ 自作のBlenderアドオン「Gen3DtoVRM 2.0」で組み立て＆VRM化\n\n各パーツを独立した3Dモデルとして生成することで、共通の素体を使用しながら、1つのVRMファイル内で髪型や衣装の切り替えが可能に！\nゲームのキャラクタークリエイトやVTuberの衣装制作にも応用できそうですね！\n実際の制作工程と完成したアバターが動く様子を動画で紹介しています！\n\n#TripoAI  #Codex #Blender"
+        },
+        {
+          "rank": 2,
+          "author": "@hsianghui",
+          "url": "https://x.com/hsianghui/status/2135297817015169108",
+          "date": "2026-12-22 15:54 ICT",
+          "likes": 18,
+          "reposts": 1,
+          "bookmarks": 33,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "print prep"
+          ],
+          "text": "StableGen is a Blender add-on that runs diffusion models on your own meshes and scenes: TRELLIS.2 builds the mesh, SDXL or Qwen Image textures it, SkinTokens rigs the character, and exports multi-color 3MF files for 3D printing. GPL-3.0.\n\nhttps://t.co/yDR1kErHOi"
+        },
+        {
+          "rank": 3,
+          "author": "@ryantsai_16",
+          "url": "https://x.com/ryantsai_16/status/2135423699365032193",
+          "date": "2026-12-23 00:14 ICT",
+          "likes": 338,
+          "reposts": 13,
+          "bookmarks": 405,
+          "stages": [
+            "generation"
+          ],
+          "text": "Sorry guys, cell shading anime style 3D character modeling is solved by Opus 5.6...It created 4 high quality characters consistently with clean topology and mesh using my reference image only with no other model generation services...will share my workflow soon, its relatively simple, but you need tokens to burn. Please follow if you are interested"
+        },
+        {
+          "rank": 4,
+          "author": "@momomarui0505",
+          "url": "https://x.com/momomarui0505/status/2134952409419927771",
+          "date": "2026-12-21 17:01 ICT",
+          "likes": 8,
+          "reposts": 1,
+          "bookmarks": 4,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "うちのうさぎを写真1枚からフィギュア化。Hi3D Flash、Meshy 6 Lite、Rodin Gen-2.5の3つで同じ画像から生成して、Bambu Lab A1で全部プリントして比べました。"
+        },
+        {
+          "rank": 5,
+          "author": "@One2xDatalab",
+          "url": "https://x.com/One2xDatalab/status/2135176730159817111",
+          "date": "2026-12-22 07:52 ICT",
+          "likes": 10,
+          "reposts": 5,
+          "bookmarks": 3,
+          "stages": [
+            "generation"
+          ],
+          "text": "We tested 9 image-to-3D models across 11 production scenarios. Beyond impressive previews, which models actually deliver production-ready geometry?\n\nA closer look at what works, what breaks, and how to choose the right tool for the job. https://t.co/El1yIkbTZN"
+        },
+        {
+          "rank": 6,
+          "author": "@tokufxug",
+          "url": "https://x.com/tokufxug/status/2134834928856748393",
+          "date": "2026-12-21 09:14 ICT",
+          "likes": 73,
+          "reposts": 7,
+          "bookmarks": 66,
+          "stages": [
+            "generation"
+          ],
+          "text": "写真1枚から3Dモデルを最短1ステップで生成するAppleの「FLiTo」\n\n🔹画像から3Dガウシアンを生成。視点に応じた見た目も表現\n🔹2D画像の再構成・意味的一貫性・人間の好みを学習に活用\n🔹M5 Max搭載Macで約3.2秒。コードと学習済みモデルも公開\n\n研究：Apple・UC Riverside\n情報元はリプ欄。 https://t.co/msKxXPBhgb"
+        },
+        {
+          "rank": 7,
+          "author": "@CWonderland_JA",
+          "url": "https://x.com/CWonderland_JA/status/2134861260093370824",
+          "date": "2026-12-21 10:59 ICT",
+          "likes": 26,
+          "reposts": 4,
+          "bookmarks": 0,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "昨日12/20(日)は、ロボカニのサイドイベント\n「Tripo × フィギュア塗装ワークショップ」を開催しました🎨\n\n参加者のみなさんの4面図を Tripo で3D化・3Dプリントした、\n自分だけのキャラのフィギュアを、自分の手で塗って仕上げていただきました✨ https://t.co/ja1Mhxfmot"
+        },
+        {
+          "rank": 8,
+          "author": "@Bingeljell",
+          "url": "https://x.com/Bingeljell/status/2135073550705029138",
+          "date": "2026-12-22 01:02 ICT",
+          "likes": 10,
+          "reposts": 1,
+          "bookmarks": 20,
+          "stages": [
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "In games, a skin is a new outfit. In 3D, skinning is the invisible wiring that lets 50 outfits share one skeleton & every animation. Sometimes I'll still confuse the two when I'm prompting an LLM.\n\nPart 6 of the 3D crash course: rigging, explained simply. https://t.co/H8JXHIJwxH"
+        },
+        {
+          "rank": 9,
+          "author": "@star_sk",
+          "url": "https://x.com/star_sk/status/2135079760313381131",
+          "date": "2026-12-22 01:27 ICT",
+          "likes": 3,
+          "reposts": 0,
+          "bookmarks": 0,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "TripoというAIを用いて3Dモデリングをやってくれるサービスを使って、Geminiで作った亞北ネルの正面画像から3Dモデルを作成してみた。\n確かにそれっぽいものは出来ているが完全ではなく、リグを入れて動かすと穴が開いたりと不備もある。\nだが、初手から近い形から始められる点は時短になっていいかも. https://t.co/pKD0Ho9ept"
+        },
+        {
+          "rank": 10,
+          "author": "@eliasfrommw",
+          "url": "https://x.com/eliasfrommw/status/2135019101953081848",
+          "date": "2026-12-21 21:26 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "stages": [
+            "generation"
+          ],
+          "text": "Image to 3D is amazing\n\nHere is how you can create as many 3D models as you want, without paying per credit:\n\n1. Rent a 4090 (I used Vast) and set up TRELLIS.2, Microsoft's open-source 4B model. If you're unsure how, ask an AI model to set it up for you.\n\n2. Sign up for DINOv3 on Hugging Face, this is required so TRELLIS.2 can work. You will get access in a few minutes so don't worry about long wait times.\n\n3. Use an image generation model like Nano Banana (free in Google AI mode) to create a concept image for your model.\n\n4. Feed it into TRELLIS.2 and get a textured GLB out.\n\n5. Use the model in your game or blender scene.\n\nP.S. If you own a high-end NVIDIA GPU, skip the rental and run it locally. Then you can run it 100% for free."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "posts": [
         {

@@ -10,12 +10,227 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-23](#2026-12-23)
 - [2026-12-22](#2026-12-22)
 - [2026-12-21](#2026-12-21)
 - [2026-12-20](#2026-12-20)
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-23
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-23.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-23.md
+- Posts: 10
+
+### Rank 1 · @ArachniJinVT
+
+- Author: @ArachniJinVT
+- Link: https://x.com/ArachniJinVT/status/2135338459850265010
+- Date (ICT): 2026-12-22 18:35 ICT
+- Likes: 5
+- Reposts: 0
+- Bookmarks: 2
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+【PR / Tripo AI】
+
+イラスト1枚から、着せ替え可能な3Dアバターを制作！？
+
+今回は「Nano Banana 3」と「Tripo MCP」「Codex」を組み合わせて、髪型や衣装を自由に切り替えられるVRMアバターを制作してみました！
+
+制作の流れは、
+🎨 Nano Banana 3で素体・髪型・衣装の画像を分離
+🧊 Codex × Tripo MCPで各パーツを個別に3Dモデル化
+🛠️ 自作のBlenderアドオン「Gen3DtoVRM 2.0」で組み立て＆VRM化
+
+各パーツを独立した3Dモデルとして生成することで、共通の素体を使用しながら、1つのVRMファイル内で髪型や衣装の切り替えが可能に！
+ゲームのキャラクタークリエイトやVTuberの衣装制作にも応用できそうですね！
+実際の制作工程と完成したアバターが動く様子を動画で紹介しています！
+
+#TripoAI  #Codex #Blender
+```
+
+### Rank 2 · @hsianghui
+
+- Author: @hsianghui
+- Link: https://x.com/hsianghui/status/2135297817015169108
+- Date (ICT): 2026-12-22 15:54 ICT
+- Likes: 18
+- Reposts: 1
+- Bookmarks: 33
+- Pipeline stages: generation, rigging & posing, print prep
+
+#### Full post text
+
+```text
+StableGen is a Blender add-on that runs diffusion models on your own meshes and scenes: TRELLIS.2 builds the mesh, SDXL or Qwen Image textures it, SkinTokens rigs the character, and exports multi-color 3MF files for 3D printing. GPL-3.0.
+
+https://t.co/yDR1kErHOi
+```
+
+### Rank 3 · @ryantsai_16
+
+- Author: @ryantsai_16
+- Link: https://x.com/ryantsai_16/status/2135423699365032193
+- Date (ICT): 2026-12-23 00:14 ICT
+- Likes: 338
+- Reposts: 13
+- Bookmarks: 405
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+Sorry guys, cell shading anime style 3D character modeling is solved by Opus 5.6...It created 4 high quality characters consistently with clean topology and mesh using my reference image only with no other model generation services...will share my workflow soon, its relatively simple, but you need tokens to burn. Please follow if you are interested
+```
+
+### Rank 4 · @momomarui0505
+
+- Author: @momomarui0505
+- Link: https://x.com/momomarui0505/status/2134952409419927771
+- Date (ICT): 2026-12-21 17:01 ICT
+- Likes: 8
+- Reposts: 1
+- Bookmarks: 4
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+うちのうさぎを写真1枚からフィギュア化。Hi3D Flash、Meshy 6 Lite、Rodin Gen-2.5の3つで同じ画像から生成して、Bambu Lab A1で全部プリントして比べました。
+```
+
+### Rank 5 · @One2xDatalab
+
+- Author: @One2xDatalab
+- Link: https://x.com/One2xDatalab/status/2135176730159817111
+- Date (ICT): 2026-12-22 07:52 ICT
+- Likes: 10
+- Reposts: 5
+- Bookmarks: 3
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+We tested 9 image-to-3D models across 11 production scenarios. Beyond impressive previews, which models actually deliver production-ready geometry?
+
+A closer look at what works, what breaks, and how to choose the right tool for the job. https://t.co/El1yIkbTZN
+```
+
+### Rank 6 · @tokufxug
+
+- Author: @tokufxug
+- Link: https://x.com/tokufxug/status/2134834928856748393
+- Date (ICT): 2026-12-21 09:14 ICT
+- Likes: 73
+- Reposts: 7
+- Bookmarks: 66
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+写真1枚から3Dモデルを最短1ステップで生成するAppleの「FLiTo」
+
+🔹画像から3Dガウシアンを生成。視点に応じた見た目も表現
+🔹2D画像の再構成・意味的一貫性・人間の好みを学習に活用
+🔹M5 Max搭載Macで約3.2秒。コードと学習済みモデルも公開
+
+研究：Apple・UC Riverside
+情報元はリプ欄。 https://t.co/msKxXPBhgb
+```
+
+### Rank 7 · @CWonderland_JA
+
+- Author: @CWonderland_JA
+- Link: https://x.com/CWonderland_JA/status/2134861260093370824
+- Date (ICT): 2026-12-21 10:59 ICT
+- Likes: 26
+- Reposts: 4
+- Bookmarks: 0
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+昨日12/20(日)は、ロボカニのサイドイベント
+「Tripo × フィギュア塗装ワークショップ」を開催しました🎨
+
+参加者のみなさんの4面図を Tripo で3D化・3Dプリントした、
+自分だけのキャラのフィギュアを、自分の手で塗って仕上げていただきました✨ https://t.co/ja1Mhxfmot
+```
+
+### Rank 8 · @Bingeljell
+
+- Author: @Bingeljell
+- Link: https://x.com/Bingeljell/status/2135073550705029138
+- Date (ICT): 2026-12-22 01:02 ICT
+- Likes: 10
+- Reposts: 1
+- Bookmarks: 20
+- Pipeline stages: rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+In games, a skin is a new outfit. In 3D, skinning is the invisible wiring that lets 50 outfits share one skeleton & every animation. Sometimes I'll still confuse the two when I'm prompting an LLM.
+
+Part 6 of the 3D crash course: rigging, explained simply. https://t.co/H8JXHIJwxH
+```
+
+### Rank 9 · @star_sk
+
+- Author: @star_sk
+- Link: https://x.com/star_sk/status/2135079760313381131
+- Date (ICT): 2026-12-22 01:27 ICT
+- Likes: 3
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+TripoというAIを用いて3Dモデリングをやってくれるサービスを使って、Geminiで作った亞北ネルの正面画像から3Dモデルを作成してみた。
+確かにそれっぽいものは出来ているが完全ではなく、リグを入れて動かすと穴が開いたりと不備もある。
+だが、初手から近い形から始められる点は時短になっていいかも. https://t.co/pKD0Ho9ept
+```
+
+### Rank 10 · @eliasfrommw
+
+- Author: @eliasfrommw
+- Link: https://x.com/eliasfrommw/status/2135019101953081848
+- Date (ICT): 2026-12-21 21:26 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+Image to 3D is amazing
+
+Here is how you can create as many 3D models as you want, without paying per credit:
+
+1. Rent a 4090 (I used Vast) and set up TRELLIS.2, Microsoft's open-source 4B model. If you're unsure how, ask an AI model to set it up for you.
+
+2. Sign up for DINOv3 on Hugging Face, this is required so TRELLIS.2 can work. You will get access in a few minutes so don't worry about long wait times.
+
+3. Use an image generation model like Nano Banana (free in Google AI mode) to create a concept image for your model.
+
+4. Feed it into TRELLIS.2 and get a textured GLB out.
+
+5. Use the model in your game or blender scene.
+
+P.S. If you own a high-end NVIDIA GPU, skip the rental and run it locally. Then you can run it 100% for free.
+```
 
 ## 2026-12-22
 
