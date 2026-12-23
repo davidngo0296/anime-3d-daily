@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-24](#2026-12-24)
 - [2026-12-23](#2026-12-23)
 - [2026-12-22](#2026-12-22)
 - [2026-12-21](#2026-12-21)
@@ -17,6 +18,507 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-24
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-24.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-24.md
+- Posts: 10
+
+### Rank 1 · @happy_modeling
+
+- Author: @happy_modeling
+- Link: https://x.com/happy_modeling/status/2135261593021853861
+- Date (ICT): 2026-12-22 13:30 ICT
+- Likes: 45
+- Reposts: 6
+- Bookmarks: 61
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+きゃらくる – TripoとCodexでイラスト1枚からリギング・表情・髪の揺れまで設定された3Dアバターを約3時間で作ってみました！
+
+https://t.co/5Jc54W4gKR
+
+今回は、CodexからTripoのSmart Meshを使用して3Dモデルを生成し、リギングの設定、表情の作成までテキスト入力だけで完結できる「きゃらくる」を使ってみました。
+
+1枚のイラストから髪の毛や顔など、パーツごとに分けた画像を自動生成してから3Dモデルを作成してくれるので、それぞれのパーツが綺麗に分かれた状態で生成されました。
+
+さらに、生成後も「前髪も揺れるようにして」「首を曲げると洋服が伸びるので直して」と文章で伝えるだけで、ボーンの追加やウェイトの修正までしてくれて非常に便利でした。
+
+記事・動画では導入方法から実際に3Dアバターが完成するまでの制作工程を詳しく紹介しています！
+
+#PR
+```
+
+### Rank 2 · @solurilab
+
+- Author: @solurilab
+- Link: https://x.com/solurilab/status/2135754811933135069
+- Date (ICT): 2026-12-23 22:10 ICT
+- Likes: 103
+- Reposts: 6
+- Bookmarks: 147
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+Astra Opus で3Dキャラ作る というのを多く見かけますが、そのひとつの事例としてわたしの場合のケースも載せておきます
+
+とても長いのでAIへ投げてもらい制作の糧にしてもらえばと思います。
+あとポストの最後につけてる２つ目の動画だけ見れば雰囲気わかるかなと思います
+
+-----
+■3DキャラをAIでどう作ってたのか？（わたしの場合: 背景）
+
+オリジナルキャラの2Dイラスト1枚から、アニメ調の3Dモデルを作って動かしています。
+
+最近Xで「Astraでイラスト1枚と360度回転動画だけで3D作りました！！」「C++が最強」「Tripoいらん」みたいな投稿をよく見かけます。
+
+めちゃくちゃすごいんですが、よく見ると長時間走らせてトークンを溶かしまくって品質を上げているものが多くて、「それ、月1万円以上のプランじゃないと無理では……？」と感じていました。
+
+なので私は、「自分の課金状況とトークン上限に合った、現実的に回る実装」をいろいろ検討して次の形に落ち着いています。
+どういう前提で、どういう実装にして、なんでその方式を選んだのかをまとめておきます。
+
+-----
+■ 前提：私のAI課金状況（1万円以上は絶対に払いたくない）
+
+どう作ったかの前に重要な前提を整理します。
+まずわたしのAI課金は基本3,000円プランをいろいろがベースで、状況に応じて辞めたり再開したりしています。とにかく「月1万円以上のプランだけはやだ、お金ない」がスタートラインです。
+
+• Claude：3,000円（1週間ほど解約してたけど Opus 5.6 のために復帰）
+• ChatGPT：3,000円（前は画像生成目的で1,400円プランだったけど、Astra が気になって移行）
+• Gemini：750円（退会しようとしたら割引提案してきたので継続中。NanoBanana3 のレイヤー分割に必須＆Neon もめちゃ使う。さらに動画生成の Google Flow もクレジット付きでついてくる）
+
+というような状況です。実装だけの話でいうとOpus5.6がコスパも良くていいなと思いつつ、サブ的なもの（画像生成・動画生成...）で各社ちょろちょろ使いたいといった感じです。本当はもっと安くしたい...
+
+-----
+■ 実装方法の結論：Blenderなし「Tripo（土台） × Three.js（コード造形・物理・シェーダー）」
+
+3DキャラをAIぶん投げで作るとはいえ、実装パターンをGemini/Claudeと相談しつつ方針をまず決めました
+
+最終的に選んだのがBlender使わずThree.jsで基本実装しつつ、ベースはTripo活用するです。
+
+① なぜBlenderを使わず「Three.js（コード主体）」にしたのか？
+
+最近は Blender MCP でAIに操作させるパターンも多いですが、そもそも私自身がBlenderを直接操作するわけでも、中身を開いて見るわけでもありません。
+それなら間にBlenderを挟む意味が薄いですし、Blender経由のプログラムはAIからしても状態や構造が読みづらいのでは？と考えたのも、使わない判断をした大きな理由です。
+
+加えて、ClaudeやGeminiでの評価は以下でした
+• 「見て直すための道具」をAI自身に作らせられる（同じ角度で並べる比較ツール、色分け検査、体型調整ビューアなど）
+
+• Gitで差分管理＆自動検査が回せる（食い込み・交差・画素差を機械的にチェック）
+
+• 演出も音も全部コードで完結できる（モデルを更新したらコマンド1つでお披露目動画まで撮り直せる）
+
+② なぜ「C++」にしなかったのか？
+
+C++でも素晴らしい3D動画がいくつも共有されていますし、動作も非常に軽量です。これまでのデメリットだった「実装の難しさ」も、今のAIならほぼデメリットにならないと思っています。
+
+それでも今回やめたのは、「コンパイル作業が挟まること」が気になったからです。
+
+エージェントに全任せして長時間ロングランさせるスタイルなら気にならないかもしれませんが、私の場合はトークン消費を抑えるために、人間の目視チェックを挟み、「今はここが重要・優先」と指示しながら進めるやり方をとろうと考えました。
+
+私が一番直して欲しいところはAIが頑張って直すべきと判断する部分に乖離が出るのでは？と思っています。
+
+細かい修正と目視確認を何度も往復する前提だと、コンパイルの回数やテンポの引っかかりを減らしたかった、というのが判断理由です。
+（※AIと相談して決めたので、実際にやってみたらそこまで気にならないのかもしれませんが、今回はこういう考えでThree.jsを選びました）
+
+③ なぜ「Tripoいらん（フル自作）」ではなく、Tripoを土台にしたのか？
+
+実は最初、私もTripoを使うつもりはなく、Three.jsの四角面メッシュ＋細分化で素体をゼロからコード造形していました（仮骨格125点まで作ってました）。
+
+ただ途中Tripoってどうなんだろ？と無料でアカウントを作り生成したら、ゼロからトークンを削って時間経った後と比較してもTripoの方がいい、むしろこれを参考にして質高めた方が安上がりでは？と判断しました。
+
+理想はゼロからやりそのノウハウをSkillにし次回に活かす糧にするもありましたが、まぁこのSKillも次の最新のLLMモデルで無駄になるだろうとの考えもあります
+
+「月額3,000円だけ払おう……」とTripoを導入しました。今月の飲み会程度我慢すれば解決と思っています。普段から飲み会行かないですが
+
+結果的に、「大枠の立体はTripo（Smart Mesh / Quad）に任せて、AIのトークンは『アニメとしての可愛さと動き』の仕上げに集中投資する」方針で大正解でした　とGeminiが言っていたので正解なのでしょう
+
+（一応補足しておくとTripoからお金もらってこのポストしてるわけじゃないのでポジショントークじゃありません。わたしだと全然つかわないので来月には解約したい...）
+
+-----
+■ 実際の作り方（トークンを溶かさず品質を上げる流れ）
+
+ここからは大体どんな作り方したかをGeminiに聞きました。ノウハウや制作ワークフローをドキュメント化してるのでそれをGeminiに回答させてます。
+ちなみに、実装はトークン切れの関係で使いまわしていて、Neon→Astra→Opusで回してました。今のところOpus5.6が目もよくトークン効率いいな と感じています。
+
+1. いきなり3Dにせず、まず「正解の資料」を固める
+• NanoBanana3の得意な除去・分離を使って、「衣装を外す → 髪とリボンを外す → Tポーズ化 → 側面・背面」と1工程ずつ段階編集。頭頂〜足先のズレが数px以内に収まる三面図を作成。
+
+• 動画生成は Google Flow を積極的に利用しました。
+Googleの契約をしているとついてきてクレジットも配布されるうえに解像度が強いので、「プランについてくるなら使おう」と回転動画（フレーム固定での360°／180°回転）を依頼し、斜め角度など見本となる画像を切り出して立体ガイドにしました。（ここの動画生成自体は他のツールでもいけると思います）
+
+2. Tripoは全身＋高精細パーツを「FBX」で取り込む
+• 全身（T/A素体・髪付き・衣装付き）に加えて、ポリゴン密度が落ちやすい頭部（4方向入力）・ブーツ・リボンは単体で高精細生成。
+
+• GLBだけでなくFBXでも書き出して、四角面（Quad）のエッジループ構造を解析して土台にしています。
+
+3. Tripoのままじゃアニメにならない所だけ、コードで作り替える
+生成3Dそのままの「毛束の癒着」「貼り絵の口」「腕上げの破綻」「幼い手」を、部位ごとにコードで置き換えました。
+
+• 顔と2Dアニメ的な「嘘」：回転動画の輪郭から顔の水平断面を逆算。口はテクスチャ貼り付けをやめて穴＋口内（壁・歯・舌）を立体化。さらに「どの角度でも瞳が綺麗な楕円を保つ」「斜め顔の顎ラインを影の境目で塗り分ける」「真横の口角の引き」など、2Dアニメと同じ角度連動の補正を自作GLSLシェーダーに実装。
+
+• Live2D風の目の動き：黒目・瞳孔・ハイライト・まつ毛を別々の減衰ばね（120Hz）で揺らし、まばたきや視線でぷるっと動くように。
+• 髪（573ボーン）：毛束の中心線を抽出し、破綻しやすい後ろ髪・胸元はコードで閉じた毛束に再構築。顔・体・腕へのめり込み回避つき。
+• 服・布物理・手：付け袖・リボン・フリルを原画の輪郭から作り直してゴム固定＋布物理を実装。手も母指球の立体まで意識した大人の手をコード生成し、グー・チョキ・パーが破綻なく動くように。
+• 裸素体のやり直し：服の上から直すと矛盾が出るため、肩・肘・胸の人体構造を直した無地グレーの素体を作り直し（今はそれに合わせて服を着せ直し中）。
+
+-----
+■ 限られたトークンで品質を上げるために一番良かった工夫
+
+長時間品質チェックを1pxで回す/出来栄えガチャする...みたいな余裕はないので、「1回の修正で確実に当てる仕組み」にこだわりました。とClaudeが言っていました がここら辺はXにあるテクニックをちょこちょこ注入した感じですね
+
+• 必ず「参考画像／修正前／修正後」を同じ角度・同じ縮尺の3列で出力させる
+• パーツの端に点線ガイドを引いたり、色分け表示で「形だけ」を検査する
+• AIが「完成」と言っても初稿扱いにして、別エージェントに口うるさい批評をさせてから人間に見せる
+• 言葉で伝えづらい体型微調整は、専用モーフビューアを作ってスライダーでいじり、JSONでAIに渡す
+• 重い推論を複数同時に回すとすぐ上限を叩くので、作業を絞ってモデルを使い分ける
+
+■ まとめ
+月数万円かけてAIを長時間ぶん回せなくても、
+「安い枠＋適材適所の生成ツールで土台と資料を固め、コードでアニメの『嘘』と『見て直す仕組み』を作る」
+というやり方なら、3,000円プラン中心（＋飲み会1回分のTripo）でもかなり狙い通りの3Dキャラまで持っていけました。※けど、まだ物足らないので今もずっと直させてます...
+
+制作動画を作るために「お披露目動画Skill作って、動画作っておいて、わたし忙しいから回答できないのであなたで改善しながら対応して」とOpus5.6へぶん投げたら間違ってキャラクター紹介動画になってしまいました、見せる場もここしかないのでここで供養しておきます。
+Opus5.6だと動画構成とカメラアングルなどぽんだしほどほどに強いの知れて良かった。
+なお...言葉のセンスは...ちゃんと方向性を渡さないときびしい...
+
+2つ目の動画はこの記事の解説動画よろ　で作っています。こちらはGemini Neonです
+```
+
+### Rank 3 · @Jackmudr
+
+- Author: @Jackmudr
+- Link: https://x.com/Jackmudr/status/2135374245010325628
+- Date (ICT): 2026-12-22 20:57 ICT
+- Likes: 10
+- Reposts: 1
+- Bookmarks: 11
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+想自己制作3D电子老婆的朋友，可以研究下面这套开源工具链。
+
+Depth Anything V2
+
+从普通图片提取深度信息，辅助还原角色的立体结构。
+
+https://t.co/ut24SoZ4Ol
+
+Hunyuan3D-2
+
+腾讯开源的3D生成工具，可作为初始角色网格生成的备选方案。
+
+https://t.co/W7LPIzhjtw
+
+Blender MCP
+
+让Codex直接操作Blender，处理模型、材质、骨骼和动画。
+
+https://t.co/iKgObGiYn7
+
+UniRig
+
+自动化骨骼绑定，让3D角色具备制作动画的基础。
+
+https://t.co/ezGLS98VFA
+
+MediaPipe
+
+从真人视频提取人体姿态、手部动作和面部关键点，辅助实现动作捕捉。
+
+https://t.co/DfrMiWyhP7
+
+UniVRM
+
+将3D角色接入VRM虚拟人生态，为开发虚拟主播、桌面宠物和互动角色提供基础。
+
+https://t.co/XMXg1StoQV
+
+将上述工具清单、角色图片和下面这段提示词一起交给Codex：
+
+「请为我建立一套从2D动漫角色图片到可交互3D虚拟人的制作工作流。
+
+① 根据脸部和全身参考图生成360度多视角参考素材及深度图。
+
+② 从72个方位分析角色外观和几何结构。
+
+③ 重建角色网格、五官、发型、服装和材质，尽可能保持角色辨识度。
+
+④ 检查并修复手指缺失、网格穿插、五官变形和不同视角不一致的问题。
+
+⑤ 完成骨骼绑定、蒙皮权重及面部表情控制。
+
+⑥ 实际渲染多个角度的画面，与原始参考图进行比较，发现问题后自行修改。
+
+⑦ 制作待机、走路、挥手、跳舞等基础动画。
+
+⑧ 导出Blend、GLB或VRM文件，为后续接入大模型、实时语音和桌面交互功能做好准备。
+
+将整个制作流程封装成可重复调用的Skill，后续更换角色图片即可制作新的虚拟人。
+
+根据我的电脑配置选择合适的工具，优先使用本地开源方案，涉及付费API时提前告知我。
+
+不要只提供技术方案，请实际执行建模、渲染和动画测试，并交付最终文件。」
+
+以上工具链是基于原作者思路扩展的复现方案，不必全部安装，让Codex根据实际需求选择即可。
+```
+
+### Rank 4 · @luo_weihan
+
+- Author: @luo_weihan
+- Link: https://x.com/luo_weihan/status/2135406947545604415
+- Date (ICT): 2026-12-22 23:07 ICT
+- Likes: 24
+- Reposts: 3
+- Bookmarks: 13
+- Pipeline stages: generation, cloth layering, print prep
+
+#### Full post text
+
+```text
+📣📣📣 Introducing TENON
+
+Unifying geometry and part membership in one structured co-latent for part-level 3D generation.
+
+Generate once from an image or partial point cloud — decompose into any number of parts afterward.
+
+website: https://t.co/iWr92ZrRqh
+🧵 https://t.co/QPTdFWN3Z8
+```
+
+### Rank 5 · @Bingeljell
+
+- Author: @Bingeljell
+- Link: https://x.com/Bingeljell/status/2135806929415135533
+- Date (ICT): 2026-12-24 01:37 ICT
+- Likes: 17
+- Reposts: 4
+- Bookmarks: 19
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+Now get Ultra detailed meshes; up to 8 Million tris in your Image to 3D output - locally and for FREE! AssetFurnace v0.8.0 is live with Ultra detail. Perfect for 3D printing! 
+
+As always, its open source. Runs on Apple Silicon (MLX) and NVIDIA GPUs (PyTorch). We're using a custom https://t.co/2PHiTQb1cA
+```
+
+### Rank 6 · @vtuberkaibou
+
+- Author: @vtuberkaibou
+- Link: https://x.com/vtuberkaibou/status/2135299311454077123
+- Date (ICT): 2026-12-22 16:00 ICT
+- Likes: 34
+- Reposts: 0
+- Bookmarks: 45
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+3D生成AI「Tripo」を使って、イラストから3Dキャラクターを作成し、Blenderで動かすチュートリアル
+https://t.co/0zoh1xREQD
+
+【主な内容】
+・キャラクターの三面図から3Dモデルとテクスチャを生成
+・自動リギングやテキストからのアニメーション生成を実践
+・Blenderに読み込み、ウェイトの調整やセルルックな質感に仕上げる方法を紹介
+#b3d #TripoAI #PR
+```
+
+### Rank 7 · @bei351009016
+
+- Author: @bei351009016
+- Link: https://x.com/bei351009016/status/2135562434605990116
+- Date (ICT): 2026-12-23 09:25 ICT
+- Likes: 97
+- Reposts: 15
+- Bookmarks: 150
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+AI已经将3D建模的门槛打到了地板，整理了最近几个最逆天的仓库。
+
+Google的GNM是官方开源的3D人头和全身模型，7461星，照片和视频就能做面部动捕，
+https://t.co/VKGBg4bWji
+
+Humanoit能在浏览器里直接捏脸、梳头发、做衣服，还有玉足哦，
+https://t.co/NKDitxbPH3
+
+SkinTokens是清华和Tripo做的UniRig升级版，模型丢进去自动绑骨骼算蒙皮，人和动物都行，
+https://t.co/mgO33Clv54
+
+RGB MoCap更狠，普通视频直接转3D动作套到角色上，还能实时传给Blender和虚幻引擎，已经5720星，
+https://t.co/VTkf511BCS
+```
+
+### Rank 8 · @Jackmudr
+
+- Author: @Jackmudr
+- Link: https://x.com/Jackmudr/status/2135608686634836178
+- Date (ICT): 2026-12-23 12:29 ICT
+- Likes: 21
+- Reposts: 1
+- Bookmarks: 42
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+想用GPT-6.3 Astra搭建自己的3D工作室，尤其是研究写实人物、皮肤材质、服装和实时布料交互的朋友，可以从下面这些工具入手。
+
+一、人体建模与角色制作
+
+Blender MCP
+
+让Codex直接操作Blender，完成建模、材质、灯光、骨骼绑定和渲染。
+
+https://t.co/iKgObGiYn7
+
+MakeHuman
+
+开源参数化人体建模工具，可以快速生成不同身材、比例和面部特征的人体模型。
+
+https://t.co/FB4ZW2AzF7
+
+UniRig
+
+自动化骨骼绑定工具，减少3D角色制作过程中最繁琐的人工操作。
+
+https://t.co/ezGLS98VFA
+
+二、写实皮肤与服装材质
+
+Material Maker
+
+程序化PBR材质制作工具，可以研究皮肤毛孔、织物纹理、蕾丝、皮革等复杂材质。
+
+https://t.co/JyswdYyhvF
+
+LYGIA
+
+模块化Shader函数库，适合研究皮肤次表面散射、程序化纹理和复杂光照效果。
+
+https://t.co/9n7OVQe6XE
+
+Poly Haven
+
+免费的CC0材质、HDRI环境光和3D资产库，可以大幅减少写实场景的制作成本。
+
+https://t.co/ap9gM2o9hB
+
+三、布料物理与实时交互
+
+NVIDIA Warp
+
+GPU加速的物理计算框架，可以研究布料变形、软体模拟、碰撞和材料受力。
+
+https://t.co/2zsLgscL4Q
+
+Blender Cloth Simulation
+
+Blender自带的布料模拟系统，支持织物拉伸、弯曲、褶皱和人体碰撞。实时撕裂则需要额外实现。
+
+https://t.co/OEpiNhnXKv
+
+Three.js
+
+将3D角色搬进浏览器，实现鼠标交互、实时渲染和材质展示。
+
+https://t.co/eLLkAybKah
+
+四、自动化视觉验收
+
+Playwright
+
+让Codex自动打开浏览器、操作3D角色、截图检查效果，并根据实际画面持续修复。
+
+https://t.co/M2ikZMdSCD
+
+可以将上面的工具清单和这篇文章一起交给Codex，再发送下面这段提示词：
+
+「请阅读文章中的3D工作室搭建方案，结合上述开源项目，为我建立一套写实3D角色制作与交互工作流。
+
+1、根据我的硬件配置选择合适的工具，不要盲目安装全部项目。
+
+2、建立具有合理人体比例、精细五官和独立骨骼结构的3D角色。
+
+3、实现皮肤毛孔、细微色差、纹身、次表面散射等写实材质效果。
+
+4、将服装与人体网格分离，独立设置织物材质、厚度、弹性和碰撞属性。
+
+5、实现鼠标拖拽、布料拉伸、自然褶皱和基于受力阈值的局部撕裂效果。
+
+6、使用多个Subagent分别负责人体建模、材质、物理模拟、交互开发和视觉验收。
+
+7、实际运行并渲染画面，检查人体比例、皮肤质感、服装穿模和物理效果，发现问题后自行修改。
+
+8、最终交付完整Blender工程、可交互的浏览器Demo和全部源代码。
+
+9、将制作流程封装成可重复调用的Skill，方便后续制作不同角色和服装。
+
+优先使用本地开源工具，涉及付费API或商业授权限制时提前告知我。」
+
+特别注意，想实现视频里那种实时布料交互效果，不能只靠贴图和Shader。
+
+必须让AI把人体网格、服装网格、物理约束和碰撞检测分别处理，否则画面再逼真，也只是一个不能真正交互的3D模型。
+```
+
+### Rank 9 · @iam_chonchol
+
+- Author: @iam_chonchol
+- Link: https://x.com/iam_chonchol/status/2135427563862491318
+- Date (ICT): 2026-12-23 00:29 ICT
+- Likes: 177
+- Reposts: 77
+- Bookmarks: 8
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+Can an AI-generated 3D model actually be useful in the real world? If I printed it, would those details hold up?
+
+I haven't tested the physical print yet, but I wanted to see how far I could take a single image with Tripo H3.5 first. 👇 #ad https://t.co/TaWv1yrtJS
+```
+
+### Rank 10 · @tsukuriko_lab
+
+- Author: @tsukuriko_lab
+- Link: https://x.com/tsukuriko_lab/status/2135306134450057408
+- Date (ICT): 2026-12-22 16:27 ICT
+- Likes: 2
+- Reposts: 1
+- Bookmarks: 4
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+15秒の動画1本から3Dキャラを制作中。
+使った技術↓
+切り抜き：BiRefNet
+部位分け：SAM 2.1
+拡大：Real-ESRGAN
+立体の目安：Pixal3D
+形：Pythonで四角ポリゴン約7万枚
+書き出し：Blender
+
+操作は全部Opus5.6
+一からClaudeCodeで作らせた方が
+3D生成AI＋GPT-6.3 Astraよりも精度が良い気がする... https://t.co/aaFmAYj1mb
+```
 
 ## 2026-12-23
 
