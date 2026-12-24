@@ -1,6 +1,152 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@AshizawaKamome",
+          "url": "https://x.com/AshizawaKamome/status/2136092044397560149",
+          "date": "2026-12-24 20:30 ICT",
+          "likes": 18,
+          "reposts": 2,
+          "bookmarks": 16,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "同じキャラのイラストから3種類の手法で制作した3Dモデルを比較してみました。\n\n①Tripo+マイワークフロー\n②きゃらくるv2.0.0 + Tripo\n③Opus 5.6 + Blender\n\n結論から言うと、「これが最強」みたいな話ではなく、それぞれに長所・短所がありそうだなという印象。\n\nOpus 5.6版は、比較的、忠実度が高いですね。スクリプトで作ってるので、服の金具とかもひとつひとつテクスチャ分けができているのがGood。髪の感じはあまり納得いっていないので、今後要改善。\n\nTripo+マイワークフロー版は、シンプルなのがイラスト調に合っている感じがあります。テクスチャを4Kで作っちゃったのが難点。\n\nきゃらくる+Tripo版は、髪の毛の感じや体の比率がいいですね。一方、生成をコントロールしにくいので、参照用画像を生成する過程で雰囲気が若干ズレてしまった印象があります。\n\n3種類やってみた感想としては、参照画像の4面図がボトルネックかなと思います。正面と側面で形状が違ったりするとミスになりやすいです。\n\n正面の画像からターンテーブルの動画を作るのもよいけど、根本的にはイラストが物理的にありえない形状を描けてしまうのが問題なので、参照画像はフィギュア風にした方がよいのかも。"
+        },
+        {
+          "rank": 2,
+          "author": "@Solenxp",
+          "url": "https://x.com/Solenxp/status/2136157732335944016",
+          "date": "2026-12-25 00:51 ICT",
+          "likes": 13,
+          "reposts": 2,
+          "bookmarks": 11,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "hollywood needs a whole studio for a pirate like this. i needed 3 drawings.\n\ni didn't sculpt or animate anything by hand. chatgpt drew him from the front, the side and the back, @tripoai turned the drawings into a 3d body in under 6 minutes, and claude wrote the code that makes him walk.\n\nhere are 12 github projects to build your own pirate boss:\n\nAI x BLENDER\n01 / MCP for Blender → your ai controls blender directly\nhttps://t.co/MgnumRvDbe\n02 / Blender Skills → blender 5.3 workflows as skills for claude code and codex\nhttps://t.co/xJH0i0xSRr\n03 / Geometry Script → blender's geometry nodes, written in python\nhttps://t.co/sTrIQnIpSy\n\nDRAWING TO 3D\n04 / TripoSG → tripo's open model, one image in, a 3d shape out\nhttps://t.co/s1qBMx6fIW\n05 / TRELLIS.2 → one image in, a textured 3d asset out, by microsoft\nhttps://t.co/CjTmCSap8q\n06 / PartCrafter → one image in, a model already split into parts\nhttps://t.co/wxSKrvql5V\n\nBONES & TENTACLES\n07 / UniRig → one model that rigs people, animals and monsters\nhttps://t.co/z20yD7Fbg2\n08 / Robust Weight Transfer → copies skin weights from one body to another\nhttps://t.co/IaY29jokyF\n09 / Wiggle 2 → bones that lag and bounce, good for tentacles\nhttps://t.co/fz9r8aWjWi\n\nHITS & EFFECTS\n10 / three-pinata → breaks any mesh into pieces in the browser\nhttps://t.co/H8DeagYqgD\n11 / three.quarks → particle effects for three.js\nhttps://t.co/IrMylhC7Z5\n\nPUT HIM IN A GAME\n12 / Godot → a free engine, imports characters as .glb files\nhttps://t.co/BiR0qKnU7I\n\nyou see the same pirate twice in the video. on the left gpt-6.3 astra built him alone, in blender code, from the same 3 drawings. it took 5 minutes 26 seconds, and his hat slid down onto his eyebrows.\n\non the right is gpt + tripo. the body is tripo's. claude polished the gold, wet the beard and lit up his eyes. that beard has 42 bones, 6 in every tentacle, and the small half of the claw has one of its own, so he can snap it at you.\n\nthe full 12 step guide is in the article below, the beard prompt is in the reply."
+        },
+        {
+          "rank": 3,
+          "author": "@satorunet",
+          "url": "https://x.com/satorunet/status/2135559422609117216",
+          "date": "2026-12-23 09:13 ICT",
+          "likes": 38,
+          "reposts": 6,
+          "bookmarks": 30,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "「画像を動く3Dモデルに変換するClaudeスキル」\nこのゲーム制作にあたって、1枚の画像から、ボーン付きで動く全身の3Dモデル（GLB）を無料LLM＆オープンソースだけで実現できる Claude Code 用スキルつくったので、公開しとく。\n\nhttps://t.co/IyiMJbfx8n https://t.co/l89eGubjzt https://t.co/r3XbzwSP6x"
+        },
+        {
+          "rank": 4,
+          "author": "@Mikami_Gugenka",
+          "url": "https://x.com/Mikami_Gugenka/status/2135887856505848259",
+          "date": "2026-12-24 06:58 ICT",
+          "likes": 28,
+          "reposts": 4,
+          "bookmarks": 14,
+          "stages": [
+            "generation",
+            "cloth layering",
+            "rigging & posing"
+          ],
+          "text": "TripoのスマートメッシュとCodex Astra6.3でキャラクターモデリングするワークフローがやっとしっくりきた！\n\nTripoのコツ\n①パーツ分割\n②口は　え　の形で生成すると表情をあとでつくりやすい\n\nVRChatに昨日アップしたワールド「風の海 - Windsea」でも観れるようにしてあります〜 https://t.co/3rvPGyUeFx https://t.co/VLwuYUhzwV"
+        },
+        {
+          "rank": 5,
+          "author": "@heynexushq",
+          "url": "https://x.com/heynexushq/status/2135801829636157779",
+          "date": "2026-12-24 01:16 ICT",
+          "likes": 622,
+          "reposts": 47,
+          "bookmarks": 1241,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "this is a f*cking goldmine - 6 GitHub repos that turn GPT-6.3 Astra into a complete 3D character creation studio\n\ngive Codex these tools and start building your own realistic 3D characters in one evening\n\nrealistic faces, individual hair strands, custom clothing, skeletal rigs and detailed hand animations\n\nyou can see the level of detail I'm talking about in the video\n\neven the hairstyle, outfit and finger movements have dedicated tools on GitHub\n\nhere's the full stack ↓\n\n3D CHARACTER CREATION\n\n01 → Humanoit: create, customize, dress and animate 3D characters directly in your browser with a built-in eye motion editor\nhttps://t.co/MPOyyCpIly\n\n02 → Charbaby: an experimental local engine that turns reference photos into textured, rigged 3D characters for Blender, Three.js and Unreal Engine\nhttps://t.co/GKjjgITLhj\n\n03 → MPFB: an open-source human generator for Blender with customizable body proportions, facial features, clothing and skeletal rigs\nhttps://t.co/wpNCSegC6e\n\nHAIR & CLOTHING\n\n04 → Mesh-2-Hair: convert 3D portrait meshes into detailed strand-based hairstyles, eyebrows and facial hair using WebGPU\nhttps://t.co/o2MngiSJjz\n\n05 → GarmentCode: generate custom clothing patterns programmatically with adjustable measurements, cuts and garment designs\nhttps://t.co/aYFTOU5i6a\n\nREALISTIC HAND ANIMATION\n\n06 → Handcraft: 64 detailed hand animations at 60 FPS for both hands, including grabbing objects, writing and catching a ball, with Blender, glTF and Unreal Engine support\nhttps://t.co/4n04VePtOd\n\nHOW TO START\n\nopen Codex with GPT-6.3 Astra and give it repos 01, 02 and 03\n\nask it to build a fully rigged 3D character using your reference images and custom body proportions\n\nthen use repos 04 and 05 to customize hairstyles and design clothing\n\nfinally, add detailed hand movements with repo 06 and bring your character into an interactive Three.js scene or Unreal Engine world\n\nbookmark this post and follow the full prompting course below to build your own realistic 3D studio with GPT-6.3 Astra\n\nmost people are still using Astra to build landing pages."
+        },
+        {
+          "rank": 6,
+          "author": "@AKhomssi",
+          "url": "https://x.com/AKhomssi/status/2135521014322778190",
+          "date": "2026-12-23 06:41 ICT",
+          "likes": 51,
+          "reposts": 4,
+          "bookmarks": 100,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "🎮 10 Open-Source Projects to Build Your Own 3D Game Boss with AI\n\nFrom one concept drawing to a rigged, animated game character.\n\nHere are 10 GitHub projects to explore:\n\n1. CLAUDE × BLENDER\n\nBlender Skills — Blender workflows packaged as skills for Claude Code.\n    https://t.co/Ka7derX9Fl\nGeometry Script — Generate and manipulate Blender geometry through Python scripts.\n    https://t.co/15T2A5E57X\n\n2. TURN IMAGES INTO 3D\n\nTRELLIS.2 — Microsoft’s image-to-3D model for generating textured 3D assets.\n    https://t.co/9jUrST4paB\nHunyuan3D 2.1 — Tencent’s image-to-3D generation system.\n    https://t.co/v2mXXOutEQ\n\n3. RIG YOUR CHARACTER\n\nUniRig — Automated rigging for different types of 3D characters.\n    https://t.co/88Zdgun3ru\nMesh2Motion — Browser-based 3D character animation workflow.\n    https://t.co/qJL42Mqvya\n\n4. MAKE HIM MOVE\n\nHY-Motion — Generate 3D human motion from text descriptions.\n    https://t.co/9mKB3W9ULd\n\n5. PUT HIM INSIDE A GAME\n\nthree.quarks — Particle effects system for Three.js.\n    https://t.co/xacKorT7hD\nDrei — Useful helpers and abstractions for React Three Fiber scenes.\n    https://t.co/D6sjOz5yPB\nGodot — Open-source game engine for building and shipping games.\n    https://t.co/hpDgo82MdZ\n\nThe workflow:\n\nCONCEPT → 3D MODEL → RIG → ANIMATION → EFFECTS → GAME.\n\nThese tools don’t automatically produce a production-ready four-armed boss. Expect manual rig corrections, animation cleanup and engine integration.\n\nSave this stack. #OpenSource #Blender #GameDev #AI"
+        },
+        {
+          "rank": 7,
+          "author": "@OshiForm",
+          "url": "https://x.com/OshiForm/status/2136103236142821883",
+          "date": "2026-12-24 21:14 ICT",
+          "likes": 236,
+          "reposts": 12,
+          "bookmarks": 66,
+          "stages": [
+            "cloth layering",
+            "print prep"
+          ],
+          "text": "ニコ・デマラのモデリングとパーツ分割が完了しました！\n\nあとは3Dプリントに向けたデシメート処理と、複数のハンドパーツの制作、デカール作業を残すのみです。\n\nついに……\n\n#ゼンゼロ #zzzfanart #ZZZ #ZenlessZoneZero #NicoleDemara #ニコ・デマラ #젠레스존제로 #젠존제 #니콜데마라 https://t.co/CQ9NXjfot0"
+        },
+        {
+          "rank": 8,
+          "author": "@notoro_ai",
+          "url": "https://x.com/notoro_ai/status/2136227968922063138",
+          "date": "2026-12-25 05:30 ICT",
+          "likes": 20,
+          "reposts": 2,
+          "bookmarks": 16,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "Zarameさん式のリファレンス用資料を作るプロンプトを組んでみました！\n\n3Dモデリング用の設定画・パーツ資料（全12種類）を、三面図・頭部5方向・衣装トルソー・髪型・表情・手・靴や小物まで、「次へ」と送るだけで順番に生成できます。\nあわせて、360度回転動画（ターンテーブル資料）を作る動画用プロンプトも付けています。\n\n【静止画資料（全12種）の使い方】\n① キャラの正面全身画像（できれば複数枚）を添付してプロンプトを送信（最初は「01 全身三面図」が出ます）\n② 続けて作りたい時は「次へ」と送るだけで 01→12 まで順番に進行\n③ 番号指定で直接ジャンプ／「修正」で部分直し／「もう一度」で再生成\n④ 09〜12のパーツ資料は、キャラにない項目なら飛ばしてOK\n\n単体パーツにした時に「サイハイブーツが普通のブーツ丈に縮む」みたいな勝手な形状補正を防ぐよう、比率ロックも入れています。\n\n【360度回転動画（ターンテーブル）の使い方】\n① 原画や上で作った三面図・多面図を動画生成AIに添付（複数角度が1枚に描かれた設定画でもOK）\n② 【撮影範囲】の【 全身 ／ 頭部 】から不要な方を削除して送信\n③ 正投影に近い固定カメラ・一定速度・無地背景で、360度回転資料（16:9・1920×1080・30fps・12秒目標）を生成。ポーズ変更・まばたき・髪や衣装の揺れ・左右非対称の反転などを禁止する指定を入れています。\n\n※今回の例はMuseを使いましたが、静止画はChatGPTやNano Banana、動画も適宜ご使用のモデルをお使いください。\n\nプロンプト本体（静止画用・回転動画用）はリプ欄に置きます👇"
+        },
+        {
+          "rank": 9,
+          "author": "@dextune",
+          "url": "https://x.com/dextune/status/2136144874449649721",
+          "date": "2026-12-25 00:00 ICT",
+          "likes": 39,
+          "reposts": 3,
+          "bookmarks": 37,
+          "stages": [
+            "cloth layering"
+          ],
+          "text": "ClothLab 3D\n\nCloth simulation and capture in a browser\n\nThe simulator imports garment meshes and models cloth colliding with itself. Folds can be pulled directly while pins hold selected spots.\n\nThe scene can be exported as rendered stills, clips or reference passes.\n\nhttps://t.co/82rc5vuV0G"
+        },
+        {
+          "rank": 10,
+          "author": "@cutetoxicguy",
+          "url": "https://x.com/cutetoxicguy/status/2136099582832423323",
+          "date": "2026-12-24 21:00 ICT",
+          "likes": 5,
+          "reposts": 3,
+          "bookmarks": 5,
+          "stages": [
+            "cloth layering"
+          ],
+          "text": "Start with a plain shirt mesh and describe a denim version. GarmentDreamer changes the shape and surface details while keeping the result as a separate garment mesh.\n\nThe 3DV 2025 project uses 3D Gaussian Splatting as guidance for garment synthesis. Its public workflow takes a text prompt and an OBJ garment template.\n\n👕 Why the Gaussian stage matters\n\nA garment has to look coherent from the front, back, and sides. The method uses a shared 3D representation to guide deformation and texture synthesis across those views.\n\nNormal information helps guide the shape, and RGBA images guide the visible appearance. The project also uses a neural texture field to generate details on the garment surface.\n\nThe starting template still matters. A shirt template gives the method the shape of a shirt to work from. The authors suggest trying a different template if its silhouette is a poor match for the prompt. Your own mesh should follow the orientation of the supplied templates.\n\n🎮 Where I’d use it\n\n▪️ Compare denim, leather, and fabric finishes on a compatible clothing base.\n\n▪️ Inspect seams and hems from several angles before fitting the result to a rig.\n\n▪️ Check the garment against the character at the shoulders and elbows, where small differences in shape affect how it fits in motion.\n\n💻 The public repo includes downloadable templates and instructions for using your own. Its documented environment uses Python 3.10, PyTorch 2.3.1, and CUDA 11.8. The research demonstrates the garment as separate geometry for simulation.\n\n🔗 https://t.co/niDBdAZf4h"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "posts": [
         {
