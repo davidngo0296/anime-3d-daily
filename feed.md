@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-26](#2026-12-26)
 - [2026-12-25](#2026-12-25)
 - [2026-12-24](#2026-12-24)
 - [2026-12-23](#2026-12-23)
@@ -19,6 +20,436 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-26
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-26.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-26.md
+- Posts: 10
+
+### Rank 1 · @kiyoshi_shin
+
+- Author: @kiyoshi_shin
+- Link: https://x.com/kiyoshi_shin/status/2135935494836158665
+- Date (ICT): 2026-12-24 10:08 ICT
+- Likes: 116
+- Reposts: 14
+- Bookmarks: 105
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+Opus 5.6に他キャラも3Dモデル化させたのだけど、こりゃ素直にすごい。1体目のノウハウが引き継がれているので、作成にかかったのは、2体キャラ同時作成して1時間半、さらに素体化して、新規ステージ衣装を3着分で2時間。なので、半分以下になっている。元イラストに遜色ない3D化という意味では強烈。 https://t.co/1IZagCAU6O https://t.co/5OB37ddH9j
+```
+
+### Rank 2 · @shiiza2xx
+
+- Author: @shiiza2xx
+- Link: https://x.com/shiiza2xx/status/2135917723947344198
+- Date (ICT): 2026-12-24 08:57 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 1
+- Pipeline stages: generation, cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+What can GPT-6.3 Astra on Medium do in a single day?
+
+One reference image. A 50K-triangle rigged character with VFX and sound. Just 40% of my weekly Codex limit on ChatGPT Plus. @thsottiaux
+
+Here's my full 3D workflow with @tripoai and Blender:
+1. Started with a single reference image. No T-pose, no character sheet, no existing 3D model.
+2. Astra split the reference into 17 separate components and generated four reference views for each.
+3. I generated 17 high-poly meshes in Tripo Studio using the recently released H3.5 model.
+4. Astra assembled the character in Blender. I exported the high-poly meshes and retopologized them using Tripo's P2 model.
+5. I imported the optimized meshes back into Blender with Smart UVs and 4K textures.
+6. Astra refined the textures, reduced the total triangle count from 70K to 50K, and baked normal and AO maps from the original high-poly meshes.
+7. Astra created custom PBR materials. I used Tripo's auto-rigging, and Astra corrected the skin weights.
+8. With just 10% of my five-hour Codex limit left, Astra built this mini-scene, including the shader and black smoke VFX.
+9. Astra even created the audio using OpenAI's new Sound tool.
+Total cost: around 2,000 Tripo credits and 40% of my weekly Codex allowance. You could absolutely do this with fewer Tripo credits, but that's what I spent on this character.
+
+And this wasn't even Astra on Max.
+
+OpenAI and Tripo are making game development a reality for people who don't have traditional 3D art or technical skills but have ideas they want to bring to life.
+
+#Codex #TripoAI #GameDev #IndieDev #Blender
+```
+
+### Rank 3 · @nayuengin
+
+- Author: @nayuengin
+- Link: https://x.com/nayuengin/status/2136112939665162374
+- Date (ICT): 2026-12-24 21:53 ICT
+- Likes: 370
+- Reposts: 21
+- Bookmarks: 515
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+Tripo契約してないけどエージェント力技で3Dモデリングしてる人～！
+
+Tripoなしで10秒の回転動画から12時間で3Dキャラを組むっていうワークフローが最近流行ってるよ！
+
+てかこの発想がやっぱ一番いいねｗ
+
+引用したのは、Opus 5.6がHunyuan3D-2mvとかで形を作って、途中の3Dを画像にしてCodexの画像生成で描き直して貼り戻す流れ。
+髪を世界地図みたいに広げて直すのとか普通に真似したいｗ
+
+ただHunyuan3D-2mvの公式規約はEU・英国・韓国で出力物の配布や表示も禁じてる点が注意。
+
+Hunyuan3D-2mv必須っていうよりは、動画⇒3Dモデルという流れが大事な知見！ https://t.co/yEwllnut29
+```
+
+### Rank 4 · @gokayfem
+
+- Author: @gokayfem
+- Link: https://x.com/gokayfem/status/2136586477966410168
+- Date (ICT): 2026-12-26 05:14 ICT
+- Likes: 191
+- Reposts: 8
+- Bookmarks: 253
+- Pipeline stages: rigging & posing
+
+#### Full post text
+
+```text
+introducing conceptual rigging
+
+classical auto-rigging ignores the environment
+
+LLMs can now understand a scene, so the rig should too: hands grip the ledge, feet stay planted, joints keep their shape
+
+a Blender skill for AI agents
+
+https://t.co/qBCgV7ocir https://t.co/WcJnLGUGvq
+```
+
+### Rank 5 · @samsom32450
+
+- Author: @samsom32450
+- Link: https://x.com/samsom32450/status/2136300123626090947
+- Date (ICT): 2026-12-25 10:16 ICT
+- Likes: 8
+- Reposts: 2
+- Bookmarks: 6
+- Pipeline stages: generation, cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+MEET HUMANOIT
+
+This open-source project brings several professional 3D character creation workflows into one browser-based editor.
+
+WHAT IT CAN DO:
+
+→ Sculpt and customize 3D character bodies.
+→ Adjust facial features, expressions and proportions.
+→ Groom individual hair strands and edit hairstyles.
+→ Change hair colors and create custom hair designs.
+→ Design clothing using editable 2D garment patterns.
+→ Sew clothing panels together and simulate fabric draping.
+→ Adjust garment fit, materials, colors and layers.
+→ Create and customize complete character outfits.
+→ Pose characters and preview built-in animations.
+→ Work with both realistic and anime-style character workflows.
+→ Save editable character projects and continue working later.
+→ Export rigged GLB models, OBJ geometry, animation rigs, measurements and viewport images.
+
+AI ASSISTANT INTEGRATION:
+
+→ Connect a local AI assistant through MCP.
+→ Let an assistant inspect the active character project.
+→ Ask it to adjust character proportions and facial features.
+→ Create or modify hairstyles through structured tools.
+→ Design and adjust garments inside the editor.
+→ Capture previews so the assistant can inspect its changes.
+→ Review edits and use Undo before accepting the result.
+
+WHY THIS WORKFLOW MATTERS:
+
+Character creation normally involves moving between several different applications.
+
+One tool handles the body.
+Another handles hair.
+Another handles clothing patterns.
+Another handles animation.
+
+Humanoit brings these workflows together around one editable character and project.
+
+You can change the character's proportions, adjust the hairstyle, redesign clothing and check how the outfit fits without constantly moving assets between separate applications.
+
+COST AND LOCAL SETUP:
+
+→ Open-source MIT-licensed editor code.
+→ No AI account required for the core editor.
+→ Character files and projects are handled locally.
+→ Initial editor setup downloads up to approximately 186 MB of editor files, plus required tools.
+→ Optional online generation through Google or Tripo uses external services and may incur charges.
+→ AI-assisted workflows require a compatible local MCP client.
+
+COMPATIBILITY:
+
+→ Desktop Chrome and Edge.
+→ Windows 10 or newer, macOS 14 or newer, and supported Linux systems for local companion tools.
+→ Node.js 22.12 or newer for running the editor from source.
+→ Local Humanoit Companion for character files and native tools.
+→ Local MCP-capable AI assistants for agent-controlled editing.
+
+LICENSE:
+
+MIT for Humanoit's original code and specified assets.
+
+IMPORTANT:
+
+Humanoit is a 3D character editor, not a standalone AI text-to-3D generator.
+
+The browser editor still requires its local Companion application. Some third-party character assets and optional tools have separate licensing restrictions, so check the asset terms before commercial use or redistribution.
+
+The AI assistant integration is optional. You can use the editor without connecting an AI agent.
+```
+
+### Rank 6 · @tetumemo
+
+- Author: @tetumemo
+- Link: https://x.com/tetumemo/status/2136397823474373021
+- Date (ICT): 2026-12-25 16:45 ICT
+- Likes: 7
+- Reposts: 1
+- Bookmarks: 11
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+📝一旦完成！Blenderの画面操作を一切せず、1枚のイラストからここまで3Dモデルを作れるようになった
+
+オリキャラ、天王寺玲奈の3D化を、TripoなしでClaude Opus 5.6に任せる実験。最初のモデルは私の採点で20点だったけど、V5まで修正を重ねてようやく納得できる形になりました！
+
+やったこと
+
+・dotsでイラスト2枚と12種類の設定画を作成。描き直し4枚を含め計18枚
+・MiniMax H3で全身と顔の360°回転映像を作り、3D化の見本を用意
+・Claude Opus 5.6がGoogle Colab上でBlenderをコードから操作して造形
+・原画と参照映像、実際の3Dモデルを同じ角度で比較し、顔、髪、耳、装甲、ブーツ、尻尾をV1からV5まで修正
+
+私はBlenderの画面を一度も操作していません
+やったのは完成イメージを伝え、出てきたものを見て「ここが違う」と指摘すること
+
+イラスト1枚をAIに渡して一発で3D化するのではなく、AIが自分で比較して直せる材料を先に揃えるのが今回のポイントです
+
+まずは造形が一旦完成！次は骨格を入れて動かす段階。自分のイラストがゲームやアニメで動き出す未来がますます楽しみになってきたぞ～
+```
+
+### Rank 7 · @cutetoxicguy
+
+- Author: @cutetoxicguy
+- Link: https://x.com/cutetoxicguy/status/2136386489533771778
+- Date (ICT): 2026-12-25 16:00 ICT
+- Likes: 6
+- Reposts: 1
+- Bookmarks: 9
+- Pipeline stages: cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+Bend a character’s elbow and the sleeve should fold with it. TailorNet predicts those changes in 3D using the body pose, body shape, and garment style as inputs.
+
+The CVPR 2020 Oral project learns from cloth simulation. Its goal is to reproduce both the large changes in drape and the smaller wrinkles that make clothing look like it belongs on a moving body.
+
+👕 How it keeps the wrinkles
+
+One network predicts the broad deformation, such as where a shirt hangs or how it shifts around the torso.
+
+Fine folds come from a mixture of predictors specialized for different body shapes and garment styles. The system combines nearby examples selectively, since averaging too many different wrinkle patterns can smooth away the detail.
+
+Garment style here refers to geometry, such as the cut or fit. The body inputs come from SMPL, and the repository lists the garment classes and weights available for inference.
+
+🎮 I’d use it to test how a supported outfit reads on a lineup of characters. Apply the same motion to several body shapes and inspect what happens at the waist and elbows. The repo can run inference across a motion sequence.
+
+💻 The project reports 55,800 dataset frames and a speedup of more than 1,000× over the physics-based simulations it learned from. The code and weights are available. The original optional rendering workflow uses Blender 2.79.
+
+🔗 https://t.co/sEAmew9Xhe
+
+#ClothSimulation #CharacterArt
+```
+
+### Rank 8 · @amantter
+
+- Author: @amantter
+- Link: https://x.com/amantter/status/2136381402753233307
+- Date (ICT): 2026-12-25 15:39 ICT
+- Likes: 11
+- Reposts: 1
+- Bookmarks: 2
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+#ゲーム開発 #ゲーム制作 #indiedev 
+ゲーム用にまた1体3Dモデル作りました♪
+今回はオリジナルのメ〇ガキ風キャラです。
+オリジナルと言ってもGemini君に描いて貰った
+設定画をHunyuan3D君に食わせて出来た
+3万ポリゴンぐらいのモデルをDot君にボーンや
+表情変化や揺れモノを入れて貰って出来た
+お手軽3Dモデルとなります。
+「無料」で「手早く」作るなら
+この辺りで妥協するのが正解かな？
+```
+
+### Rank 9 · @momomarui0505
+
+- Author: @momomarui0505
+- Link: https://x.com/momomarui0505/status/2136601753693180117
+- Date (ICT): 2026-12-26 06:15 ICT
+- Likes: 2
+- Reposts: 0
+- Bookmarks: 1
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+3D生成AIの性能と、3Dプリンタで製品を作るための性能は、必ずしも一致しない。
+
+Hi3DやTripoが公開しているFDM造形に関する情報と、第三者による比較検証を見て、改めてそう感じた。
+
+■ Hi3Dによる公式比較
+
+Hi3Dは、以下4つの軽量モデルで生成した3Dモデルを実際にFDMで造形し、比較している。
+
+・Hi3D v3.0 Flash
+・Meshy 6 Lite
+・Tripo 2.5
+・Rodin Gen-2.5 Extreme-Low
+
+評価結果を見ると、項目ごとに強みが分かれている。
+
+・造形成功率、初層品質：Meshy
+・サポート除去の容易さ：Rodin
+・造形後の形状、ディテール再現性：Hi3D
+
+メーカー自身による検証ではあるものの、すべての項目で自社モデルが優れているわけではないと明記している点が興味深い。
+
+自分もHi3D、Meshy、Rodinで生成したモデルをBambu Lab A1で実際に造形して比較したが、Hi3Dの元画像の再現性や表面の滑らかさ、Meshyの細かな凹凸表現など、公式の検証と共通する傾向が見られた。
+
+さらに、自分の検証ではBambu Studioでの色分けのしやすさでもHi3Dが扱いやすかった。
+
+■ TripoもFDM造形適性に注目
+
+12月12日更新の記事では、TripoもFDM造形に特化したガイドを公開している。
+
+注目したいのは、3Dモデルの造形適性を5段階で分類している点。
+
+・A：構造がしっかりしており、そのまま造形しやすい
+・B：軽微な修正で造形可能
+・C：パーツ分割や追加処理が必要
+・D：細い髪や布などが多く、造形失敗のリスクが高い
+・E：複雑な細い構造が多く、サポート除去も困難
+
+3D生成AIのメーカー自身が、画面上の再現性だけでなく、実際の造形適性も重視しているのは注目すべき動きだと思う。
+
+■ 第三者によるHi3DとTripoの比較
+
+12月24日には、3Dプリントサービス「CueTray」が、Hi3D v3.0 QualityとTripo H3.5に同じ4枚の画像を入力し、API経由で生成したSTLを比較した記事も公開している。
+
+こちらは先ほどの軽量モデルとは異なる、上位モデル同士の比較。
+
+【生成時間】
+Hi3D：204〜226秒
+Tripo：82〜104秒
+
+【API生成費用】
+Hi3D：0.60ドル
+Tripo：0.35ドル
+
+【底面の平坦性】
+Hi3D：1/4
+Tripo：0/4
+
+さらに、いずれも約1mmサイズで出力されたためリサイズが必要で、箱の内部空洞や取り外し可能な蓋は両者とも再現できなかったという。
+
+特に面白かったのが、犬の毛並みに関する検証。
+
+Hi3Dでは細かな毛並みを再現できていたものの、100mmサイズにしたときの溝の深さは0.1mm未満だった。
+
+積層ピッチ0.16mmよりも浅く、造形方向などによっては、せっかくのディテールが実際の造形品に十分反映されない可能性がある。
+
+一方、Tripoでは画像の影を薄い形状として生成してしまい、薄壁警告の原因になったケースも報告されている。
+
+ただし、各画像につき1回ずつの生成結果であり、実際の造形による検証は行われていない点には注意が必要。
+
+■ 3Dプリンタユーザーにとって本当に重要な性能とは？
+
+どれだけ細かなディテールをデータ上で再現できても、使う3Dプリンタで表現できなければ、製品品質の向上にはつながらない。
+
+むしろ、過剰な微細形状が造形失敗や後処理の増加を招くことすらある。
+
+個人的には、3Dプリントによる製品開発を目的とするなら、以下のような基準で3D生成AIを評価したい。
+
+・初回造形成功率：25点
+・造形後の形状再現性：20点
+・後編集、修復時間：15点
+・印刷時間：10点
+・サポート量、除去時間：10点
+・色替え、パージ量：10点
+・生成費用：10点
+
+合計100点。
+
+特に製品として販売することを考えると、AIの生成時間が数分短くなることよりも、造形失敗を1回減らしたり、印刷時間や材料の無駄を削減したりする方が、利益への影響は大きい場合もある。
+
+量産するのであれば、その差は製造個数が増えるほど大きくなる。
+
+3Dモデルの生成は、あくまで製品開発の途中工程にすぎない。
+
+どれだけきれいな3Dモデルを生成できるかではなく、どれだけ高品質な製品を、少ない工数とコストで安定して作れるか。
+
+今後は、そういった視点で3D生成AIを評価していきたい。
+
+【参考記事】
+
+Hi3D公式比較検証
+https://t.co/UH6gRZTWAV
+
+Tripo公式FDM造形ガイド
+https://t.co/lynFkbXjwh
+
+CueTrayによるHi3DとTripoの比較
+https://t.co/gHQyEA1Qfm
+
+自分のA1での比較検証（PR記事）
+https://t.co/bZdw2LUGMS
+```
+
+### Rank 10 · @FamineTheCCGod
+
+- Author: @FamineTheCCGod
+- Link: https://x.com/FamineTheCCGod/status/2136456109158253021
+- Date (ICT): 2026-12-25 20:36 ICT
+- Likes: 1
+- Reposts: 1
+- Bookmarks: 0
+- Pipeline stages: rigging & posing
+
+#### Full post text
+
+```text
+Just trying to give back to open source.
+
+Working on AnimaZero — free, CPU-only face auto-rigging & animation for static/monolithic 3D models (Meshy, Tripo, etc.) with 0 shape keys. No paid rigs or GPU.
+
+Ironing out edge cases before dropping the repo: https://t.co/DNka2bvsAq
+```
 
 ## 2026-12-25
 
