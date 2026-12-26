@@ -43,7 +43,7 @@
             "rigging & posing",
             "cloth layering"
           ],
-          "text": "Claude Opus 5.6を3日間ぶっ通しで動かしたら、オリジナルキャラが3Dモデルに���って可愛く動かせました！✨\n\n動画「とびだす絵本の子」📖\nぺらぺらの絵が、ぷくっと立体になります\n\n3Dは完全に素人なので、作り方はAIにおまかせして、かわいいかどうかだけ見てました笑\nやってよかったこととかを、備忘録として残しておきます📝\n\n① 設定画をぴったりなぞるのをやめました\n② 回ってジャンプは、Opusが決めポーズを作って、間の動きはNVIDIA Kimodoを使用\n③ ポーズは、どっちの足に体重を乗せるかから決めた\n\nくわしくは、見くらべつきで返信に置いておきます\n\nいちご、雪、カフェ、月、どの衣装がすき？🍓\n\n#3Dモデル #AIイラスト"
+          "text": "Claude Opus 5.6を3日間ぶっ通しで動かしたら、オリジナルキャラが3Dモデルになって可愛く動かせました！✨\n\n動画「とびだす絵本の子」📖\nぺらぺらの絵が、ぷくっと立体になります\n\n3Dは完全に素人なので、作り方はAIにおまかせして、かわいいかどうかだけ見てました笑\nやってよかったこととかを、備忘録として残しておきます📝\n\n① 設定画をぴったりなぞるのをやめました\n② 回ってジャンプは、Opusが決めポーズを作って、間の動きはNVIDIA Kimodoを使用\n③ ポーズは、どっちの足に体重を乗せるかから決めた\n\nくわしくは、見くらべつきで返信に置いておきます\n\nいちご、雪、カフェ、月、どの衣装がすき？🍓\n\n#3Dモデル #AIイラスト"
         },
         {
           "rank": 4,
@@ -113,7 +113,7 @@
           "stages": [
             "rigging & posing"
           ],
-          "text": "MMD／VRoidモデルをBlenderで動かすとき、読み込み直後の整理やリグ付けで止まってませんか？\n・軽量化＋ボーン整理＋IK/FK追加\n・ARPリグ付けを関節自動フィット https://t.co/70b04n87lG"
+          "text": "MMD／VRoidモデルをBlenderで動かすとき、読み込み直後の整理やリグ付けで止まってませんか？\n・軽量化＋ボーン整理＋IK/FK追加\n・ARPリグ付けを関節自動フィット\n\nアニメーション制作では、アニメーターキットで作ったモーションを保存・検索して、Rigify・ARP・CloudRig・MMDなど別のリグへ流用できます！\nPickerのプロップ持ち替え／IK・FKスナップ、カーブ整備まで入った、制作作業を効率化するセットです！\n\n3点ともBOOTHで販売中です！\n詳細はリプへ👇\n#Blender #MMD"
         },
         {
           "rank": 9,
@@ -126,7 +126,7 @@
           "stages": [
             "generation"
           ],
-          "text": "THIS IS AN ACTUAL F*CKING CRIME\n\nMicrosoft, Meta and Tencent left a whole 3D studio on GitHub for free and you're still paying for assets\n\n20 repos. Hand them to Opus 5.6 and it runs the studio for you\n\nBLENDER ON AUTOPILOT\n\nMCP for Blender → type a sentence, watch the scene https://t.co/MtGhO4gnwS https://t.co/j1UHwEAoNR"
+          "text": "THIS IS AN ACTUAL F*CKING CRIME\n\nMicrosoft, Meta and Tencent left a whole 3D studio on GitHub for free and you're still paying for assets\n\n20 repos. Hand them to Opus 5.6 and it runs the studio for you\n\nBLENDER ON AUTOPILOT\n\nMCP for Blender → type a sentence, watch the scene build itself\nhttps://t.co/wwhyegShmw\n\nBlender Skills → 28 skills that teach your agent to actually use Blender\nhttps://t.co/M1qUkGWRJ2\n\nBlenderGIS → drop a real city or mountain into your scene\nhttps://t.co/w170wi5xSD\n\nMolecular Nodes → real proteins, animated like a Netflix documentary\nhttps://t.co/gnLT0uGrdP\n\nONE PHOTO IN, 3D MODEL OUT\n\nTRELLIS.2 → Microsoft's own, 4B parameters, textures included\nhttps://t.co/ffHJ7LuGEO\n\nHunyuan3D-2 → Tencent's answer to it\nhttps://t.co/ctCjxRsU4z\n\nTripoSR → the fast one, for when you need a model now\nhttps://t.co/M82fVYvoZ5\n\nSAM 3D → Meta pulls an object out of a messy photo and rebuilds it\nhttps://t.co/1yYEegkEzP\n\nWHOLE WORLDS\n\nInfinigen → endless photoreal nature, no two scenes alike\nhttps://t.co/QvJV2lLnKs\n\nHunyuanWorld → one prompt, a world you can walk into\nhttps://t.co/0OPvSbKhn0\n\nThree.js → put any of it in a browser tab\nhttps://t.co/hRsDDgzBRu\n\nSilverscreen → 50 short films made of pure code. Steal the camera work\nhttps://t.co/ooKBjsUTBQ\n\nSCAN REAL LIFE\n\nGaussian Splatting → your photos become a place you can fly through\nhttps://t.co/C08ufhqqY1\n\nLichtFeld Studio → clean up and edit those scans in one app\nhttps://t.co/IZizvBA0m4\n\nAHA-3D → film your room, get it back as an editable Blender scene\nhttps://t.co/rHTnZXQgTy\n\nSpectral → swap the furniture in a scan and turn day into night\nhttps://t.co/ZFb1rFWhPT\n\nTHE EXPENSIVE-LOOKING STUFF\n\nTaichi → water, smoke and sand physics in plain Python\nhttps://t.co/psbVWIULwO\n\nMaterial Maker → make your own textures, stop buying packs\nhttps://t.co/CO2xdEhOc9\n\nShader Skills → your agent learns to write shaders\nhttps://t.co/shZXGNL6I6\n\nUniRig → gives any 3D character a skeleton so it can move\nhttps://t.co/ETFEHytu3Z\n\nPhoto → model → world → physics → film.\n\nBookmark this before you pay for another asset pack. Send the list to Opus 5.6 and ask which 3 to install first ↓"
         },
         {
           "rank": 10,
@@ -140,7 +140,7 @@
             "generation",
             "rigging & posing"
           ],
-          "text": "这 6 个开源 GitHub 仓库组合起来，真的能把 Grok Bot 或 Claude Code 变成一套完整的 3D 角色动画工作室 🤯\n\n从一张参考图开始，建模、PBR 材质、自动绑骨、攻击动画、魔法粒子特效全链路打通，建议收藏转给做游戏和 3D 的朋友 👇\n\nBlender 控制中枢\n01 → MCP for Blender（原"
+          "text": "这 6 个开源 GitHub 仓库组合起来，真的能把 Grok Bot 或 Claude Code 变成一套完整的 3D 角色动画工作室 🤯\n\n从一张参考图开始，建模、PBR 材质、自动绑骨、攻击动画、魔法粒子特效全链路打通，建议收藏转给做游戏和 3D 的朋友 👇\n\nBlender 控制中枢\n01 → MCP for Blender（原 blender-mcp，现已升级改名，一行 uvx mcp-for-blender setup 让 AI 直接操控 Blender 建模与渲染）\nhttps://t.co/VXatH05cnx\n\n参考图转 3D 角色（二选一或出多版对比）\n02 → Hunyuan3D 2.1（腾讯开源，单图生成带 PBR 金属/粗糙度材质的高精度 3D 模型）\nhttps://t.co/5xUMRyGPIx\n\n03 → TRELLIS.2（微软 4B O-Voxel 图生 3D，衣服、树叶等开放表面和非流形结构处理极稳）\nhttps://t.co/aLLoWxWJva\n\n自动绑骨与文字生动作\n04 → UniRig（SIGGRAPH 2025 统一自动绑骨与蒙皮权重预测，人型、Q 版角色、动物通吃，坐标默认适配 Blender）\nhttps://t.co/g5QB9MgdMY\n\n05 → HY-Motion 1.0（输入动作描述直接生成骨骼 3D 动画，挥法杖砸地这类动作直接出骨骼序列）\nhttps://t.co/AUje0WlCeJ\n\n网页游戏魔法特效\n06 → three.quarks（Three.js 高性能粒子与 VFX 引擎，支持 WebGL 和 WebGPU，法术爆发、火花、刀光拖尾直接用）\nhttps://t.co/zMYKFB7wjB\n\n实操防踩坑提醒 👇\n- 显存别低估：Hunyuan3D 2.1 全流程约需 29GB 显存，HY-Motion 1.0 Lite 版也建议 24GB，本地显卡不够可以直接把推理丢到云端 GPU 或社区免费 Notebook\n- HY-Motion 1.0 官方建议用 60 词以内的英文写肢体动作，效果最稳\n\n把这条连同你的角色原画一起发给 Grok Bot 或 Claude Code，让它按 01→02/03→04→05→06 帮你搭整条管线就行 😋"
         }
       ]
     },
