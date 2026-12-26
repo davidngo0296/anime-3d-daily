@@ -415,6 +415,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2026-12-27"] .day-panel { display: none; }
+    html.js[data-day="2026-12-27"] #day-2026-12-27 { display: block; }
     html.js[data-day="2026-12-26"] .day-panel { display: none; }
     html.js[data-day="2026-12-26"] #day-2026-12-26 { display: block; }
     html.js[data-day="2026-12-25"] .day-panel { display: none; }
@@ -463,7 +465,8 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2026-12-26" selected>2026-12-26 · 10 posts</option>
+              <option value="2026-12-27" selected>2026-12-27 · 10 posts</option>
+              <option value="2026-12-26">2026-12-26 · 10 posts</option>
               <option value="2026-12-25">2026-12-25 · 10 posts</option>
               <option value="2026-12-24">2026-12-24 · 10 posts</option>
               <option value="2026-12-23">2026-12-23 · 10 posts</option>
@@ -477,7 +480,8 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2026-12-26" data-day-link="2026-12-26" aria-current="date">2026-12-26 · 10 posts</a></li>
+            <li><a href="#day-2026-12-27" data-day-link="2026-12-27" aria-current="date">2026-12-27 · 10 posts</a></li>
+            <li><a href="#day-2026-12-26" data-day-link="2026-12-26">2026-12-26 · 10 posts</a></li>
             <li><a href="#day-2026-12-25" data-day-link="2026-12-25">2026-12-25 · 10 posts</a></li>
             <li><a href="#day-2026-12-24" data-day-link="2026-12-24">2026-12-24 · 10 posts</a></li>
             <li><a href="#day-2026-12-23" data-day-link="2026-12-23">2026-12-23 · 10 posts</a></li>
@@ -489,7 +493,7 @@ a:focus-visible, select:focus-visible {
             <li><a href="#day-2026-12-17" data-day-link="2026-12-17">2026-12-17 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">10 days archived.</p>
+        <p class="legend">11 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -502,8 +506,8 @@ a:focus-visible, select:focus-visible {
               <tr><td class="is-out"></td><td class="is-out"></td><td><span class="cal-day">1</span></td><td><span class="cal-day">2</span></td><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td></tr>
               <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
               <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><a class="cal-day has-posts" href="#day-2026-12-17" data-day-link="2026-12-17" aria-label="December 17, 2026, has a top 10 list">17</a></td><td><a class="cal-day has-posts" href="#day-2026-12-18" data-day-link="2026-12-18" aria-label="December 18, 2026, has a top 10 list">18</a></td><td><a class="cal-day has-posts" href="#day-2026-12-19" data-day-link="2026-12-19" aria-label="December 19, 2026, has a top 10 list">19</a></td></tr>
-              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><a class="cal-day has-posts" href="#day-2026-12-26" data-day-link="2026-12-26" aria-current="date" aria-label="December 26, 2026, has a top 10 list">26</a></td></tr>
-              <tr><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><a class="cal-day has-posts" href="#day-2026-12-26" data-day-link="2026-12-26" aria-label="December 26, 2026, has a top 10 list">26</a></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-27" data-day-link="2026-12-27" aria-current="date" aria-label="December 27, 2026, has a top 10 list">27</a></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
             </tbody>
           </table>
         <p class="legend"><span class="swatch" aria-hidden="true"></span> Date with a list</p>
@@ -516,7 +520,440 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2026-12-26" data-date="2026-12-26">
+        <section class="day-panel is-selected" id="day-2026-12-27" data-date="2026-12-27">
+          <header class="day-header">
+            <h2><time datetime="2026-12-27">2026-12-27</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-27.html">Day page</a><a href="days/2026-12-27.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-27-rank-1" data-rank="1" data-author="@memuringo7544" data-likes="680" data-reposts="58" data-bookmarks="1140">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/memuringo7544/status/2136791462620590081">@memuringo7544</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T18:49:00+07:00">2026-12-26 18:49 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/memuringo7544/status/2136791462620590081">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/memuringo7544/status/2136791462620590081">https://x.com/memuringo7544/status/2136791462620590081</a></p>
+          <ul class="metrics">
+            <li><strong>680</strong> likes</li>
+            <li><strong>58</strong> reposts</li>
+            <li><strong>1140</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">Museの受肉用3DアバターをTripo無しでゼロからつくりました
+私、初3D作成でクリエイティブでもないド素人です
+Opusが読めば、同じようにできる（らしい）記事です
+同じくらいのクオリティにはできるかなぁ。動画もあるよ
+めっちゃ細かく書いてるので全部を読むのは物好き用！ https://t.co/BDQLzkce0t</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-2" data-rank="2" data-author="@MintoTsukino" data-likes="310" data-reposts="15" data-bookmarks="603">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/MintoTsukino/status/2136585583892082737">@MintoTsukino</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T05:11:00+07:00">2026-12-26 05:11 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/MintoTsukino/status/2136585583892082737">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/MintoTsukino/status/2136585583892082737">https://x.com/MintoTsukino/status/2136585583892082737</a></p>
+          <ul class="metrics">
+            <li><strong>310</strong> likes</li>
+            <li><strong>15</strong> reposts</li>
+            <li><strong>603</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+          </ul>
+          <div class="post-text">So many of you asked how I made Zero-chan's 3D model, so I wrote up the whole workflow in English. https://t.co/r9X4JlSHr1</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-3" data-rank="3" data-author="@mwenmwen_66" data-likes="432" data-reposts="50" data-bookmarks="340">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/mwenmwen_66/status/2136415952107409802">@mwenmwen_66</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T17:57:00+07:00">2026-12-25 17:57 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/mwenmwen_66/status/2136415952107409802">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/mwenmwen_66/status/2136415952107409802">https://x.com/mwenmwen_66/status/2136415952107409802</a></p>
+          <ul class="metrics">
+            <li><strong>432</strong> likes</li>
+            <li><strong>50</strong> reposts</li>
+            <li><strong>340</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">Claude Opus 5.6を3日間ぶっ通しで動かしたら、オリジナルキャラが3Dモデルになって可愛く動かせました！✨
+
+動画「とびだす絵本の子」📖
+ぺらぺらの絵が、ぷくっと立体になります
+
+3Dは完全に素人なので、作り方はAIにおまかせして、かわいいかどうかだけ見てました笑
+やってよかったこととかを、備忘録として残しておきます📝
+
+① 設定画をぴったりなぞるのをやめました
+② 回ってジャンプは、Opusが決めポーズを作って、間の動きはNVIDIA Kimodoを使用
+③ ポーズは、どっちの足に体重を乗せるかから決めた
+
+くわしくは、見くらべつきで返信に置いておきます
+
+いちご、雪、カフェ、月、どの衣装がすき？🍓
+
+#3Dモデル #AIイラスト</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-4" data-rank="4" data-author="@ClaudeCode_UT" data-likes="179" data-reposts="20" data-bookmarks="233">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/ClaudeCode_UT/status/2136733783462392076">@ClaudeCode_UT</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T15:00:00+07:00">2026-12-26 15:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/ClaudeCode_UT/status/2136733783462392076">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/ClaudeCode_UT/status/2136733783462392076">https://x.com/ClaudeCode_UT/status/2136733783462392076</a></p>
+          <ul class="metrics">
+            <li><strong>179</strong> likes</li>
+            <li><strong>20</strong> reposts</li>
+            <li><strong>233</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">自分のキャラをアニメにする道具はもう全部GitHubに無料で置いてある
+
+高いソフトを買わなくても この6つをつなげば 絵1枚から動画まで行ける
+
+① 絵を部品に分ける → See-through
+1枚のイラストを 髪や目や服の層に切り分けて 隠れてた所も描き足してくれる
+
+② 2Dのまま動かす → Inochi2D
+分けた部品を 人形みたいに曲げて揺らす
+
+③ 立体にする → mcp-for-blender
+Claude Codeに話しかけるだけで Blenderが動く
+
+④ ページに立たせる → three-vrm
+3Dのキャラをブラウザの中で動かす
+
+⑤ 声を付ける → VOICEVOX
+書いた文をキャラの声で読み上げる
+
+⑥ 動画に仕上げる → HyperFrames
+場面と字幕と音を並べて書き出す
+
+入れる作業もClaude Codeに任せていい👇
+『GitHubの〇〇の説明を読んで このパソコンで使えるように入れて 見本を1つ動かして見せて
+入れる前に 使っていい範囲と キャラや声を公開する時の決まりを 3行で教えて』
+
+①は強いグラフィックボードが要るけど 無料登録で使えるお試し版でも1日1〜2枚は分けられる
+声と3Dモデルは公開していい範囲が物ごとに違うから そこだけは自分の目で読む
+
+全部そろえようとすると手が止まる まず①と②だけで1体動かすのが早い
+置き場所はリプに全部貼っておいた</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-5" data-rank="5" data-author="@0xApres" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/0xApres/status/2136789119007117358">@0xApres</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T18:40:00+07:00">2026-12-26 18:40 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/0xApres/status/2136789119007117358">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/0xApres/status/2136789119007117358">https://x.com/0xApres/status/2136789119007117358</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">A Japanese developer released a free Claude Code skill that turns a single image into a 3D character that moves.
+
+In the demo, the inputs are famous paintings. The 3D Mona Lisa gets a skeleton, blinks and waves. Michelangelo's God and Adam, and Botticelli's Venus, are rebuilt in the pose they have in the painting, then their arms, hair and cloth move slowly.
+
+It works in steps. The AI draws front and back views based on the picture, a 3D model turns those into a figure, then bones are added and it's set up to move in the browser.
+
+All of the AI runs on your own computer, using open models like FLUX.2 klein, Pixal3D and SkinTokens.
+
+The post got about 2,700 views on Japanese X. I couldn't find an English post about the skill
+
+Fine print: the first setup downloads about 17GB, it has only been tested on a Mac with an M3 Max and 64GB of memory, and the Mona Lisa's face was finished by hand to match the painting</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-6" data-rank="6" data-author="@tetumemo" data-likes="33" data-reposts="4" data-bookmarks="49">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/tetumemo/status/2136356307607388631">@tetumemo</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T14:00:00+07:00">2026-12-25 14:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/tetumemo/status/2136356307607388631">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/tetumemo/status/2136356307607388631">https://x.com/tetumemo/status/2136356307607388631</a></p>
+          <ul class="metrics">
+            <li><strong>33</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>49</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">📝イラストから3Dモデルを作るとき、AIに渡す資料の作り方でここまで差が出るのがおもしろい
+あと、自宅PCのパワーが無くてもGoogle Colabを使って数十から数百万円級のGPUを借りて作業できるのはメチャ良い
+
+天王寺玲奈をTripoなしで3D化する実験、Claude Opus 5.6とBlenderでV3まで進化しました！（まだ途中・・・）
+
+私が試しているのは、Zarameさんの手順を参考にした次の流れ
+
+1. キャラのイラスト2枚をdotsに作らせる
+2. 三面図、頭の5方向、表情や服、髪、部品など12種の設定画を揃える
+3. MiniMax H3で全身と顔の回転映像を作り、奥行きの見本を渡す
+4. Claude Opus 5.6にGoogle Colab上のBlenderで形を組み立ててもらう
+5. 実際に360°回して見本と比べ、違う部位を一つずつ修正する
+
+今回はV1→V2で顔、耳、装備を改善し、V3では尻尾・装甲・ズボン・髪・ブーツの違いをさらに修正した
+
+特に横から見比べると、正面では分からない足元の位置のずれまで見つかるのがおもしろい
+
+3Dを作ったことがない私でも、形の違いは判断できるし、その指摘を受けてAIがBlenderで直してくれる
+
+いきなり100点を出させるより、比較できる材料を先に揃えることが大切なのかも
+まだ途中経過だけど、早く自分のキャラでゲームを作りたいですねぇ</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-7" data-rank="7" data-author="@RedSnake1914" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/RedSnake1914/status/2136393018332901877">@RedSnake1914</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T16:26:00+07:00">2026-12-25 16:26 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/RedSnake1914/status/2136393018332901877">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/RedSnake1914/status/2136393018332901877">https://x.com/RedSnake1914/status/2136393018332901877</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>print prep</li>
+          </ul>
+          <div class="post-text">【AI × 3D PRINT No.01】
+
+A new hobby project begins!
+Building a large-scale Tanya and Visha figure diorama using AI and 3D printing.
+Part 1: Reference images, multi-view generation and separate 3D models.
+
+https://t.co/Q5QX1Pen0i
+
+#3DPrinting #Tripo #FigureModeling https://t.co/sAJeAk44Pp</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-8" data-rank="8" data-author="@potato_anim" data-likes="28" data-reposts="6" data-bookmarks="17">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/potato_anim/status/2136426240030707923">@potato_anim</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T18:38:00+07:00">2026-12-25 18:38 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/potato_anim/status/2136426240030707923">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/potato_anim/status/2136426240030707923">https://x.com/potato_anim/status/2136426240030707923</a></p>
+          <ul class="metrics">
+            <li><strong>28</strong> likes</li>
+            <li><strong>6</strong> reposts</li>
+            <li><strong>17</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">MMD／VRoidモデルをBlenderで動かすとき、読み込み直後の整理やリグ付けで止まってませんか？
+・軽量化＋ボーン整理＋IK/FK追加
+・ARPリグ付けを関節自動フィット
+
+アニメーション制作では、アニメーターキットで作ったモーションを保存・検索して、Rigify・ARP・CloudRig・MMDなど別のリグへ流用できます！
+Pickerのプロップ持ち替え／IK・FKスナップ、カーブ整備まで入った、制作作業を効率化するセットです！
+
+3点ともBOOTHで販売中です！
+詳細はリプへ👇
+#Blender #MMD</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-9" data-rank="9" data-author="@Gyome1_" data-likes="76" data-reposts="9" data-bookmarks="116">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Gyome1_/status/2136790247472078857">@Gyome1_</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-26T18:44:00+07:00">2026-12-26 18:44 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Gyome1_/status/2136790247472078857">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Gyome1_/status/2136790247472078857">https://x.com/Gyome1_/status/2136790247472078857</a></p>
+          <ul class="metrics">
+            <li><strong>76</strong> likes</li>
+            <li><strong>9</strong> reposts</li>
+            <li><strong>116</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+          </ul>
+          <div class="post-text">THIS IS AN ACTUAL F*CKING CRIME
+
+Microsoft, Meta and Tencent left a whole 3D studio on GitHub for free and you're still paying for assets
+
+20 repos. Hand them to Opus 5.6 and it runs the studio for you
+
+BLENDER ON AUTOPILOT
+
+MCP for Blender → type a sentence, watch the scene build itself
+https://t.co/wwhyegShmw
+
+Blender Skills → 28 skills that teach your agent to actually use Blender
+https://t.co/M1qUkGWRJ2
+
+BlenderGIS → drop a real city or mountain into your scene
+https://t.co/w170wi5xSD
+
+Molecular Nodes → real proteins, animated like a Netflix documentary
+https://t.co/gnLT0uGrdP
+
+ONE PHOTO IN, 3D MODEL OUT
+
+TRELLIS.2 → Microsoft's own, 4B parameters, textures included
+https://t.co/ffHJ7LuGEO
+
+Hunyuan3D-2 → Tencent's answer to it
+https://t.co/ctCjxRsU4z
+
+TripoSR → the fast one, for when you need a model now
+https://t.co/M82fVYvoZ5
+
+SAM 3D → Meta pulls an object out of a messy photo and rebuilds it
+https://t.co/1yYEegkEzP
+
+WHOLE WORLDS
+
+Infinigen → endless photoreal nature, no two scenes alike
+https://t.co/QvJV2lLnKs
+
+HunyuanWorld → one prompt, a world you can walk into
+https://t.co/0OPvSbKhn0
+
+Three.js → put any of it in a browser tab
+https://t.co/hRsDDgzBRu
+
+Silverscreen → 50 short films made of pure code. Steal the camera work
+https://t.co/ooKBjsUTBQ
+
+SCAN REAL LIFE
+
+Gaussian Splatting → your photos become a place you can fly through
+https://t.co/C08ufhqqY1
+
+LichtFeld Studio → clean up and edit those scans in one app
+https://t.co/IZizvBA0m4
+
+AHA-3D → film your room, get it back as an editable Blender scene
+https://t.co/rHTnZXQgTy
+
+Spectral → swap the furniture in a scan and turn day into night
+https://t.co/ZFb1rFWhPT
+
+THE EXPENSIVE-LOOKING STUFF
+
+Taichi → water, smoke and sand physics in plain Python
+https://t.co/psbVWIULwO
+
+Material Maker → make your own textures, stop buying packs
+https://t.co/CO2xdEhOc9
+
+Shader Skills → your agent learns to write shaders
+https://t.co/shZXGNL6I6
+
+UniRig → gives any 3D character a skeleton so it can move
+https://t.co/ETFEHytu3Z
+
+Photo → model → world → physics → film.
+
+Bookmark this before you pay for another asset pack. Send the list to Opus 5.6 and ask which 3 to install first ↓</div>
+        </article>
+        <article class="post" id="post-2026-12-27-rank-10" data-rank="10" data-author="@Dadiefz" data-likes="7" data-reposts="2" data-bookmarks="5">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Dadiefz/status/2136307193695948945">@Dadiefz</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-25T10:45:00+07:00">2026-12-25 10:45 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Dadiefz/status/2136307193695948945">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Dadiefz/status/2136307193695948945">https://x.com/Dadiefz/status/2136307193695948945</a></p>
+          <ul class="metrics">
+            <li><strong>7</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>5</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">这 6 个开源 GitHub 仓库组合起来，真的能把 Grok Bot 或 Claude Code 变成一套完整的 3D 角色动画工作室 🤯
+
+从一张参考图开始，建模、PBR 材质、自动绑骨、攻击动画、魔法粒子特效全链路打通，建议收藏转给做游戏和 3D 的朋友 👇
+
+Blender 控制中枢
+01 → MCP for Blender（原 blender-mcp，现已升级改名，一行 uvx mcp-for-blender setup 让 AI 直接操控 Blender 建模与渲染）
+https://t.co/VXatH05cnx
+
+参考图转 3D 角色（二选一或出多版对比）
+02 → Hunyuan3D 2.1（腾讯开源，单图生成带 PBR 金属/粗糙度材质的高精度 3D 模型）
+https://t.co/5xUMRyGPIx
+
+03 → TRELLIS.2（微软 4B O-Voxel 图生 3D，衣服、树叶等开放表面和非流形结构处理极稳）
+https://t.co/aLLoWxWJva
+
+自动绑骨与文字生动作
+04 → UniRig（SIGGRAPH 2025 统一自动绑骨与蒙皮权重预测，人型、Q 版角色、动物通吃，坐标默认适配 Blender）
+https://t.co/g5QB9MgdMY
+
+05 → HY-Motion 1.0（输入动作描述直接生成骨骼 3D 动画，挥法杖砸地这类动作直接出骨骼序列）
+https://t.co/AUje0WlCeJ
+
+网页游戏魔法特效
+06 → three.quarks（Three.js 高性能粒子与 VFX 引擎，支持 WebGL 和 WebGPU，法术爆发、火花、刀光拖尾直接用）
+https://t.co/zMYKFB7wjB
+
+实操防踩坑提醒 👇
+- 显存别低估：Hunyuan3D 2.1 全流程约需 29GB 显存，HY-Motion 1.0 Lite 版也建议 24GB，本地显卡不够可以直接把推理丢到云端 GPU 或社区免费 Notebook
+- HY-Motion 1.0 官方建议用 60 词以内的英文写肢体动作，效果最稳
+
+把这条连同你的角色原画一起发给 Grok Bot 或 Claude Code，让它按 01→02/03→04→05→06 帮你搭整条管线就行 😋</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-26" data-date="2026-12-26">
           <header class="day-header">
             <h2><time datetime="2026-12-26">2026-12-26</time></h2>
             <p class="day-count">10 posts</p>
