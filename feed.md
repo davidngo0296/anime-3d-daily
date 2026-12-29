@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-30](#2026-12-30)
 - [2026-12-27](#2026-12-27)
 - [2026-12-26](#2026-12-26)
 - [2026-12-25](#2026-12-25)
@@ -21,6 +22,343 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-30
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-30.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-30.md
+- Posts: 10
+
+### Rank 1 · @elessarxi
+
+- Author: @elessarxi
+- Link: https://x.com/elessarxi/status/2137860717801804067
+- Date (ICT): 2026-12-29 17:38 ICT
+- Likes: 57
+- Reposts: 2
+- Bookmarks: 89
+- Pipeline stages: generation, rigging & posing, cloth layering, print prep
+
+#### Full post text
+
+```text
+stop making AI figure slop with Claude Opus 5.6 until you load these 20 repos into Claude Code
+
+this is a whole f*cking anime figure studio for $0... just bring a printer
+
+one drawing goes in, and she comes out printed, painted and standing on your shelf
+
+310K+ GitHub stars for 3D models, sculpting, slicing and printing
+
+no AssetFurnace, no MCP for Blender, no OrcaSlicer = your girl never leaves the screen
+
+20 repos to load first:
+
+> picture to 3D:
+
+1. ComfyUI → draws your character, clean and front-facing (153.7K ★)
+https://t.co/S9PkyNQzTu
+
+2. StdGEN → one anime picture in, hair, clothes and body out (0.4K ★)
+https://t.co/yXpBiNha61
+
+3. AssetFurnace → Claude makes the model and exports it for print (1.6K ★)
+https://t.co/FKTFIcy9le
+
+4. TRELLIS.2 → one picture into a detailed 3D model (14.2K ★)
+https://t.co/8sHBbhlFiD
+
+5. Pixal3D → a 3D model that sticks close to your picture (2.9K ★)
+https://t.co/7CLOaH1ve6
+
+> sculpt & fix:
+
+6. MCP for Blender → Claude sculpts her right inside Blender (42.3K ★)
+https://t.co/BSu7SslIcb
+
+7. Blender → hair, face, base, all the sculpting for free (24.6K ★)
+https://t.co/7LxyiF5quW
+
+8. UniRig → adds a skeleton so you can pose her (3.0K ★)
+https://t.co/oWNBBSCyHC
+
+9. Meshwright → finds every hole, fixes it, cuts her into parts (0.1K ★)
+https://t.co/YjkdCTnzIA
+
+10. MeshLab → cleans up heavy, messy 3D models (6.0K ★)
+https://t.co/0QKPmIa5PN
+
+> slice:
+
+11. OrcaSlicer → gets your model ready for almost any printer (17.1K ★)
+https://t.co/g8vmgmXTAK
+
+12. Bambu Studio → paint the colors on screen, print them for real (5.5K ★)
+https://t.co/4C8ZKutONF
+
+13. PrusaSlicer → tree-like supports that hold up hair and fingers (9.6K ★)
+https://t.co/ePeOgLRstx
+
+14. UVtools → checks and repairs resin print files (1.7K ★)
+https://t.co/j23t5aS8Du
+
+15. Kiln → Claude checks if it'll print, then prints it (0.3K ★)
+https://t.co/0i67CwS0wV
+
+> print:
+
+16. Bambu Printer MCP → Claude runs your Bambu printer (0.6K ★)
+https://t.co/Difb3lOvV6
+
+17. Klipper → faster, cleaner prints on an old printer (12.2K ★)
+https://t.co/UTrEHopb8l
+
+18. OctoPrint → control the printer from your browser (9.3K ★)
+https://t.co/fLW1fiYFKB
+
+19. Obico → AI watches the camera and pauses failed prints (2.0K ★)
+https://t.co/2Q9eVqxfnx
+
+20. Spoolman → tracks how much filament you have left (3.3K ★)
+https://t.co/3kHON15vDz
+
+don't install all 20, your first 3: AssetFurnace, MCP for Blender, OrcaSlicer
+
+paste this post into Claude Code and it'll set up only what you need
+
+then read my full Claude Opus 5.6 setup below ↓
+```
+
+### Rank 2 · @Stefan_3D_AI
+
+- Author: @Stefan_3D_AI
+- Link: https://x.com/Stefan_3D_AI/status/2137559914910466402
+- Date (ICT): 2026-12-28 21:42 ICT
+- Likes: 846
+- Reposts: 55
+- Bookmarks: 911
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+I made a fully animated 3D anime character from  just one ref image 🤯
+Using Charakuru 2.0, Tripo Studio MCP and GPT-6.3 Astra, I turned that image into a fully rigged character, built a custom 3D stage around her, and brought the scene together with anime-style shading, https://t.co/aH2q6T7931
+```
+
+### Rank 3 · @dextune
+
+- Author: @dextune
+- Link: https://x.com/dextune/status/2137926362686259585
+- Date (ICT): 2026-12-29 21:59 ICT
+- Likes: 11
+- Reposts: 2
+- Bookmarks: 19
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+Genga
+
+Rigged game characters from a single image
+
+Genga turns a single character image into a textured 3D model with a skeleton and selected moves.
+
+It generates side and back views that aren't visible in the original and lets you redo just the view or model stage.
+
+The export includes a GLB and a Godot 4 scene with the selected moves, such as idle, walk and attack.
+
+https://t.co/NuqYWDJLKp
+```
+
+### Rank 4 · @bitcoinpendium
+
+- Author: @bitcoinpendium
+- Link: https://x.com/bitcoinpendium/status/2137885172150219048
+- Date (ICT): 2026-12-29 19:15 ICT
+- Likes: 144
+- Reposts: 14
+- Bookmarks: 243
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+Here it is. How i got my @oujanotsue main char, Sera and the others from 2D to 3D, without any other model than Codex (Fío, my dot) and Opus a.k.a "Claudia".
+
+if you want the skill, please give the articles some love! https://t.co/1eyTBlBRfy
+```
+
+### Rank 5 · @0xKense1
+
+- Author: @0xKense1
+- Link: https://x.com/0xKense1/status/2137904785269436886
+- Date (ICT): 2026-12-29 20:33 ICT
+- Likes: 264
+- Reposts: 20
+- Bookmarks: 588
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+opus 5.6 is f*сking insane...
+
+you're spending weeks on one 3d character: modeling it, fixing the mesh, painting textures, rigging and animating, while claude code can run the tools that do most of it.
+
+One plugs claude into blender. One gives your character proper hands. One https://t.co/UzqvNQtMuw https://t.co/PWIwZg7tbh
+```
+
+### Rank 6 · @MENTIONLATUM
+
+- Author: @MENTIONLATUM
+- Link: https://x.com/MENTIONLATUM/status/2137687577004269591
+- Date (ICT): 2026-12-29 06:10 ICT
+- Likes: 12
+- Reposts: 0
+- Bookmarks: 12
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+Claude Opus 5.6に2Dの設定画を渡したら、アニメ調の3Dキャラを、45分ほどでコードだけでモデリングしてくれました。
+Tripo、Opus 5.5と並べた結果がこちらです。
+
+・Tripo: 画像から3D生成。48秒、約2.5万ポリゴン
+・Opus 5.5: コードでモデリング。髪の設定画を足した2回目
+・Opus 5.6: コードでモデリング。約9.8万ポリゴン、1回目でこの仕上がり
+
+Opusのほうは画像からの3D生成を使わず、Claude Codeがメッシュとテクスチャを作るコードを書いています。
+速さはTripo、アニメ塗りの線の細かさは5.6がよかったです。
+
+5.6のモデルはGLBで2.9MB。Quest 2のブラウザでも、three.js + WebXRで動きました。
+```
+
+### Rank 7 · @konamon0123
+
+- Author: @konamon0123
+- Link: https://x.com/konamon0123/status/2137893312086651266
+- Date (ICT): 2026-12-29 19:47 ICT
+- Likes: 10
+- Reposts: 2
+- Bookmarks: 0
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+AI × 3Dプリンターでオリジナルフィギュアが作れる！✨
+
+先日、
+3Dモデル生成ツール「Tripo AI @tripoai」
+のProプランをご提供いただいたので、愛犬のフィギュアを作ってみました🐶♡
+
+率直な感想は……
+
+「びっくりするくらい簡単にできました😂」（笑）
+
+実際の制作過程をご紹介します⬇️
+
+① 作成したいモデルの画像を用意
+今回は愛犬の写真を使用🐶
+リードや首輪をなくして、ちょっとコミカルな雰囲気にしたかったので、ChatGPTで画像を加工してから使用しました。（写真2・3枚目）
+
+② 画像をTripo AIにアップロード
+用意した画像をアップロードするだけ！（写真1枚目）
+
+③ 生成された3Dモデルを確認・調整
+完成したモデルのプリント適性を確認。
+水密性や非多様体エッジなど、3Dプリントに関わる部分も自動で調整してくれます！（写真4・5枚目）
+
+④ スライサーソフトへデータを送信
+Tripo AIから直接スライサーソフトへモデルデータを送信！
+今回はBambu Studioを使用しました。
+
+⑤ プリント開始！
+スライサー側で必要な設定を確認して、いよいよ印刷！
+
+⑥ 完成！！🙌(写真6枚目〜)
+いや、これすごないですか？😳
+ほんとに愛犬がフィギュアになっちゃいました😍
+
+正直、3Dプリンターを始めたばかりで、3Dモデルに関する知識もほとんどない僕。
+
+「こんな初心者が使っても大丈夫なの??💦」
+
+なんて不安もあったんですが、ここまで簡単にオリジナルフィギュアが作れるなんて、すごい時代ですよね😂
+
+オリジナルフィギュアやチャームなど、
+
+「3Dプリンターで何か作ってみたいけど、モデルの設計なんて無理…😭」
+
+という方には、ぜひ試してみてほしいツールです！✨
+
+⚠️ 実際に使ってみて気になった点
+
+1回目のプリントではサポートが生成されておらず、1層目の段階で失敗。
+
+その後、Bambu Studioでサポートを自動生成して再度プリントしたところ、2回目は最後まで問題なく完成しました！
+
+こういった部分はスライサー側での確認も大切ですね🙌
+
+ツリーにリンクを貼っておきますので、気になった方はぜひチェックしてみてください！
+
+#TripoAI #3Dモデル #3Dプリンター #PR
+```
+
+### Rank 8 · @ibrahim_ceutics
+
+- Author: @ibrahim_ceutics
+- Link: https://x.com/ibrahim_ceutics/status/2137413618492686525
+- Date (ICT): 2026-12-28 12:01 ICT
+- Likes: 30
+- Reposts: 1
+- Bookmarks: 54
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+No Blender. No Meshy. No model file in the repo.
+
+@andrew_dizenzo built a fully rigged 3D anime character entirely from code with Claude Opus 5.6 in Clay Engine — 253,000 triangles computed from tables of numbers measured off drawings.
+
+Eyes are drawn by a shader (no texture), https://t.co/3ViMrF8LbX
+```
+
+### Rank 9 · @sam_ess604
+
+- Author: @sam_ess604
+- Link: https://x.com/sam_ess604/status/2137644661535891906
+- Date (ICT): 2026-12-29 03:19 ICT
+- Likes: 7
+- Reposts: 0
+- Bookmarks: 18
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+@scottyfost My workflow is to generate a turnaround sheet of the original character using image-gen in the stylization that I want it to be in, then run it through a 3D generation model like Tripo, I use Pixal3D locally on my rig. Then you can retopologize with quadloom and hit a https://t.co/kVcLIoQoX8
+```
+
+### Rank 10 · @ai_deadgen
+
+- Author: @ai_deadgen
+- Link: https://x.com/ai_deadgen/status/2137887729740398676
+- Date (ICT): 2026-12-29 19:25 ICT
+- Likes: 4
+- Reposts: 0
+- Bookmarks: 3
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+Can you build a rigged 3D game character for $0 with zero art skills? Tested 5 local pipelines on a 4090 (@azakhary's Humanoit, @andrew_dizenzo's anime-pilot, Hunyuan3D, TripoSG). Still not fully happy with low-budget 3D - what works for you? https://t.co/l4mP8UBOQI
+```
 
 ## 2026-12-27
 
