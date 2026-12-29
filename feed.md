@@ -143,7 +143,13 @@ then read my full Claude Opus 5.6 setup below ↓
 
 ```text
 I made a fully animated 3D anime character from  just one ref image 🤯
-Using Charakuru 2.0, Tripo Studio MCP and GPT-6.3 Astra, I turned that image into a fully rigged character, built a custom 3D stage around her, and brought the scene together with anime-style shading, https://t.co/aH2q6T7931
+Using Charakuru 2.0, Tripo Studio MCP and GPT-6.3 Astra, I turned that image into a fully rigged character, built a custom 3D stage around her, and brought the scene together with anime-style shading, lighting, camera work and VFX.
+
+I teamed up with @Dstudio_ai, the creator of Charakuru 2.0, to break down the workflow.
+
+https://t.co/WumuhilhMT
+
+#AI #3D #Anime #Blender
 ```
 
 ### Rank 3 · @dextune
@@ -207,7 +213,64 @@ opus 5.6 is f*сking insane...
 
 you're spending weeks on one 3d character: modeling it, fixing the mesh, painting textures, rigging and animating, while claude code can run the tools that do most of it.
 
-One plugs claude into blender. One gives your character proper hands. One https://t.co/UzqvNQtMuw https://t.co/PWIwZg7tbh
+One plugs claude into blender. One gives your character proper hands. One turns a photo into a material. One makes cloth and hair move. One keeps the lights under control.
+
+Here are 13 GitHub repos to build your own 3D character:
+
+TRIPO x CLAUDE
+
+01 / Tripo Studio MCP → claude makes the first 3d model from your drawing or text, right from the chat
+https://t.co/mzlXg6tuTf…
+
+CLAUDE x BLENDER
+
+02 / Blender MCP → claude builds and changes things in blender while you watch
+https://t.co/z2NhhWGC8q
+
+03 / Blender Skills → teaches claude how to model, texture, rig and export properly
+https://t.co/vRkaLfZCV8
+
+BODY & HANDS
+
+04 / MPFB → a free human generator for blender, a good source of clean hands
+https://t.co/NsEd90H7Fy
+
+05 / PyMeshFix → closes holes in a broken mesh
+https://t.co/iH2gQbbdRf
+
+06 / QRemeshify → rebuilds a messy mesh into clean quads
+https://t.co/YHE6QokFYj
+
+TEXTURES & MATERIALS
+
+07 / Materialize → turns a photo of cloth, stone or metal into a full material
+https://t.co/gyhl4JQHhz…
+
+08 / DeepBump → makes relief from a single picture
+https://t.co/Gw4ZMZaUtk
+
+09 / Ucupaint → paint dirt and wear in layers, right inside blender
+https://t.co/Yg2SMBvwEK
+
+CLOTH & MOTION
+
+10 / Robust Weight Transfer → makes clothes follow the body in one click
+https://t.co/icVGe7qVU8…
+
+11 / Jiggle Physics → cloth, ropes and hair swing on their own when the character moves
+https://t.co/gGB9Hr9Bnm…
+
+LIGHT & VIDEO
+
+12 / Gaffer → all your lights in one panel
+https://t.co/tQqng4EEPd
+
+13 / FFmpeg → turns the rendered frames into a video
+https://t.co/tRc28U5c5S
+
+mine started as a tripo mesh. claude gave it new bandaged hands and 125 bones, and built the staff from code. 64 of those bones only move the torn cloth and the threads on its neck.
+
+the full workflow is in the article below
 ```
 
 ### Rank 6 · @MENTIONLATUM
@@ -325,7 +388,13 @@ No Blender. No Meshy. No model file in the repo.
 
 @andrew_dizenzo built a fully rigged 3D anime character entirely from code with Claude Opus 5.6 in Clay Engine — 253,000 triangles computed from tables of numbers measured off drawings.
 
-Eyes are drawn by a shader (no texture), https://t.co/3ViMrF8LbX
+Eyes are drawn by a shader (no texture), hair and coat swing on springs, and all six paces from stroll to sprint are just number tables. Change the numbers and the coat is recut, the head rescales, the walk changes.
+
+She bakes herself into a 15 MB GLB in under a minute. Repo is MIT — except the reference pictures — and even ships the Claude Code skill behind the method.
+
+This is the shift: 3D assets as editable code, not frozen meshes you regenerate and pray.
+
+https://t.co/i6B0qyyEHy
 ```
 
 ### Rank 9 · @sam_ess604
@@ -341,7 +410,7 @@ Eyes are drawn by a shader (no texture), https://t.co/3ViMrF8LbX
 #### Full post text
 
 ```text
-@scottyfost My workflow is to generate a turnaround sheet of the original character using image-gen in the stylization that I want it to be in, then run it through a 3D generation model like Tripo, I use Pixal3D locally on my rig. Then you can retopologize with quadloom and hit a https://t.co/kVcLIoQoX8
+My workflow is to generate a turnaround sheet of the original character using image-gen in the stylization that I want it to be in, then run it through a 3D generation model like Tripo, I use Pixal3D locally on my rig. Then you can retopologize with quadloom and hit a quad/polycount that makes sense for what you're looking for and finish with some manual cleanup before you create your rig and animate.
 ```
 
 ### Rank 10 · @ai_deadgen
