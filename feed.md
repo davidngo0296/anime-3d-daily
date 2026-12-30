@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2026-12-31](#2026-12-31)
 - [2026-12-30](#2026-12-30)
 - [2026-12-27](#2026-12-27)
 - [2026-12-26](#2026-12-26)
@@ -22,6 +23,349 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2026-12-31
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-31.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2026-12-31.md
+- Posts: 10
+
+### Rank 1 · @Keyio66
+
+- Author: @Keyio66
+- Link: https://x.com/Keyio66/status/2138280119127187608
+- Date (ICT): 2026-12-30 21:24 ICT
+- Likes: 608
+- Reposts: 42
+- Bookmarks: 1281
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+立ち絵1枚から、MuseにBlenderで3Dキャラをモデリングさせるスキルがすごい。
+
+今までAIで3Dモデルを出すと、テカテカのプラスチック質感だったり髪や服が崩れたりして結局Blenderで手直し地獄になりがちだった。
+
+このオープンソーススキル “character-3d” をMuseに入れると、作業フローが一気に変わる👇
+
+1️⃣ 立ち絵から前後左右・上下の多角度リファレンスを整理
+2️⃣ Hunyuan3DやTripoで作ったベースモデルをBlenderに読み込み
+3️⃣ パーツごとにレンダリングして原画と自動比較しながら、髪・衣装・マット質感を反復修正
+4️⃣ パーツ分割・UV展開・リギングまでの手順書も部品別に整理してくれる
+
+“1発生成して終わり” じゃなく、原画と見比べながら自分で直させる設計がめちゃくちゃ実用的。
+
+https://t.co/kVGcM1Q1pE
+
+まずはMuseにこの一言から試してみて👇
+“https://t.co/WL2q3MHqJd のSKILL.mdを読んで、手元のキャラクター立ち絵1枚からBlenderで編集可能なベースモデル作成〜原画比較修正までの実行ステップを組んで”
+```
+
+### Rank 2 · @BarrellTitor44
+
+- Author: @BarrellTitor44
+- Link: https://x.com/BarrellTitor44/status/2138045350988657026
+- Date (ICT): 2026-12-30 05:51 ICT
+- Likes: 25
+- Reposts: 2
+- Bookmarks: 45
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+I hope this helps someone somewhere. Here's a comparison of different 3d model making AI models(+GPT 6.3 Astra in blender)
+
+If anyone knows others, or other methods of constructing 3d models from photos/generated images/etc let me know! I'd love to add more to the comparison
+
+My personal ranking:
+
+S tier - Hunyuan 3D 2.1, Pixal3D 1024 - cleanest mesh and similarity to reference
+A Tier - Anime Pilot, Tripo SG - cleanest meshes. Might be better to add detail than to clean up the 2 
+B Tier - Trellis 2, Pixal3d  - great similarity to reference, terribly dirty meshes
+C Tier - Visual Hull, Blender - "manually" ai-made, not sure if it's fair to put them on the list at all
+D Tier - Spar3D, Stable Fast 3D
+F Tier - Tripo SR, Instant Mesh
+Potato tier - Sculta. Amazing for functional 3d printing models though
+
+ I need to compare efficiency in terms of cost and time, especially for cleaning up the higher tier models
+
+I think this is pretty cool
+```
+
+### Rank 3 · @byteonai
+
+- Author: @byteonai
+- Link: https://x.com/byteonai/status/2137761729341960682
+- Date (ICT): 2026-12-29 11:04 ICT
+- Likes: 78
+- Reposts: 6
+- Bookmarks: 180
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+this is a f*cking goldmine 
+
+these 11 GitHub repos can turn GPT-6.3 Astra into a complete 3D character creation studio
+
+feed these to Codex and start building mechanical characters with realistic materials, weathered surfaces and cinematic lighting.
+
+we're going way beyond Blender MCP and Three.js this time.
+
+01 / PartCrafter
+turn a single image into individually editable 3D parts.
+
+https://t.co/DtAF5nKfV8
+
+02 / Material Maker
+generate realistic rust, scratches, chipped paint and aging metal.
+
+https://t.co/i5EJwZL0PG
+
+03 / Image to Sculpt
+convert reference images into 3D sculpts with iterative refinement.
+
+https://t.co/bQ0LMm4Dn4
+
+04 / Sculta
+a lightweight Rust engine for precise mechanical modeling.
+
+https://t.co/sir876PjfP
+
+05 / Blenderwright
+give your agent hundreds of Blender modeling and rendering tools.
+
+https://t.co/XrQwRoO686
+
+06 / Blender Agent Skills
+8 specialized skills for modeling, lighting and art direction.
+
+https://t.co/fYRxe8K6X4
+
+07 / Gaffer
+control individual lights, reflections and studio lighting setups.
+
+https://t.co/zAvDhl5g5f
+
+08 / img2threejs
+rebuild objects from images as editable, animation-ready 3D models.
+
+https://t.co/kALrpxfUxq
+
+09 / Dream Loop
+let your agent compare renders with references and correct mistakes.
+
+https://t.co/fQawY9x9k2
+
+10 / Bob
+a standalone rendering engine with path tracing, metals and glass.
+
+https://t.co/cR4LAg26mj
+
+11 / Blender Cinematic Loops
+teach Codex cinematic camera movements and seamless animation loops.
+
+https://t.co/PZpsrwXhYA
+
+now look closely at the little yellow robot in the video.
+
+• faded industrial paint
+• chipped armor edges
+• dirt trapped inside mechanical joints
+• worn metal around moving parts
+• tiny imperfections revealed by the lighting
+
+here's the trick I'd steal.
+
+ask Astra to give every imperfection a physical reason to exist.
+
+"where would paint wear off first? where would dust collect? which parts experience friction? which surfaces would fade after years of exposure?"
+
+suddenly your character looks like it's spent 15 years on the job.
+```
+
+### Rank 4 · @DimmensCK
+
+- Author: @DimmensCK
+- Link: https://x.com/DimmensCK/status/2138134232467956180
+- Date (ICT): 2026-12-30 11:45 ICT
+- Likes: 31
+- Reposts: 4
+- Bookmarks: 38
+- Pipeline stages: rigging & posing
+
+#### Full post text
+
+```text
+Make-It-Animatable 在 GitHub 上收获了 551 星标
+
+给现成的 3D 人物模型自动绑骨骼。
+
+除了找出肩膀、手肘和膝盖的位置，AI 还能算出弯胳膊时，手肘附近的皮肤该跟着哪根骨头动、动多少。
+
+https://t.co/7J8677bUCV
+
+适合已经有人形模型、想做动作预览的角色美术和技术美术
+
+它处理的是已有的三维人形角色。输入只有一张图时，要先用别的工具做出三维模型。这里最有用的是把放置骨骼、分配皮肤权重和还原基础姿势几步接了起来。
+
+主分支的演示程序叫 https://t.co/F1L4jcYZ5e。可以从示例模型开始，先检查输入类型。角色没有平举双臂时，套动作前可打开 Reset to Rest。
+
+选择另一个 Animation File 再点 Animate，动作就会换掉。官方录屏还展示了局部权重的颜色分布，便于定位哪些地方会被一根骨头带动。
+
+本地要另备权重和配套骨架文件。主分支和 v2 的输入要求不同，v2 只接收网格。需要检查材质细节时以下载的 FBX 为准，网页预览会做格式转换。
+```
+
+### Rank 5 · @Mohsen20Es
+
+- Author: @Mohsen20Es
+- Link: https://x.com/Mohsen20Es/status/2138017193715704152
+- Date (ICT): 2026-12-30 03:59 ICT
+- Likes: 36
+- Reposts: 1
+- Bookmarks: 2
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+So I decided to bring Gojo to life with @MeshyAI 
+
+From one image to a textured, rigged 3D model (574K → 10K triangles) with 7 animations.
+
+All on the free plan, with 95 of 125 credits still left.
+
+Pretty impressive, @YuanmingH! 🍁 https://t.co/d3XZsUCI0H
+```
+
+### Rank 6 · @NotInYourFeed
+
+- Author: @NotInYourFeed
+- Link: https://x.com/NotInYourFeed/status/2138364505864225228
+- Date (ICT): 2026-12-31 03:00 ICT
+- Likes: 2
+- Reposts: 0
+- Bookmarks: 1
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+Not an AI-generated trailer—this is playable 3D action footage built from a single original anime illustration (Reina Tennoji) by a non-engineer who never touched Blender's GUI.
+
+The breakthrough came from dropping the one-AI-does-everything myth and splitting production across five specialized tools:
+- Concept & turnaround: dots for character sheets, MiniMax H3 for rotating visual reference.
+- Modeling & core combat: Claude Opus 5.6 scripting Blender and gameplay code (normal combos, dodges, skills, TIGERFALL, and an ultimate attack).
+- Enemies: Tripo generating and auto-rigging mech foes wired in by Claude.
+- Audio: ACE Music for BGM plus Irodori for voice lines and SFX.
+- Trailer assembly: seven real gameplay captures edited into a 34-second PV.
+
+Can multi-AI pipelines replace manual combat and level tuning? Look closely at frames 5–6: chunky smoke puffs, frantic camera whips, and light hit impact show exactly where automation stops. Specialized AIs shatter the barrier between a character sketch and a running 3D combat prototype, yet readable enemy telegraphs, hit-stop weight, camera collision discipline, and arena dodge spacing still require hands-on human playtesting. Use specialized agents to clear the 0-to-1 asset wall fast, then spend human iteration hours strictly on combat feel and level flow.
+
+ https://t.co/mAlKPyhmta
+```
+
+### Rank 7 · @nelvOfficial
+
+- Author: @nelvOfficial
+- Link: https://x.com/nelvOfficial/status/2138288944102187409
+- Date (ICT): 2026-12-30 21:59 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: rigging & posing, print prep
+
+#### Full post text
+
+```text
+don't use tripo for 3d modelling if you plan to animate it. it becomes muuuch harder to rig later. 
+
+download a rigged model from sketchfab, hand it over some repo, and ask it to rebuild the reference. 
+
+tripo makes 3d model looks good, but mostly for the figurine market. If you try to add animations and need proper bones, it will move liek a spagetthi with sticky skin
+```
+
+### Rank 8 · @OzanTRAI
+
+- Author: @OzanTRAI
+- Link: https://x.com/OzanTRAI/status/2138296922767061091
+- Date (ICT): 2026-12-30 22:31 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+Kandinsky Lab released Kandinsky 3D: one image in, a textured 3D model out. Code and weights are open.
+
+• Preferred over TRELLIS.2 and Hunyuan3D 2.1 in the team's own tests
+• Runs on Windows and in ComfyUI
+• 16 GB GPUs may work, but not every time
+
+Link in the replies 👇 https://t.co/IJc1scGEMT
+```
+
+### Rank 9 · @ComfyChristi
+
+- Author: @ComfyChristi
+- Link: https://x.com/ComfyChristi/status/2138192125497909751
+- Date (ICT): 2026-12-30 15:35 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+Been working on a 100% original - and 99% AI-generated - female character body model. Will be used in my mostly vibe-coded game. It's come out really nicely.
+
+- Separate finger and toe nail models. Color and shape can be changed in-game.
+- Yes, you can make the boobs smaller. No, not bigger. They're big enough.
+- Has internal modeling. For internal affairs. Wink.
+- Plenty of hair nodes for all sorts of hairstyles, even hair that reaches the floor.
+- Inner mouth, tongue, teeth, gums and throat modeling.
+- Designed for Unreal Engine.
+
+Orchestrators used:
+- Gemini Orchestrator
+- My own custom-made local Qwen Studio app and harness
+- ComfyUI
+
+Models used:
+- Gemini Neon (does SFW work)
+- Grok (2D concept art and reference data)
+- Qwen4-35B-A3B (local)
+- Qwen3.5-397B-A17B (local)
+- TRELLIS.2 1536³ (local)
+- Hunyuan3D-2.1 (local)
+- Hunyuan3D-Paint-v2 (local)
+```
+
+### Rank 10 · @heyfredds
+
+- Author: @heyfredds
+- Link: https://x.com/heyfredds/status/2137957695516729447
+- Date (ICT): 2026-12-30 00:03 ICT
+- Likes: 119
+- Reposts: 8
+- Bookmarks: 12
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+he’s old, he’s a frog and now he has his own game
+
+it started as one image. Seed3D 3.0 on Dreamina turned it into a full 3D model, straw hat, rope belt and both swords crossed on his back
+
+Claude Code built the game around that model. you hop across lily pads, slice angry https://t.co/2Y0vOMPHpo
+```
 
 ## 2026-12-30
 
