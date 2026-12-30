@@ -364,7 +364,13 @@ he’s old, he’s a frog and now he has his own game
 
 it started as one image. Seed3D 3.0 on Dreamina turned it into a full 3D model, straw hat, rope belt and both swords crossed on his back
 
-Claude Code built the game around that model. you hop across lily pads, slice angry https://t.co/2Y0vOMPHpo
+Claude Code built the game around that model. you hop across lily pads, slice angry lanterns and try to keep your three hearts. Seedance 2.6 made the opening cutscene
+
+the boss is a giant lantern with horns and it does not like him
+
+#Dreamina #Seed3D3 #DreaminaSeed3D3 #Seedance26 #DreaminaPartner #3DModeling
+
+https://t.co/tipdrRPiiz
 ```
 
 ## 2026-12-30
