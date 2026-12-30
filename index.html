@@ -415,6 +415,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2026-12-31"] .day-panel { display: none; }
+    html.js[data-day="2026-12-31"] #day-2026-12-31 { display: block; }
     html.js[data-day="2026-12-30"] .day-panel { display: none; }
     html.js[data-day="2026-12-30"] #day-2026-12-30 { display: block; }
     html.js[data-day="2026-12-27"] .day-panel { display: none; }
@@ -467,7 +469,8 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2026-12-30" selected>2026-12-30 · 10 posts</option>
+              <option value="2026-12-31" selected>2026-12-31 · 10 posts</option>
+              <option value="2026-12-30">2026-12-30 · 10 posts</option>
               <option value="2026-12-27">2026-12-27 · 10 posts</option>
               <option value="2026-12-26">2026-12-26 · 10 posts</option>
               <option value="2026-12-25">2026-12-25 · 10 posts</option>
@@ -483,7 +486,8 @@ a:focus-visible, select:focus-visible {
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2026-12-30" data-day-link="2026-12-30" aria-current="date">2026-12-30 · 10 posts</a></li>
+            <li><a href="#day-2026-12-31" data-day-link="2026-12-31" aria-current="date">2026-12-31 · 10 posts</a></li>
+            <li><a href="#day-2026-12-30" data-day-link="2026-12-30">2026-12-30 · 10 posts</a></li>
             <li><a href="#day-2026-12-27" data-day-link="2026-12-27">2026-12-27 · 10 posts</a></li>
             <li><a href="#day-2026-12-26" data-day-link="2026-12-26">2026-12-26 · 10 posts</a></li>
             <li><a href="#day-2026-12-25" data-day-link="2026-12-25">2026-12-25 · 10 posts</a></li>
@@ -497,7 +501,7 @@ a:focus-visible, select:focus-visible {
             <li><a href="#day-2026-12-17" data-day-link="2026-12-17">2026-12-17 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">12 days archived.</p>
+        <p class="legend">13 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -511,7 +515,7 @@ a:focus-visible, select:focus-visible {
               <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
               <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><a class="cal-day has-posts" href="#day-2026-12-17" data-day-link="2026-12-17" aria-label="December 17, 2026, has a top 10 list">17</a></td><td><a class="cal-day has-posts" href="#day-2026-12-18" data-day-link="2026-12-18" aria-label="December 18, 2026, has a top 10 list">18</a></td><td><a class="cal-day has-posts" href="#day-2026-12-19" data-day-link="2026-12-19" aria-label="December 19, 2026, has a top 10 list">19</a></td></tr>
               <tr><td><a class="cal-day has-posts" href="#day-2026-12-20" data-day-link="2026-12-20" aria-label="December 20, 2026, has a top 10 list">20</a></td><td><a class="cal-day has-posts" href="#day-2026-12-21" data-day-link="2026-12-21" aria-label="December 21, 2026, has a top 10 list">21</a></td><td><a class="cal-day has-posts" href="#day-2026-12-22" data-day-link="2026-12-22" aria-label="December 22, 2026, has a top 10 list">22</a></td><td><a class="cal-day has-posts" href="#day-2026-12-23" data-day-link="2026-12-23" aria-label="December 23, 2026, has a top 10 list">23</a></td><td><a class="cal-day has-posts" href="#day-2026-12-24" data-day-link="2026-12-24" aria-label="December 24, 2026, has a top 10 list">24</a></td><td><a class="cal-day has-posts" href="#day-2026-12-25" data-day-link="2026-12-25" aria-label="December 25, 2026, has a top 10 list">25</a></td><td><a class="cal-day has-posts" href="#day-2026-12-26" data-day-link="2026-12-26" aria-label="December 26, 2026, has a top 10 list">26</a></td></tr>
-              <tr><td><a class="cal-day has-posts" href="#day-2026-12-27" data-day-link="2026-12-27" aria-label="December 27, 2026, has a top 10 list">27</a></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><a class="cal-day has-posts" href="#day-2026-12-30" data-day-link="2026-12-30" aria-current="date" aria-label="December 30, 2026, has a top 10 list">30</a></td><td><span class="cal-day">31</span></td><td class="is-out"></td><td class="is-out"></td></tr>
+              <tr><td><a class="cal-day has-posts" href="#day-2026-12-27" data-day-link="2026-12-27" aria-label="December 27, 2026, has a top 10 list">27</a></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><a class="cal-day has-posts" href="#day-2026-12-30" data-day-link="2026-12-30" aria-label="December 30, 2026, has a top 10 list">30</a></td><td><a class="cal-day has-posts" href="#day-2026-12-31" data-day-link="2026-12-31" aria-current="date" aria-label="December 31, 2026, has a top 10 list">31</a></td><td class="is-out"></td><td class="is-out"></td></tr>
             </tbody>
           </table>
         <p class="legend"><span class="swatch" aria-hidden="true"></span> Date with a list</p>
@@ -524,7 +528,417 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2026-12-30" data-date="2026-12-30">
+        <section class="day-panel is-selected" id="day-2026-12-31" data-date="2026-12-31">
+          <header class="day-header">
+            <h2><time datetime="2026-12-31">2026-12-31</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-31.html">Day page</a><a href="days/2026-12-31.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-31-rank-1" data-rank="1" data-author="@Keyio66" data-likes="608" data-reposts="42" data-bookmarks="1281">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Keyio66/status/2138280119127187608">@Keyio66</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T21:24:00+07:00">2026-12-30 21:24 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Keyio66/status/2138280119127187608">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Keyio66/status/2138280119127187608">https://x.com/Keyio66/status/2138280119127187608</a></p>
+          <ul class="metrics">
+            <li><strong>608</strong> likes</li>
+            <li><strong>42</strong> reposts</li>
+            <li><strong>1281</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">立ち絵1枚から、MuseにBlenderで3Dキャラをモデリングさせるスキルがすごい。
+
+今までAIで3Dモデルを出すと、テカテカのプラスチック質感だったり髪や服が崩れたりして結局Blenderで手直し地獄になりがちだった。
+
+このオープンソーススキル “character-3d” をMuseに入れると、作業フローが一気に変わる👇
+
+1️⃣ 立ち絵から前後左右・上下の多角度リファレンスを整理
+2️⃣ Hunyuan3DやTripoで作ったベースモデルをBlenderに読み込み
+3️⃣ パーツごとにレンダリングして原画と自動比較しながら、髪・衣装・マット質感を反復修正
+4️⃣ パーツ分割・UV展開・リギングまでの手順書も部品別に整理してくれる
+
+“1発生成して終わり” じゃなく、原画と見比べながら自分で直させる設計がめちゃくちゃ実用的。
+
+https://t.co/kVGcM1Q1pE
+
+まずはMuseにこの一言から試してみて👇
+“https://t.co/WL2q3MHqJd のSKILL.mdを読んで、手元のキャラクター立ち絵1枚からBlenderで編集可能なベースモデル作成〜原画比較修正までの実行ステップを組んで”</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-2" data-rank="2" data-author="@BarrellTitor44" data-likes="25" data-reposts="2" data-bookmarks="45">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/BarrellTitor44/status/2138045350988657026">@BarrellTitor44</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T05:51:00+07:00">2026-12-30 05:51 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/BarrellTitor44/status/2138045350988657026">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/BarrellTitor44/status/2138045350988657026">https://x.com/BarrellTitor44/status/2138045350988657026</a></p>
+          <ul class="metrics">
+            <li><strong>25</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>45</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>print prep</li>
+          </ul>
+          <div class="post-text">I hope this helps someone somewhere. Here's a comparison of different 3d model making AI models(+GPT 6.3 Astra in blender)
+
+If anyone knows others, or other methods of constructing 3d models from photos/generated images/etc let me know! I'd love to add more to the comparison
+
+My personal ranking:
+
+S tier - Hunyuan 3D 2.1, Pixal3D 1024 - cleanest mesh and similarity to reference
+A Tier - Anime Pilot, Tripo SG - cleanest meshes. Might be better to add detail than to clean up the 2 
+B Tier - Trellis 2, Pixal3d  - great similarity to reference, terribly dirty meshes
+C Tier - Visual Hull, Blender - "manually" ai-made, not sure if it's fair to put them on the list at all
+D Tier - Spar3D, Stable Fast 3D
+F Tier - Tripo SR, Instant Mesh
+Potato tier - Sculta. Amazing for functional 3d printing models though
+
+ I need to compare efficiency in terms of cost and time, especially for cleaning up the higher tier models
+
+I think this is pretty cool</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-3" data-rank="3" data-author="@byteonai" data-likes="78" data-reposts="6" data-bookmarks="180">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/byteonai/status/2137761729341960682">@byteonai</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T11:04:00+07:00">2026-12-29 11:04 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/byteonai/status/2137761729341960682">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/byteonai/status/2137761729341960682">https://x.com/byteonai/status/2137761729341960682</a></p>
+          <ul class="metrics">
+            <li><strong>78</strong> likes</li>
+            <li><strong>6</strong> reposts</li>
+            <li><strong>180</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">this is a f*cking goldmine 
+
+these 11 GitHub repos can turn GPT-6.3 Astra into a complete 3D character creation studio
+
+feed these to Codex and start building mechanical characters with realistic materials, weathered surfaces and cinematic lighting.
+
+we're going way beyond Blender MCP and Three.js this time.
+
+01 / PartCrafter
+turn a single image into individually editable 3D parts.
+
+https://t.co/DtAF5nKfV8
+
+02 / Material Maker
+generate realistic rust, scratches, chipped paint and aging metal.
+
+https://t.co/i5EJwZL0PG
+
+03 / Image to Sculpt
+convert reference images into 3D sculpts with iterative refinement.
+
+https://t.co/bQ0LMm4Dn4
+
+04 / Sculta
+a lightweight Rust engine for precise mechanical modeling.
+
+https://t.co/sir876PjfP
+
+05 / Blenderwright
+give your agent hundreds of Blender modeling and rendering tools.
+
+https://t.co/XrQwRoO686
+
+06 / Blender Agent Skills
+8 specialized skills for modeling, lighting and art direction.
+
+https://t.co/fYRxe8K6X4
+
+07 / Gaffer
+control individual lights, reflections and studio lighting setups.
+
+https://t.co/zAvDhl5g5f
+
+08 / img2threejs
+rebuild objects from images as editable, animation-ready 3D models.
+
+https://t.co/kALrpxfUxq
+
+09 / Dream Loop
+let your agent compare renders with references and correct mistakes.
+
+https://t.co/fQawY9x9k2
+
+10 / Bob
+a standalone rendering engine with path tracing, metals and glass.
+
+https://t.co/cR4LAg26mj
+
+11 / Blender Cinematic Loops
+teach Codex cinematic camera movements and seamless animation loops.
+
+https://t.co/PZpsrwXhYA
+
+now look closely at the little yellow robot in the video.
+
+• faded industrial paint
+• chipped armor edges
+• dirt trapped inside mechanical joints
+• worn metal around moving parts
+• tiny imperfections revealed by the lighting
+
+here's the trick I'd steal.
+
+ask Astra to give every imperfection a physical reason to exist.
+
+"where would paint wear off first? where would dust collect? which parts experience friction? which surfaces would fade after years of exposure?"
+
+suddenly your character looks like it's spent 15 years on the job.</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-4" data-rank="4" data-author="@DimmensCK" data-likes="31" data-reposts="4" data-bookmarks="38">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/DimmensCK/status/2138134232467956180">@DimmensCK</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T11:45:00+07:00">2026-12-30 11:45 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/DimmensCK/status/2138134232467956180">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/DimmensCK/status/2138134232467956180">https://x.com/DimmensCK/status/2138134232467956180</a></p>
+          <ul class="metrics">
+            <li><strong>31</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>38</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">Make-It-Animatable 在 GitHub 上收获了 551 星标
+
+给现成的 3D 人物模型自动绑骨骼。
+
+除了找出肩膀、手肘和膝盖的位置，AI 还能算出弯胳膊时，手肘附近的皮肤该跟着哪根骨头动、动多少。
+
+https://t.co/7J8677bUCV
+
+适合已经有人形模型、想做动作预览的角色美术和技术美术
+
+它处理的是已有的三维人形角色。输入只有一张图时，要先用别的工具做出三维模型。这里最有用的是把放置骨骼、分配皮肤权重和还原基础姿势几步接了起来。
+
+主分支的演示程序叫 https://t.co/F1L4jcYZ5e。可以从示例模型开始，先检查输入类型。角色没有平举双臂时，套动作前可打开 Reset to Rest。
+
+选择另一个 Animation File 再点 Animate，动作就会换掉。官方录屏还展示了局部权重的颜色分布，便于定位哪些地方会被一根骨头带动。
+
+本地要另备权重和配套骨架文件。主分支和 v2 的输入要求不同，v2 只接收网格。需要检查材质细节时以下载的 FBX 为准，网页预览会做格式转换。</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-5" data-rank="5" data-author="@Mohsen20Es" data-likes="36" data-reposts="1" data-bookmarks="2">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Mohsen20Es/status/2138017193715704152">@Mohsen20Es</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T03:59:00+07:00">2026-12-30 03:59 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Mohsen20Es/status/2138017193715704152">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Mohsen20Es/status/2138017193715704152">https://x.com/Mohsen20Es/status/2138017193715704152</a></p>
+          <ul class="metrics">
+            <li><strong>36</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>2</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">So I decided to bring Gojo to life with @MeshyAI 
+
+From one image to a textured, rigged 3D model (574K → 10K triangles) with 7 animations.
+
+All on the free plan, with 95 of 125 credits still left.
+
+Pretty impressive, @YuanmingH! 🍁 https://t.co/d3XZsUCI0H</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-6" data-rank="6" data-author="@NotInYourFeed" data-likes="2" data-reposts="0" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/NotInYourFeed/status/2138364505864225228">@NotInYourFeed</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T03:00:00+07:00">2026-12-31 03:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/NotInYourFeed/status/2138364505864225228">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/NotInYourFeed/status/2138364505864225228">https://x.com/NotInYourFeed/status/2138364505864225228</a></p>
+          <ul class="metrics">
+            <li><strong>2</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>rigging &amp; posing</li>
+          </ul>
+          <div class="post-text">Not an AI-generated trailer—this is playable 3D action footage built from a single original anime illustration (Reina Tennoji) by a non-engineer who never touched Blender's GUI.
+
+The breakthrough came from dropping the one-AI-does-everything myth and splitting production across five specialized tools:
+- Concept &amp; turnaround: dots for character sheets, MiniMax H3 for rotating visual reference.
+- Modeling &amp; core combat: Claude Opus 5.6 scripting Blender and gameplay code (normal combos, dodges, skills, TIGERFALL, and an ultimate attack).
+- Enemies: Tripo generating and auto-rigging mech foes wired in by Claude.
+- Audio: ACE Music for BGM plus Irodori for voice lines and SFX.
+- Trailer assembly: seven real gameplay captures edited into a 34-second PV.
+
+Can multi-AI pipelines replace manual combat and level tuning? Look closely at frames 5–6: chunky smoke puffs, frantic camera whips, and light hit impact show exactly where automation stops. Specialized AIs shatter the barrier between a character sketch and a running 3D combat prototype, yet readable enemy telegraphs, hit-stop weight, camera collision discipline, and arena dodge spacing still require hands-on human playtesting. Use specialized agents to clear the 0-to-1 asset wall fast, then spend human iteration hours strictly on combat feel and level flow.
+
+ https://t.co/mAlKPyhmta</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-7" data-rank="7" data-author="@nelvOfficial" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/nelvOfficial/status/2138288944102187409">@nelvOfficial</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T21:59:00+07:00">2026-12-30 21:59 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/nelvOfficial/status/2138288944102187409">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/nelvOfficial/status/2138288944102187409">https://x.com/nelvOfficial/status/2138288944102187409</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>rigging &amp; posing</li>
+            <li>print prep</li>
+          </ul>
+          <div class="post-text">don't use tripo for 3d modelling if you plan to animate it. it becomes muuuch harder to rig later. 
+
+download a rigged model from sketchfab, hand it over some repo, and ask it to rebuild the reference. 
+
+tripo makes 3d model looks good, but mostly for the figurine market. If you try to add animations and need proper bones, it will move liek a spagetthi with sticky skin</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-8" data-rank="8" data-author="@OzanTRAI" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/OzanTRAI/status/2138296922767061091">@OzanTRAI</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T22:31:00+07:00">2026-12-30 22:31 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/OzanTRAI/status/2138296922767061091">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/OzanTRAI/status/2138296922767061091">https://x.com/OzanTRAI/status/2138296922767061091</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+          </ul>
+          <div class="post-text">Kandinsky Lab released Kandinsky 3D: one image in, a textured 3D model out. Code and weights are open.
+
+• Preferred over TRELLIS.2 and Hunyuan3D 2.1 in the team's own tests
+• Runs on Windows and in ComfyUI
+• 16 GB GPUs may work, but not every time
+
+Link in the replies 👇 https://t.co/IJc1scGEMT</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-9" data-rank="9" data-author="@ComfyChristi" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/ComfyChristi/status/2138192125497909751">@ComfyChristi</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T15:35:00+07:00">2026-12-30 15:35 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/ComfyChristi/status/2138192125497909751">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/ComfyChristi/status/2138192125497909751">https://x.com/ComfyChristi/status/2138192125497909751</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+            <li>cloth layering</li>
+          </ul>
+          <div class="post-text">Been working on a 100% original - and 99% AI-generated - female character body model. Will be used in my mostly vibe-coded game. It's come out really nicely.
+
+- Separate finger and toe nail models. Color and shape can be changed in-game.
+- Yes, you can make the boobs smaller. No, not bigger. They're big enough.
+- Has internal modeling. For internal affairs. Wink.
+- Plenty of hair nodes for all sorts of hairstyles, even hair that reaches the floor.
+- Inner mouth, tongue, teeth, gums and throat modeling.
+- Designed for Unreal Engine.
+
+Orchestrators used:
+- Gemini Orchestrator
+- My own custom-made local Qwen Studio app and harness
+- ComfyUI
+
+Models used:
+- Gemini Neon (does SFW work)
+- Grok (2D concept art and reference data)
+- Qwen4-35B-A3B (local)
+- Qwen3.5-397B-A17B (local)
+- TRELLIS.2 1536³ (local)
+- Hunyuan3D-2.1 (local)
+- Hunyuan3D-Paint-v2 (local)</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-10" data-rank="10" data-author="@heyfredds" data-likes="119" data-reposts="8" data-bookmarks="12">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/heyfredds/status/2137957695516729447">@heyfredds</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T00:03:00+07:00">2026-12-30 00:03 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/heyfredds/status/2137957695516729447">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/heyfredds/status/2137957695516729447">https://x.com/heyfredds/status/2137957695516729447</a></p>
+          <ul class="metrics">
+            <li><strong>119</strong> likes</li>
+            <li><strong>8</strong> reposts</li>
+            <li><strong>12</strong> bookmarks</li>
+          </ul>
+          <p class="stage-label">Pipeline stages</p>
+          <ul class="stages">
+            <li>generation</li>
+          </ul>
+          <div class="post-text">he’s old, he’s a frog and now he has his own game
+
+it started as one image. Seed3D 3.0 on Dreamina turned it into a full 3D model, straw hat, rope belt and both swords crossed on his back
+
+Claude Code built the game around that model. you hop across lily pads, slice angry lanterns and try to keep your three hearts. Seedance 2.6 made the opening cutscene
+
+the boss is a giant lantern with horns and it does not like him
+
+#Dreamina #Seed3D3 #DreaminaSeed3D3 #Seedance26 #DreaminaPartner #3DModeling
+
+https://t.co/tipdrRPiiz</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2026-12-30" data-date="2026-12-30">
           <header class="day-header">
             <h2><time datetime="2026-12-30">2026-12-30</time></h2>
             <p class="day-count">10 posts</p>
