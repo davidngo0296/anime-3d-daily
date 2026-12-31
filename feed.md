@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2027-01-01](#2027-01-01)
 - [2026-12-31](#2026-12-31)
 - [2026-12-30](#2026-12-30)
 - [2026-12-27](#2026-12-27)
@@ -23,6 +24,403 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2027-01-01
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2027-01-01.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2027-01-01.md
+- Posts: 10
+
+### Rank 1 · @jgrebski
+
+- Author: @jgrebski
+- Link: https://x.com/jgrebski/status/2138277875547586804
+- Date (ICT): 2026-12-30 21:15 ICT
+- Likes: 3
+- Reposts: 0
+- Bookmarks: 2
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+Now that the whole grandparent situation is going back home after the holidays and I get access to my main machine back I'm going to finish v1 of  Charbaby. 
+
+It'll come in 2 releases 
+1. Fully OpenSource Image > 3d character modeller. 
+It'll do aliens, creatures, etc...  - probably week 1 of Jan, with big updates from whats in the open source repo today.
+
+2. Charbaby  Image-to-3D Characters With Alive, Zero-Clipping Hair & Clothing
+
+Single image in → standard .glb / .vrm rigged characters, with zero clipping.  Backed by https://t.co/tGgahLyg7K physical-simulation substrate, which needs a L40S / 4090 at minimum. So there will be some form of pass through cost here. 
+
+Alive out-of-the-box .glb: Hair strands, ponytails, capes, coats, and garments move cleanly around shoulders and limbs through turns, walks, and sprints with zero body clipping. 
+
+Exported as standard .glb ready to drag straight into Blender, Unreal, Unity, Godot, or the web with zero plugins.
+
+Game-ready secondary-physics rigs (.glb / .vrm): Clean hair and garment bone chains, skin weights, and body-matched collision geometry ready to react live to any animation in your engine.
+
+Hosted Secondary-Motion Bake API: Upload an animated character .glb and get back clean, collision-free baked hair and clothing motion in standard .glb / Alembic / USD  without touching complex local physics setups.
+
+I'll be dropping downloadable showcase .glb characters as soon as I have some time with my main machine and get the API endpoints ready so you can spin them in Blender or your engine and inspect the hair and cloth movement yourself - and will continue to drop characters into the https://t.co/SQ1Eubc1kn meshes section. 
+
+Finally, I just want to add that if this tech were only applicable to gaming, i would have likely open sourced it, but I did build a highly performant cellular AI with a multitude of robotics related applications with the same tech that have much deeper commercial applications so I have to keep them private. 
+
+Anyways, trying to keep the community building with as free a tools that I can provide - because we need way cooler games :)
+```
+
+### Rank 2 · @samsom32450
+
+- Author: @samsom32450
+- Link: https://x.com/samsom32450/status/2138574701509185699
+- Date (ICT): 2026-12-31 16:55 ICT
+- Likes: 20
+- Reposts: 5
+- Bookmarks: 7
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+MEET CHARAKURU 2.0.
+
+An AI-assisted 3D character creation workflow built for anime creators, VTubers and indie developers.
+
+WHAT IT CAN DO:
+
+→ Turn a full-body character illustration into a 3D avatar.
+→ Generate front, side and back character references.
+→ Build the 3D head and body.
+→ Set up meshes, UVs and textures.
+→ Create bones, weights and character rigging.
+→ Add facial expressions and eye movement.
+→ Configure secondary motion for hair and clothing.
+→ Export the finished avatar in VRM 1.0 format.
+
+THE INTERESTING PART:
+
+You don't just get an AI-generated video.
+
+You get an editable 3D character that can be used in compatible avatar viewers, streaming workflows and creative projects.
+
+Developers can use Codex or Claude Code to guide the workflow.
+
+REQUIREMENTS:
+
+→ Windows or macOS
+→ Codex or Claude Code
+→ Tripo Studio account and generation credits
+→ A full-body character illustration you have permission to use
+
+The project is free to download, but 3D generation through Tripo may require credits.
+
+This could save anime creators a huge amount of manual character-production work.
+```
+
+### Rank 3 · @iskunzhenbai
+
+- Author: @iskunzhenbai
+- Link: https://x.com/iskunzhenbai/status/2138216704677392702
+- Date (ICT): 2026-12-30 17:12 ICT
+- Likes: 31
+- Reposts: 2
+- Bookmarks: 42
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+Muse跑出来的角色底模，为什么十有八九都像反光油腻的廉价塑料手办🎓
+
+很多人以为是模型精度不够，硬着头皮重新抽卡几十遍，其实问题根本不在重新生成，而在底模后面的修结构、调哑光材质、上风格化着色器、绑骨这四步没接上😱
+
+今天把实测过的一整套免费开源4件套整理出来，合计超过4.7万Star，按顺序串起来就能把AI糙底模修出接近原画的手办质感✨
+
+合集在这👇🏻：
+
+✅character-3d：对照原画自动修结构，专治五官偏移、头发糊成一坨、裙摆穿模，Blender里每修一轮渲染对比找差距
+https://t.co/vPLMGB50d5
+
+✅mcp-for-blender：4.25万星，让AI直接进Blender调光改材质，大白话降反光改节点布柔光
+https://t.co/Ao18thi9AH
+
+✅lilToon：1.66k星，干掉塑料感的灵魂着色器，分层阴影描边边缘光，哑光肌肤质感拉开
+https://t.co/9Lhhbkgzt7
+
+✅UniRig：3.06k星，SIGGRAPH顶会全自动绑骨，自动生成骨架蒙皮权重，修完直接摆Pose
+https://t.co/vZiZtEeYik
+
+懒人按需搭配，不用一口气全装💥
+
+脸崩结构不对先装1加2，太油亮没质感上2加3，摆Pose做动画补上4
+
+▪️万能提示词：
+
+「帮我按顺序检查本机Blender与Python环境，先配置CheshireMew/character-3d和ahujasid/mcp-for-blender，完成后给我一套把AI生成角色底模从油亮高光改成哑光手办质感的材质与打光测试流程，每步安装前先经我确认」
+
+AI糙底模修出手办质感，关键在后面四步🔥
+```
+
+### Rank 4 · @cla_kuro37459
+
+- Author: @cla_kuro37459
+- Link: https://x.com/cla_kuro37459/status/2138552003668107323
+- Date (ICT): 2026-12-31 15:25 ICT
+- Likes: 1039
+- Reposts: 78
+- Bookmarks: 2278
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+AIVTuber「宙依ラビ」の3DモデルをAIと一緒に制作しました！試行錯誤の中で、特に効果を感じた9つの手法をまとめています。AIで3Dモデリングに挑戦している方の参考になれば幸いです🐰 https://t.co/5ku1jt4u1o
+```
+
+### Rank 5 · @scottyfost
+
+- Author: @scottyfost
+- Link: https://x.com/scottyfost/status/2138325515505197445
+- Date (ICT): 2026-12-31 00:25 ICT
+- Likes: 15
+- Reposts: 0
+- Bookmarks: 12
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+Front silhouette match went from 71% to 92% on my first game character. Here's the workflow that got it there:
+
+1. Front, side and back views of the concept art
+2. Head made separately from close-up views, body on its own
+3. Both run through Tripo3D and Meshy at high poly
+4. An AI agent did the retopo and rigging in Blender through MCP
+5. Both versions into Unity for a real side by side
+
+Making the head separately helped the most. When I made the whole body at once, the face came out too realistic.
+
+Now I'm working on getting his animations to look right. What would you work on after that?
+```
+
+### Rank 6 · @beautysheep1
+
+- Author: @beautysheep1
+- Link: https://x.com/beautysheep1/status/2138139014838567245
+- Date (ICT): 2026-12-30 12:04 ICT
+- Likes: 323
+- Reposts: 18
+- Bookmarks: 615
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+Holy crap, now having Muse build 3D models itself actually costs not a cent 🤯
+
+Modeling, rendering, 3D-printing parts, image-to-3D — Muse and Claude / Cursor / Codex all directly usable; I scraped all free MCP-connectable tools, copy as needed 👇
+
+1️⃣ mcp-for-blender
+Hottest in the Blender circle (formerly blender-mcp); agent directly writes Python controlling Blender, also screenshots to look back and nitpick itself, also calls Poly Haven free materials
+https://t.co/g2rzc4WQpk
+
+2️⃣ MifBlender
+759 type-validated Blender tools, not letting AI blindly write scripts; one-click undo, also scores and compares render images with reference images
+https://t.co/wKwVJRmo5G
+
+3️⃣ sandraschi/blender-mcp
+Specifically runs display-less cloud servers, background headless modeling, batch exports glb / stl
+https://t.co/Wa19MRm9Sg
+
+4️⃣ Blender Lab MCP Server
+Blender official lab produced, usable 5.1+, reads scenes and documentation, route more conservative and safer
+https://t.co/SctUOUnfqD
+
+5️⃣ agentcad
+CAD made specifically for coding agents, results all structured JSON; shells, brackets, gears directly export STEP / STL
+https://t.co/Vkq8rie0yv
+
+6️⃣ build123d-mcp
+Builds parts step by step, no fear AI writes into a crash in one breath; also measures volume, checks hole positions, sees printability
+https://t.co/JAXc1svHIj
+
+7️⃣ openscad-mcp
+Writes .scad code modeling, carrying section views, part interference detection, overhang wall-thickness checks; 3D-printing party rejoices
+https://t.co/uAaoNAkI0N
+
+8️⃣ mcp-cadquery
+HTTP and Stdio dual mode, with web preview, suitable for remotely called agent frameworks
+https://t.co/ERdrWqdEjH
+
+9️⃣ hf-assets-mcp
+Playable without GPU, freeloads Hugging Face free GPU running TRELLIS and Hunyuan3D; throw an image and directly spit textured glb
+https://t.co/zJL2ZV0dlO
+
+🔟 TRELLIS.2 / Hunyuan3D-2 official Space
+Don't want MCP installation? Use gradio_client a few lines of code direct connection; feeding front-complete full-body photos works best
+https://t.co/Y2FHp02dr2
+https://t.co/qPJtt4fzrX
+
+1️⃣1️⃣ Meshy Hosted MCP
+Official remote MCP; free account OAuth login connects; text-to-3D, bone binding, animation all covered, spending free credits
+https://t.co/KlE5ZCTjli
+
+1️⃣2️⃣ Tripo Studio MCP
+Likewise install-free, key-free, new accounts get credits; text generation, image generation, part splitting, low-poly conversion one dragon, plus companion Skill
+https://t.co/cuzUO47tmM
+
+Before, making a 3D model required chewing Blender for half a year; now one sentence thrown to the agent and it builds, renders, and nitpicks itself.
+
+Throw the whole piece to Muse, let it pick one and install for you; tonight watch it sculpt models itself 👇
+```
+
+### Rank 7 · @AKhomssi
+
+- Author: @AKhomssi
+- Link: https://x.com/AKhomssi/status/2138230114659778810
+- Date (ICT): 2026-12-30 18:06 ICT
+- Likes: 137
+- Reposts: 14
+- Bookmarks: 303
+- Pipeline stages: print prep, cloth layering, rigging & posing
+
+#### Full post text
+
+```text
+Building a 3D character with AI doesn’t have to mean doing everything by hand.
+
+These 7 open-source tools can help Claude Code handle mesh repair, retopology, materials, painting and animation in Blender:
+
+MESH & RETOPOLOGY
+
+PyMeshFix — repair broken meshes and close holes.
+    https://t.co/6f7lRnahQ0
+QRemeshify — rebuild geometry into cleaner quad topology.
+    https://t.co/yOpwg1kUfA
+
+TEXTURES & MATERIALS
+
+Materialize — generate PBR material maps from images.
+    https://t.co/MatUGyNky4
+DeepBump — generate bump and normal maps from images.
+    https://t.co/lvuWVrWCht
+Ucupaint — paint and manage layered materials inside Blender.
+    https://t.co/HKUoOZ56lx
+
+MOTION & LIGHTING
+
+Blender Jiggle Physics — add secondary motion to flexible parts like hair, cloth and accessories.
+    https://t.co/hu7ctcwDDX
+Gaffer — manage Blender lights through a dedicated lighting interface.
+    https://t.co/EKMNM2EuEd
+
+Connect the tools to a Blender workflow and give Claude clear modeling, rigging and animation instructions.
+
+One character. Multiple specialized tools. A much more powerful creative pipeline.
+
+#Blender #3D #OpenSource #ClaudeCode #AI
+```
+
+### Rank 8 · @heynexushq
+
+- Author: @heynexushq
+- Link: https://x.com/heynexushq/status/2138700742168813706
+- Date (ICT): 2027-01-01 01:16 ICT
+- Likes: 16
+- Reposts: 0
+- Bookmarks: 19
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+this is f*cking unreal - 9 GitHub repos that turn GPT-6.3 Astra into a complete 3D character animation studio
+
+watch her shoulders, wrists and fingers as she dances.
+
+then wait until the skeleton becomes visible.
+
+every little movement becomes much easier to understand when you can actually see what's happening underneath.
+
+I went down a rabbit hole looking for specialized GitHub repos that handle everything from character generation to individual finger movements and hair physics.
+
+here are 9 worth giving to Codex ↓
+
+01 / Kandinsky3D → turn a single reference image into a detailed 3D mesh with PBR textures and export it as a GLB file
+
+https://t.co/RE4CTuB9Kx
+
+02 / UniRig → automatically generate skeletal structures and skinning weights for 3D characters, preparing them for animation
+
+https://t.co/COg63ebXlz
+
+03 / GVHMR → reconstruct full-body 3D human movement from a single video while accounting for camera motion
+
+https://t.co/QvxtoEiMKO
+
+04 / SmoothNet → reduce frame-to-frame jitter and refine noisy human motion capture data for smoother, more consistent movements
+
+https://t.co/q6zNwYtaRB
+
+05 / Rokoko Studio Live → transfer motion capture animations between different character skeletons directly inside Blender
+
+https://t.co/rsVrG3QLn7
+
+06 / GBH Tool → create procedural hairstyles with individual hair strands, customizable curves and game-ready hair cards
+
+https://t.co/D6YDMagQiV
+
+07 / Wiggle Bones → add real-time spring physics to hair, clothing and accessories so they naturally follow the character's movements
+
+https://t.co/O7R7O6wWLc
+
+08 / MediaPipe → track 21 landmarks on each hand from video footage to capture individual finger positions and complex gestures
+
+https://t.co/oakuuNJRov
+
+09 / Handcraft → 64 detailed hand animations at 60 FPS for both hands, including grabbing objects, drawing and catching a ball, with Blender, glTF and Unreal Engine support
+
+https://t.co/4n04VePtOd
+
+and these 9 repos are just the beginning.
+
+I found an entire collection of 228 GitHub repos, skills and prompts for building 3D models, characters, games and even CAD projects with AI
+
+bookmark this article before your next project ↓
+```
+
+### Rank 9 · @kumaki_Kalimotx
+
+- Author: @kumaki_Kalimotx
+- Link: https://x.com/kumaki_Kalimotx/status/2138193235386478788
+- Date (ICT): 2026-12-30 15:39 ICT
+- Likes: 44
+- Reposts: 8
+- Bookmarks: 5
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+もしかして描いたイラストって生成AIで3Dモデルにして
+3Dプリンターで出力できるんですか？？ https://t.co/htcpS5GRR1
+```
+
+### Rank 10 · @koguGameDev
+
+- Author: @koguGameDev
+- Link: https://x.com/koguGameDev/status/2138425249985417545
+- Date (ICT): 2026-12-31 07:01 ICT
+- Likes: 10
+- Reposts: 0
+- Bookmarks: 2
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+お、新しいオープンな3D生成。ライセンスはコードもウェイトもApache 2.0。ローカルで動く物の中ではTRELLIS.2超えが欲しいとこなんで期待、試してみよう。 https://t.co/5tnqniGi0z
+```
 
 ## 2026-12-31
 
