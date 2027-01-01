@@ -1,6 +1,149 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@ziw216",
+          "url": "https://x.com/ziw216/status/2138523386154299657",
+          "date": "2026-12-31 13:31 ICT",
+          "likes": 362,
+          "reposts": 17,
+          "bookmarks": 402,
+          "stages": [
+            "generation",
+            "rigging & posing",
+            "cloth layering"
+          ],
+          "text": "same Mio, 3 pipelines 👀 finally refined Mio into exactly what I wanted！\n\nleft: Astra only. 130k tris, 0 bones\nright: Tripo only. 178k tris, 31 bones\nmiddle: I split her into separate parts in Tripo, generated each piece on its own, then had Astra reshape everything until it looked right. 103k tris, 251 bones, fully rigged and walking 🥰"
+        },
+        {
+          "rank": 2,
+          "author": "@deweytn",
+          "url": "https://x.com/deweytn/status/2138715124424704306",
+          "date": "2027-01-01 02:13 ICT",
+          "likes": 248,
+          "reposts": 15,
+          "bookmarks": 205,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "microsoft just teased trellis.3 and it looks like a proper upgrade for anyone building 3d pipelines\n\ninstead of relying on a vae latent space, trellis.3 is a unified vae-free 3d flow-matching model that works directly on explicit geometry. the big unlock is part decomposition built for ai agents: you can take a whole scene (like their goblin shop example) and break it into clean, separate props like teapots, lanterns, helmets, chests, and signs, then compose reusable 3d operations at inference time\n\nonly problem right now: you can’t actually try it yet. the demo button on the site is greyed out and pretrained weights are still waiting on release approval. keeping a close eye on this one\n\nproject page in the reply below"
+        },
+        {
+          "rank": 3,
+          "author": "@JagTheHero",
+          "url": "https://x.com/JagTheHero/status/2138749079085515253",
+          "date": "2027-01-01 04:28 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "stages": [
+            "generation",
+            "cloth layering"
+          ],
+          "text": "I wish I could do better than Tripo.\n\nI can give you tips for Tripo though:\n\nBuild things with high detail in parts. Instead of making a character with hair and clothes, make the character's body, make the character's head, make the character's hair\n\nFor less complex 3d objects you make, I like to just my AI agent texture them itself, it usually does a better job than Tripo which bakes the images you put in over the model, and has a lot you have to clean up\n\nTheir auto-rigging is pretty good most of the time, though, I do like that feature for getting them into blender"
+        },
+        {
+          "rank": 4,
+          "author": "@HgiSELYIMsBS0Mj",
+          "url": "https://x.com/HgiSELYIMsBS0Mj/status/2138566237315833946",
+          "date": "2026-12-31 16:21 ICT",
+          "likes": 1,
+          "reposts": 0,
+          "bookmarks": 1,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "Pixal3Dのキャラクター高モデルを9,994面の動く身体にする https://t.co/AVuGgmxwIK"
+        },
+        {
+          "rank": 5,
+          "author": "@MisoEditor",
+          "url": "https://x.com/MisoEditor/status/2139023265209483701",
+          "date": "2027-01-01 22:37 ICT",
+          "likes": 3,
+          "reposts": 0,
+          "bookmarks": 1,
+          "stages": [
+            "generation",
+            "rigging & posing"
+          ],
+          "text": "From one character image to animated sprite sheets, all in one app.\n\nMass-produce characters with MCP: agents like Claude Code can run Miso Editor for you.\n\nImage → 3D with Tripo → auto-rig → motion → 1 to 64 directions\n\nNew to this? A guide in the app takes you through the first steps.\n\n• VRM import and export\n• Export to Unity, Godot, Unreal Engine and three.js (beta)\n• 41 effects included\n\nSponsored by Tripo\n\n#Unity #Godot"
+        },
+        {
+          "rank": 6,
+          "author": "@dmrrx7777",
+          "url": "https://x.com/dmrrx7777/status/2138613651514786073",
+          "date": "2026-12-31 19:30 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "把 AI 生成的羊年图做成能打印的立体模型：TripoSR 图生 3D，导出约 100mm 的封闭网格 STL，再上 Voron 2.4 打。提醒一句，STL 没有颜色，图片里的红金配色打印出来是单色的，想要效果得靠多色打印或后期上色。先打 60mm 小样验证，再打大件。 https://t.co/vtBeKpLdIy"
+        },
+        {
+          "rank": 7,
+          "author": "@Bingeljell",
+          "url": "https://x.com/Bingeljell/status/2139006343872950559",
+          "date": "2027-01-01 21:30 ICT",
+          "likes": 47,
+          "reposts": 5,
+          "bookmarks": 34,
+          "stages": [
+            "generation"
+          ],
+          "text": "What a lovely new year gift - good guys @Microsoft are working on the release of Trellis3 - Image to 3D - with some new features https://t.co/EzlB1jboyh:\n\nThe headline for me: real 3D inpainting and out-painting - change a feature or add new features in 3D without regenerating the entire mesh. All this is going to be open sourced! Whaaaa?! \n\nYou can literally mask a region of a 3D mesh and swap a window for a door on a house, replace a character’s head, or fix fused fingers - without touching the rest of the geometry.\n\nWhat I’m looking forward to once the weights drop: \n\n• 3D inpainting & outpainting (extend a building into a street) \n\n• Up to 8 mixed reference images + text in one go \n\n• Targeted detail boosts up to 4096³ \n\n• Full scenes & part splitting, built for AI agents\n\nCan’t wait to plug this straight into our Shape > Paint > Retopo > Rig pipeline at AssetFurnace the day checkpoints land. So stay tuned... \n\nThanks to @Stefan_3D_AI for spotting it so early. A must follow for anything in 3D!"
+        },
+        {
+          "rank": 8,
+          "author": "@boooogifq",
+          "url": "https://x.com/boooogifq/status/2138982904697139520",
+          "date": "2027-01-01 19:57 ICT",
+          "likes": 62,
+          "reposts": 6,
+          "bookmarks": 92,
+          "stages": [
+            "generation"
+          ],
+          "text": "🚨 做 3D 建模的兄弟有福了！华为联合上海交大、华中科技大学开源了单图变 3D，连图上的字和花纹都能保住，材质贴图不用自己做😭\n\n这个项目叫 SUPRA-Tex，1,132 星，MIT 开源，已经被 ICLR 2027 接收\n\n• 一张图片直接生成带贴图的 3D 模型，导出 GLB\n• 自动生成 PBR 材质，基础色、金属度、粗糙度全齐，换个光照照样能打\n• 图上的文字、花纹、材质边界专门保真，不会一转背面就糊成一团\n• 已有模型也能单独喂进去补全套 PBR 贴图\n• A100 上 512 分辨率只要 7 到 8 秒\n• 12 月 26 日刚放出 Colab，没显卡也能跑，免费 T4 能给已有模型上贴图\n\n最离谱的是它自带 Agent 技能，仓库丢给 Muse，一句话就能开干👇\n\n「打开 https://t.co/fS94x2uYmK ，先读 skills/supra-tex/SKILL.md 并严格按它执行。我会给你一张单物体图片，你负责把这张图变成带 PBR 贴图的 GLB：先检查我的环境，有 Linux 加 NVIDIA 显卡就本地装运行时和权重，DINOv3 需要申请权限就先停下来告诉我去哪申请，不要跳过；没有本地显卡就走仓库的 Colab 方案，告诉我选哪档 GPU、点哪里运行。生成后把正面和背面预览图都给我看，检查文字、花纹有没有糊，背面有没有乱补，确认没问题再把 GLB 文件交给我」\n\n做游戏道具、电商产品图、3D 打印的，一张图进去一个能用的模型出来，这下真不用为单个模型外包了🤯"
+        },
+        {
+          "rank": 9,
+          "author": "@Linwzot",
+          "url": "https://x.com/Linwzot/status/2138719338173448277",
+          "date": "2027-01-01 02:30 ICT",
+          "likes": 88,
+          "reposts": 9,
+          "bookmarks": 121,
+          "stages": [
+            "generation",
+            "print prep"
+          ],
+          "text": "做 3D 建模的朋友们有福了！又有一个 AI 开源项目，能把普通图片直接转成高精度 3D 模型，材质贴图都不必自己制作。\n\n该项目名为 Kandinsky 3D，代码和模型权重都已公开。\n\n• 一张图片就能生成 3D 模型\n\n• 自动生成 PBR 材质，处理金属、粗糙度等表面属性\n\n• 自动修复网格缺陷，并保留复杂几何细节\n\n• 支持 ComfyUI 工作流，可直接导出 GLB 文件\n\n• 支持在 Windows 和 Linux 上本地部署\n\n• 代码采用 Apache 2.0 开源协议\n\n16GB 显存即可尝试运行，但复杂模型需要更大显存。\n\n搞游戏、3D 打印、虚拟数字人的朋友，赶紧上手试试。\n\nGitHub：https://t.co/WVDLV8zlwF"
+        },
+        {
+          "rank": 10,
+          "author": "@imfraxi",
+          "url": "https://x.com/imfraxi/status/2139108096668819541",
+          "date": "2027-01-02 04:14 ICT",
+          "likes": 5,
+          "reposts": 0,
+          "bookmarks": 6,
+          "stages": [
+            "generation"
+          ],
+          "text": "you need these 6 models to stop paying for 3D generators\n\nf*cking gold\n\n1 / pixal3D turns a single picture into a textured 3D model. Start here. The back is a guess, so check it. 16 GB, 4 minutes\n\n2 / direct3D-V3 1.1 takes that model and adds the small stuff: seams, folds, rivets. In ComfyUI it does shape only, I added the gold. 16 GB plus at least 32 GB of system RAM. 2 minutes at 1024 detail, 12 or more at the full 1536\n\n3 / ultraTex paints the model to match the picture. Brass shines, leather stays matte. Personal projects only. 16 GB, 3 minutes\n\n4 / skinTokens adds a skeleton, so you can pose the character. 6 GB\n\n5 / kimodo makes people move. I asked for a person striding forward and got a walk. 3 GB\n\n6 / idol skips the solid model and makes a 3D photo you can spin. Great to show, not meant for printing. 8 GB, 30 seconds\n\ntimes measured on RTX 3090"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "posts": [
         {

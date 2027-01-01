@@ -10,6 +10,7 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2027-01-02](#2027-01-02)
 - [2027-01-01](#2027-01-01)
 - [2026-12-31](#2026-12-31)
 - [2026-12-30](#2026-12-30)
@@ -24,6 +25,273 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 - [2026-12-19](#2026-12-19)
 - [2026-12-18](#2026-12-18)
 - [2026-12-17](#2026-12-17)
+
+## 2027-01-02
+
+- HTML: https://davidngo0296.github.io/anime-3d-daily/days/2027-01-02.html
+- Markdown: https://davidngo0296.github.io/anime-3d-daily/days/2027-01-02.md
+- Posts: 10
+
+### Rank 1 · @ziw216
+
+- Author: @ziw216
+- Link: https://x.com/ziw216/status/2138523386154299657
+- Date (ICT): 2026-12-31 13:31 ICT
+- Likes: 362
+- Reposts: 17
+- Bookmarks: 402
+- Pipeline stages: generation, rigging & posing, cloth layering
+
+#### Full post text
+
+```text
+same Mio, 3 pipelines 👀 finally refined Mio into exactly what I wanted！
+
+left: Astra only. 130k tris, 0 bones
+right: Tripo only. 178k tris, 31 bones
+middle: I split her into separate parts in Tripo, generated each piece on its own, then had Astra reshape everything until it looked right. 103k tris, 251 bones, fully rigged and walking 🥰
+```
+
+### Rank 2 · @deweytn
+
+- Author: @deweytn
+- Link: https://x.com/deweytn/status/2138715124424704306
+- Date (ICT): 2027-01-01 02:13 ICT
+- Likes: 248
+- Reposts: 15
+- Bookmarks: 205
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+microsoft just teased trellis.3 and it looks like a proper upgrade for anyone building 3d pipelines
+
+instead of relying on a vae latent space, trellis.3 is a unified vae-free 3d flow-matching model that works directly on explicit geometry. the big unlock is part decomposition built for ai agents: you can take a whole scene (like their goblin shop example) and break it into clean, separate props like teapots, lanterns, helmets, chests, and signs, then compose reusable 3d operations at inference time
+
+only problem right now: you can’t actually try it yet. the demo button on the site is greyed out and pretrained weights are still waiting on release approval. keeping a close eye on this one
+
+project page in the reply below
+```
+
+### Rank 3 · @JagTheHero
+
+- Author: @JagTheHero
+- Link: https://x.com/JagTheHero/status/2138749079085515253
+- Date (ICT): 2027-01-01 04:28 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: generation, cloth layering
+
+#### Full post text
+
+```text
+I wish I could do better than Tripo.
+
+I can give you tips for Tripo though:
+
+Build things with high detail in parts. Instead of making a character with hair and clothes, make the character's body, make the character's head, make the character's hair
+
+For less complex 3d objects you make, I like to just my AI agent texture them itself, it usually does a better job than Tripo which bakes the images you put in over the model, and has a lot you have to clean up
+
+Their auto-rigging is pretty good most of the time, though, I do like that feature for getting them into blender
+```
+
+### Rank 4 · @HgiSELYIMsBS0Mj
+
+- Author: @HgiSELYIMsBS0Mj
+- Link: https://x.com/HgiSELYIMsBS0Mj/status/2138566237315833946
+- Date (ICT): 2026-12-31 16:21 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 1
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+Pixal3Dのキャラクター高モデルを9,994面の動く身体にする https://t.co/AVuGgmxwIK
+```
+
+### Rank 5 · @MisoEditor
+
+- Author: @MisoEditor
+- Link: https://x.com/MisoEditor/status/2139023265209483701
+- Date (ICT): 2027-01-01 22:37 ICT
+- Likes: 3
+- Reposts: 0
+- Bookmarks: 1
+- Pipeline stages: generation, rigging & posing
+
+#### Full post text
+
+```text
+From one character image to animated sprite sheets, all in one app.
+
+Mass-produce characters with MCP: agents like Claude Code can run Miso Editor for you.
+
+Image → 3D with Tripo → auto-rig → motion → 1 to 64 directions
+
+New to this? A guide in the app takes you through the first steps.
+
+• VRM import and export
+• Export to Unity, Godot, Unreal Engine and three.js (beta)
+• 41 effects included
+
+Sponsored by Tripo
+
+#Unity #Godot
+```
+
+### Rank 6 · @dmrrx7777
+
+- Author: @dmrrx7777
+- Link: https://x.com/dmrrx7777/status/2138613651514786073
+- Date (ICT): 2026-12-31 19:30 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+把 AI 生成的羊年图做成能打印的立体模型：TripoSR 图生 3D，导出约 100mm 的封闭网格 STL，再上 Voron 2.4 打。提醒一句，STL 没有颜色，图片里的红金配色打印出来是单色的，想要效果得靠多色打印或后期上色。先打 60mm 小样验证，再打大件。 https://t.co/vtBeKpLdIy
+```
+
+### Rank 7 · @Bingeljell
+
+- Author: @Bingeljell
+- Link: https://x.com/Bingeljell/status/2139006343872950559
+- Date (ICT): 2027-01-01 21:30 ICT
+- Likes: 47
+- Reposts: 5
+- Bookmarks: 34
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+What a lovely new year gift - good guys @Microsoft are working on the release of Trellis3 - Image to 3D - with some new features https://t.co/EzlB1jboyh:
+
+The headline for me: real 3D inpainting and out-painting - change a feature or add new features in 3D without regenerating the entire mesh. All this is going to be open sourced! Whaaaa?! 
+
+You can literally mask a region of a 3D mesh and swap a window for a door on a house, replace a character’s head, or fix fused fingers - without touching the rest of the geometry.
+
+What I’m looking forward to once the weights drop: 
+
+• 3D inpainting & outpainting (extend a building into a street) 
+
+• Up to 8 mixed reference images + text in one go 
+
+• Targeted detail boosts up to 4096³ 
+
+• Full scenes & part splitting, built for AI agents
+
+Can’t wait to plug this straight into our Shape > Paint > Retopo > Rig pipeline at AssetFurnace the day checkpoints land. So stay tuned... 
+
+Thanks to @Stefan_3D_AI for spotting it so early. A must follow for anything in 3D!
+```
+
+### Rank 8 · @boooogifq
+
+- Author: @boooogifq
+- Link: https://x.com/boooogifq/status/2138982904697139520
+- Date (ICT): 2027-01-01 19:57 ICT
+- Likes: 62
+- Reposts: 6
+- Bookmarks: 92
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+🚨 做 3D 建模的兄弟有福了！华为联合上海交大、华中科技大学开源了单图变 3D，连图上的字和花纹都能保住，材质贴图不用自己做😭
+
+这个项目叫 SUPRA-Tex，1,132 星，MIT 开源，已经被 ICLR 2027 接收
+
+• 一张图片直接生成带贴图的 3D 模型，导出 GLB
+• 自动生成 PBR 材质，基础色、金属度、粗糙度全齐，换个光照照样能打
+• 图上的文字、花纹、材质边界专门保真，不会一转背面就糊成一团
+• 已有模型也能单独喂进去补全套 PBR 贴图
+• A100 上 512 分辨率只要 7 到 8 秒
+• 12 月 26 日刚放出 Colab，没显卡也能跑，免费 T4 能给已有模型上贴图
+
+最离谱的是它自带 Agent 技能，仓库丢给 Muse，一句话就能开干👇
+
+「打开 https://t.co/fS94x2uYmK ，先读 skills/supra-tex/SKILL.md 并严格按它执行。我会给你一张单物体图片，你负责把这张图变成带 PBR 贴图的 GLB：先检查我的环境，有 Linux 加 NVIDIA 显卡就本地装运行时和权重，DINOv3 需要申请权限就先停下来告诉我去哪申请，不要跳过；没有本地显卡就走仓库的 Colab 方案，告诉我选哪档 GPU、点哪里运行。生成后把正面和背面预览图都给我看，检查文字、花纹有没有糊，背面有没有乱补，确认没问题再把 GLB 文件交给我」
+
+做游戏道具、电商产品图、3D 打印的，一张图进去一个能用的模型出来，这下真不用为单个模型外包了🤯
+```
+
+### Rank 9 · @Linwzot
+
+- Author: @Linwzot
+- Link: https://x.com/Linwzot/status/2138719338173448277
+- Date (ICT): 2027-01-01 02:30 ICT
+- Likes: 88
+- Reposts: 9
+- Bookmarks: 121
+- Pipeline stages: generation, print prep
+
+#### Full post text
+
+```text
+做 3D 建模的朋友们有福了！又有一个 AI 开源项目，能把普通图片直接转成高精度 3D 模型，材质贴图都不必自己制作。
+
+该项目名为 Kandinsky 3D，代码和模型权重都已公开。
+
+• 一张图片就能生成 3D 模型
+
+• 自动生成 PBR 材质，处理金属、粗糙度等表面属性
+
+• 自动修复网格缺陷，并保留复杂几何细节
+
+• 支持 ComfyUI 工作流，可直接导出 GLB 文件
+
+• 支持在 Windows 和 Linux 上本地部署
+
+• 代码采用 Apache 2.0 开源协议
+
+16GB 显存即可尝试运行，但复杂模型需要更大显存。
+
+搞游戏、3D 打印、虚拟数字人的朋友，赶紧上手试试。
+
+GitHub：https://t.co/WVDLV8zlwF
+```
+
+### Rank 10 · @imfraxi
+
+- Author: @imfraxi
+- Link: https://x.com/imfraxi/status/2139108096668819541
+- Date (ICT): 2027-01-02 04:14 ICT
+- Likes: 5
+- Reposts: 0
+- Bookmarks: 6
+- Pipeline stages: generation
+
+#### Full post text
+
+```text
+you need these 6 models to stop paying for 3D generators
+
+f*cking gold
+
+1 / pixal3D turns a single picture into a textured 3D model. Start here. The back is a guess, so check it. 16 GB, 4 minutes
+
+2 / direct3D-V3 1.1 takes that model and adds the small stuff: seams, folds, rivets. In ComfyUI it does shape only, I added the gold. 16 GB plus at least 32 GB of system RAM. 2 minutes at 1024 detail, 12 or more at the full 1536
+
+3 / ultraTex paints the model to match the picture. Brass shines, leather stays matte. Personal projects only. 16 GB, 3 minutes
+
+4 / skinTokens adds a skeleton, so you can pose the character. 6 GB
+
+5 / kimodo makes people move. I asked for a person striding forward and got a walk. 3 GB
+
+6 / idol skips the solid model and makes a 3D photo you can spin. Great to show, not meant for printing. 8 GB, 30 seconds
+
+times measured on RTX 3090
+```
 
 ## 2027-01-01
 
